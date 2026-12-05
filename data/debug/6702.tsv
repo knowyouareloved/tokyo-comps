@@ -233,8 +233,22 @@ jpcrp_cor:BookValueDetailsOfSpecifiedInvestmentEquitySecuritiesHeldForPurposesOt
 jpigp_cor:CashAndCashEquivalentsIFRS	現金及び現金同等物（IFRS）	CurrentYearInstant	円	450366000000
 jpigp_cor:TradeReceivables2CAIFRS	売上債権、流動資産（IFRS）	CurrentYearInstant	円	897958000000
 jpigp_cor:InvestmentsAccountedForUsingEquityMethodIFRS	持分法で会計処理されている投資（IFRS）	CurrentYearInstant	円	84551000000
+jpigp_cor:TradePayables2CLIFRS	仕入債務、流動負債（IFRS）	CurrentYearInstant	円	385421000000
+jpigp_cor:ContractLiabilitiesCLIFRS	契約負債、流動負債（IFRS）	CurrentYearInstant	円	179972000000
 jpcrp030000-asr_E01766-000:ShortTermBorrowingsCurrentPortionOfLongTermDebtAndLeaseLiabilitiesIFRS		CurrentYearInstant	円	42797000000
+jpigp_cor:IncomeTaxesPayableCLIFRS	未払法人所得税、流動負債（IFRS）	CurrentYearInstant	円	63119000000
+jpigp_cor:ProvisionsCLIFRS	引当金、流動負債（IFRS）	CurrentYearInstant	円	38882000000
+jpigp_cor:OtherCurrentLiabilitiesCLIFRS	その他の流動負債（IFRS）	CurrentYearInstant	円	26203000000
+jpigp_cor:LiabilitiesOtherThanLiabilitiesDirectlyAssociatedWithAssetsHeldForSaleIFRS	売却目的で保有する資産に直接関連する負債を除く負債（IFRS）	CurrentYearInstant	円	1110463000000
+jpigp_cor:LiabilitiesDirectlyAssociatedWithAssetsHeldForSaleIFRS	売却目的で保有する資産に直接関連する負債（IFRS）	CurrentYearInstant	円	－
+jpigp_cor:TotalCurrentLiabilitiesIFRS	流動負債（IFRS）	CurrentYearInstant	円	1110463000000
 jpcrp030000-asr_E01766-000:LongTermDebtAndLeaseObligationsNCLIFRS		CurrentYearInstant	円	90297000000
+jpigp_cor:RetirementBenefitLiabilityNCLIFRS	退職給付に係る負債、非流動負債（IFRS）	CurrentYearInstant	円	92171000000
+jpigp_cor:ProvisionsNCLIFRS	引当金、非流動負債（IFRS）	CurrentYearInstant	円	30231000000
+jpigp_cor:DeferredTaxLiabilitiesIFRS	繰延税金負債（IFRS）	CurrentYearInstant	円	15154000000
+jpigp_cor:OtherNonCurrentLiabilitiesNCLIFRS	その他の非流動負債（IFRS）	CurrentYearInstant	円	16842000000
+jpigp_cor:NonCurrentLabilitiesIFRS	非流動負債（IFRS）	CurrentYearInstant	円	244695000000
+jpigp_cor:LiabilitiesIFRS	負債（IFRS）	CurrentYearInstant	円	1355158000000
 jpigp_cor:ShareCapitalIFRS	資本金（IFRS）	CurrentYearInstant	円	325638000000
 jpigp_cor:CapitalSurplusIFRS	資本剰余金（IFRS）	CurrentYearInstant	円	103611000000
 jpigp_cor:TreasurySharesIFRS	自己株式（IFRS）	CurrentYearInstant	円	-10827000000
@@ -294,9 +308,11 @@ jpigp_cor:EquityIFRS	資本（IFRS）	CurrentYearInstant_OtherComponentsOfEquity
 jpigp_cor:EquityIFRS	資本（IFRS）	CurrentYearInstant_EquityAttributableToOwnersOfParentIFRSMember	円	2024915000000
 jpigp_cor:EquityIFRS	資本（IFRS）	CurrentYearInstant_NonControllingInterestsIFRSMember	円	19672000000
 jpcrp030000-asr_E01766-000:DepreciationAmortizationAndImpairmentLossOpeCFIFRS		CurrentYearDuration	円	141227000000
+jpigp_cor:IncreaseOrDecreaseInRetirementBenefitAssetOrLiabilityOpeCFIFRS	退職給付に係る資産及び負債の増減額、営業活動によるキャッシュ・フロー（IFRS）	CurrentYearDuration	円	-12514000000
 jpigp_cor:ShareOfLossProfitOfInvestmentsAccountedForUsingEquityMethodOpeCFIFRS	持分法による投資損益（△は益）、営業活動によるキャッシュ・フロー（IFRS）	CurrentYearDuration	円	-50316000000
 jpcrp030000-asr_E01766-000:GainOnSalesOfSubsidiariesStocksOpeCFIFRS		CurrentYearDuration	円	-142534000000
 jpigp_cor:DecreaseIncreaseInTradeReceivables2OpeCFIFRS	売上債権の増減額（△は増加）、営業活動によるキャッシュ・フロー（IFRS）	CurrentYearDuration	円	18616000000
+jpigp_cor:IncreaseDecreaseInContractLiabilitiesOpeCFIFRS	契約負債の増減額（△は減少）、営業活動によるキャッシュ・フロー（IFRS）	CurrentYearDuration	円	-1277000000
 jpigp_cor:OtherChangesInWorkingCapitalOpeCFIFRS	その他、運転資本の増減、営業活動によるキャッシュ・フロー（IFRS）	CurrentYearDuration	円	-43889000000
 jpigp_cor:NetCashProvidedByUsedInOperatingActivitiesIFRS	営業活動によるキャッシュ・フロー（IFRS）	CurrentYearDuration	円	338130000000
 jpcrp030000-asr_E01766-000:ProceedsFromSaleOfSubsidiariesAndEquityMethodAssociatesAndBusinessInvCFIFRS		CurrentYearDuration	円	298718000000
@@ -353,7 +369,21 @@ jpigp_cor:IntangibleAssetsAccumulatedAmortizationAndImpairmentLossesIFRS	無形�
 jppfs_cor:CashAndDeposits	現金及び預金	CurrentYearInstant_NonConsolidatedMember	円	1555000000
 jppfs_cor:ShortTermLoansPayableToSubsidiariesAndAffiliates	関係会社短期借入金	CurrentYearInstant_NonConsolidatedMember	円	－
 jppfs_cor:LeaseObligationsCL	リース負債、流動負債	CurrentYearInstant_NonConsolidatedMember	円	1046000000
+jppfs_cor:ContractLiabilities	契約負債	CurrentYearInstant_NonConsolidatedMember	円	55345000000
+jppfs_cor:ProvisionForLossOnOrderReceivedCL	受注損失引当金、流動負債	CurrentYearInstant_NonConsolidatedMember	円	1316000000
+jppfs_cor:ProvisionForLossOnBusinessOfSubsidiariesAndAffiliatesCL	関係会社事業損失引当金、流動負債	CurrentYearInstant_NonConsolidatedMember	円	44646000000
+jppfs_cor:ProvisionForBusinessStructureImprovementCL	事業構造改善引当金、流動負債	CurrentYearInstant_NonConsolidatedMember	円	297000000
+jppfs_cor:ProvisionForShareBasedPaymentsCL	株式報酬引当金、流動負債	CurrentYearInstant_NonConsolidatedMember	円	3886000000
+jppfs_cor:OtherCL	その他、流動負債	CurrentYearInstant_NonConsolidatedMember	円	2452000000
+jppfs_cor:CurrentLiabilities	流動負債	CurrentYearInstant_NonConsolidatedMember	円	672163000000
 jppfs_cor:LeaseObligationsNCL	リース負債、固定負債	CurrentYearInstant_NonConsolidatedMember	円	2096000000
+jppfs_cor:ProvisionForProductWarrantiesNCL	製品保証引当金、固定負債	CurrentYearInstant_NonConsolidatedMember	円	82000000
+jppfs_cor:ProvisionForShareBasedPaymentsNCL	株式報酬引当金、固定負債	CurrentYearInstant_NonConsolidatedMember	円	7302000000
+jppfs_cor:ProvisionForBusinessStructureImprovementNCL	事業構造改善引当金、固定負債	CurrentYearInstant_NonConsolidatedMember	円	100000000
+jppfs_cor:AssetRetirementObligationsNCL	資産除去債務、固定負債	CurrentYearInstant_NonConsolidatedMember	円	11197000000
+jppfs_cor:OtherNCL	その他、固定負債	CurrentYearInstant_NonConsolidatedMember	円	1535000000
+jppfs_cor:NoncurrentLiabilities	固定負債	CurrentYearInstant_NonConsolidatedMember	円	22420000000
+jppfs_cor:Liabilities	負債	CurrentYearInstant_NonConsolidatedMember	円	694583000000
 jppfs_cor:CapitalStock	資本金	CurrentYearInstant_NonConsolidatedMember	円	325638000000
 jppfs_cor:LegalCapitalSurplus	資本準備金	CurrentYearInstant_NonConsolidatedMember	円	1013000000
 jppfs_cor:OtherCapitalSurplus	その他資本剰余金	CurrentYearInstant_NonConsolidatedMember	円	－
@@ -361,6 +391,7 @@ jppfs_cor:CapitalSurplus	資本剰余金	CurrentYearInstant_NonConsolidatedMembe
 jppfs_cor:TreasuryStock	自己株式	CurrentYearInstant_NonConsolidatedMember	円	-10827000000
 jppfs_cor:ShareholdersEquity	株主資本	CurrentYearInstant_NonConsolidatedMember	円	1459585000000
 jppfs_cor:ValuationDifferenceOnAvailableForSaleSecurities	その他有価証券評価差額金	CurrentYearInstant_NonConsolidatedMember	円	19523000000
+jppfs_cor:LiabilitiesAndNetAssets	負債純資産	CurrentYearInstant_NonConsolidatedMember	円	2173693000000
 jppfs_cor:NetSales	売上高	CurrentYearDuration_NonConsolidatedMember	円	1692618000000
 jppfs_cor:CostOfSales	売上原価	CurrentYearDuration_NonConsolidatedMember	円	1093360000000
 jppfs_cor:GrossProfit	売上総利益又は売上総損失（△）	CurrentYearDuration_NonConsolidatedMember	円	599258000000
@@ -630,10 +661,13 @@ jpigp_cor:NotesCashFlowInformationConsolidatedFinancialStatementsIFRSTextBlock	�
 jpigp_cor:NotesRevenueConsolidatedFinancialStatementsIFRSTextBlock	注記事項－売上収益、連結財務諸表（IFRS） [テキストブロック]	CurrentYearDuration	－	２５．売上収益（１）売上収益の分解当社グループは売上収益を顧客の所在地を基礎とした地域別に分解しております。分解した地域別の売上収益と報告セグメントとの関係は以下のとおりです。 前年度（自　2024年4月1日　至　2025年3月31日）外部収益サービスソリューション ハードウェアソリューション ユビキタスソリューション 消去・全社 合計 百万円 百万円 百万円 百万円 百万円日本1,590,287 643,633 241,332 37,575 2,512,827欧州403,549 221,850 7,386 459 633,244アメリカ68,429 110,850 － 273 179,552アジアパシフィック107,234 68,294 1,539 42 177,109東アジア37,132 3,964 1,258 34 42,388その他4,852 144 － － 4,996連結計2,211,483 1,048,735 251,515 38,383 3,550,116 当年度（自　2025年4月1日　至　2026年3月31日）外部収益サービスソリューション ハードウェアソリューション ユビキタスソリューション 消去・全社 合計 百万円 百万円 百万円 百万円 百万円日本1,690,392 598,427 228,680 24,108 2,541,607欧州431,155 149,452 － 231 580,838アメリカ61,882 124,725 － 976 187,583アジアパシフィック96,930 55,563 159 － 152,652東アジア32,755 1,646 694 1 35,096その他1,679 3,516 － － 5,195連結計2,314,793 933,329 229,533 25,316 3,502,971 （注）１．前年度及び当年度におけるリース取引から生じる収益は、重要性がないため、売上収益に含めて表示しております。（注）２．その他には中近東、アフリカが含まれております。（注）３．消去・全社は主に当社グループ向けにサービスを提供するコーポレート系子会社の外部収益により構成されています。 （２）契約資産及び契約負債契約資産は、主に、一括請負などの成果物の引渡し義務を負うサービス契約において進捗度の測定に基づいて認識した売上収益にかかる未請求売掛金であり、顧客の検収時に売上債権へ振替えられます。 契約負債は、主に、継続して役務の提供を行う契約における顧客からの前受金であります。期首現在の契約負債残高のうち前年度及び当年度に売上収益として認識した金額はそれぞれ、101,191百万円、105,980百万円であります。 （３）履行義務各報告セグメントの製品及びサービスにおける履行義務と収益の測定方法については、「３．重要性がある会計方針」をご参照下さい。なお、それぞれの履行義務における支払条件は主として1年以内であり、長期の前払いや後払いの支払条件が設定されている取引に重要なものはありません。 前年度末で未充足（又は部分的に未充足）の履行義務に配分した取引価格の総額は1,749,621百万円であり、このうち1,113,965百万円は1年以内に売上収益として認識することを見込んでおりました。また、当年度末で未充足（又は部分的に未充足）の履行義務に配分した取引価格の総額は1,891,373百万円であり、このうち1,283,738百万円は1年以内に売上収益として認識することを見込んでおります。なお、当社グループはIFRS第15号「顧客との契約から生じる収益」第121項の実務上の便法は適用せず、予想期間が1年以内の契約に係る履行義務も上記に含めています。また、顧客との契約から生じる対価の中に、取引価格に含まれていない重要な金額はありません。
 jpigp_cor:NotesNonCashTransactionsConsolidatedFinancialStatementsIFRSTextBlock	注記事項－非資金取引、連結財務諸表（IFRS） [テキストブロック]	CurrentYearDuration	－	３２．非資金取引 　前年度（自　2024年4月 1日　  至　2025年3月31日） 　当年度（自　2025年4月 1日　  至　2026年3月31日） 百万円 百万円リース取引に係る使用権資産の取得額44,013 30,582
 jpigp_cor:NotesLeasesConsolidatedFinancialStatementsIFRSTextBlock	注記事項－リース、連結財務諸表（IFRS） [テキストブロック]	CurrentYearDuration	－	３５．リース当社グループのリース取引は、主に、事業所の賃借契約から構成されております。 （１）有形固定資産に含まれる使用権資産の帳簿価額の内訳  前年度末（2025年3月31日） 当年度末（2026年3月31日）  百万円 百万円土地 1,085 100建物及び構築物 97,620 92,135機械及び装置・工具、器具及び備品 19,274 17,622合計 117,979 109,857前年度及び当年度のリース取引に係る使用権資産の取得額はそれぞれ、44,013百万円、30,582百万円であります。 （２）リース負債の満期分析前年度末（2025年3月31日） 帳簿価額 契約上のキャッシュ・フロー １年以内 １年超２年以内 ２年超３年以内 ３年超４年以内 ４年超５年以内 ５年超 百万円 百万円 百万円 百万円 百万円 百万円 百万円 百万円リース負債138,348 159,719 40,493 32,025 20,718 15,587 11,833 39,063 当年度末（2026年3月31日） 帳簿価額 契約上のキャッシュ・フロー １年以内 １年超２年以内 ２年超３年以内 ３年超４年以内 ４年超５年以内 ５年超 百万円 百万円 百万円 百万円 百万円 百万円 百万円 百万円リース負債130,642 153,780 42,925 29,258 18,058 13,315 10,162 40,063 （３）リースに係る費用の内訳  　前年度（自　2024年4月 1日　　至　2025年3月31日） 　当年度（自　2025年4月 1日　　至　2026年3月31日）  百万円 百万円有形固定資産に含まれる使用権資産の減価償却費    土地 － 127建物及び構築物 30,898 28,552機械及び装置・工具、器具及び備品 10,086 9,668合計 40,984 38,347リース負債に係る利息費用 2,334 2,315 （４）キャッシュ・アウトフロー  　前年度（自　2024年4月 1日　　至　2025年3月31日） 　当年度（自　2025年4月 1日　　至　2026年3月31日）  百万円 百万円リース取引におけるキャッシュ・アウトフローの合計額 46,307 46,585 （５）契約を締結しているものの使用を開始していないリース取引契約を締結しているものの使用を開始していないリース取引としてリース負債の測定に含まれていない金額は、前年度末、当年度末、ともに該当ありません。
+jpigp_cor:NotesContingentLiabilitiesConsolidatedFinancialStatementsIFRSTextBlock	注記事項－偶発債務、連結財務諸表（IFRS） [テキストブロック]	CurrentYearDuration	－	３９．偶発事象英国Post Office向け会計システムにかかる事案について、英国の法定調査に当社の英国子会社Fujitsu Services Ltdが対応しております。今後の調査結果に基づき、英国政府と適切な対応に取り組んでまいりますが、現時点において当該事案の連結財務諸表への影響を予想することは困難です。
 jpcrp_cor:StatementOfChangesInEquityTextBlock	株主資本等変動計算書 [テキストブロック]	CurrentYearDuration	－	③【株主資本等変動計算書】前事業年度（自　2024年4月1日　至　2025年3月31日）      (単位：百万円) 株主資本 資本金資本剰余金利益剰余金 資本準備金その他資本剰余金資本剰余金合計利益準備金その他利益剰余金利益剰余金合計 繰越利益剰余金当期首残高325,6381,013154,506155,51940,464997,3801,037,844当期変動額       剰余金の配当－－－－4,953△54,488△49,534当期純利益－－－－－216,994216,994自己株式の取得－－－－－－－自己株式の処分－－652652－－－自己株式の消却－－－－－－－利益剰余金から資本剰余金への振替－－－－－－－会社分割による減少－－△53,350△53,350－－－株主資本以外の項目の当期変動額（純額）－－－－－－－当期変動額合計－－△52,698△52,6984,953162,506167,459当期末残高325,6381,013101,808102,82145,4171,159,8871,205,304        株主資本評価・換算差額等純資産合計 自己株式株主資本合計その他有価証券評価差額金評価・換算差額等合計当期首残高△380,8811,138,12028,38628,3861,166,506当期変動額     剰余金の配当－△49,534－－△49,534当期純利益－216,994－－216,994自己株式の取得△180,023△180,023－－△180,023自己株式の処分1,1781,831－－1,831自己株式の消却－－－－－利益剰余金から資本剰余金への振替－－－－－会社分割による減少－△53,350－－△53,350株主資本以外の項目の当期変動額（純額）－－△16,419△16,419△16,419当期変動額合計△178,844△64,082△16,419△16,419△80,501当期末残高△559,7261,074,03711,96711,9671,086,004 当事業年度（自　2025年4月1日　至　2026年3月31日）      (単位：百万円) 株主資本 資本金資本剰余金利益剰余金 資本準備金その他資本剰余金資本剰余金合計利益準備金その他利益剰余金利益剰余金合計 繰越利益剰余金当期首残高325,6381,013101,808102,82145,4171,159,8871,205,304当期変動額       剰余金の配当－－－－5,146△56,616△51,469当期純利益－－－－－604,625604,625自己株式の取得－－－－－－－自己株式の処分－－984984－－－自己株式の消却－－△717,492△717,492－－－利益剰余金から資本剰余金への振替－－614,699614,699－△614,699△614,699会社分割による減少－－－－－－－株主資本以外の項目の当期変動額（純額）－－－－－－－当期変動額合計－－△101,808△101,8085,146△66,689△61,542当期末残高325,6381,013－1,01350,5641,093,1971,143,761        株主資本評価・換算差額等純資産合計 自己株式株主資本合計その他有価証券評価差額金評価・換算差額等合計当期首残高△559,7261,074,03711,96711,9671,086,004当期変動額     剰余金の配当－△51,469－－△51,469当期純利益－604,625－－604,625自己株式の取得△170,019△170,019－－△170,019自己株式の処分1,4262,410－－2,410自己株式の消却717,492－－－－利益剰余金から資本剰余金への振替－－－－－会社分割による減少－－－－－株主資本以外の項目の当期変動額（純額）－－7,5567,5567,556当期変動額合計548,899385,5477,5567,556393,104当期末残高△10,8271,459,58519,52319,5231,479,109
+jpcrp_cor:NotesRegardingAssetsAndLiabilitiesIncurredFromTransactionsWithAffiliatedEntitiesTextBlock	関係会社に関する資産・負債の注記 [テキストブロック]	CurrentYearInstant_NonConsolidatedMember	－	※１．関係会社に対する金銭債権及び金銭債務（区分表示したものを除く） 前事業年度（2025年3月31日）当事業年度（2026年3月31日）短期金銭債権200,092百万円322,481百万円長期金銭債権478 999 短期金銭債務357,660 197,405 長期金銭債務1,352 1,247
 jpcrp_cor:NotesRegardingTotalAmountOfOperatingTransactionsFromOrToAffiliatedEntitiesAndTotalAmountOfNonOperatingTransactionsFromOrToAffiliatedEntitiesTextBlock	関係会社との営業取引による取引高の総額及び営業取引以外の取引による取引高の総額の注記 [テキストブロック]	CurrentYearDuration_NonConsolidatedMember	－	※１．関係会社との取引高 　前事業年度（自　2024年4月 1日　　至　2025年3月31日）　当事業年度（自　2025年4月 1日　　至　2026年3月31日）営業取引による取引高    売上高399,792百万円307,826百万円仕入高861,167 646,021 営業取引以外の取引による取引高85,920 126,351
 jpcrp030000-asr_E01766-000:NotesRegardingGainOnSalesOfSharesOfSubsidiariesAndAssociatesTextBlock		CurrentYearDuration_NonConsolidatedMember	－	※４．関係会社株式売却益前事業年度（自　2024年4月1日　至　2025年3月31日）主に、富士通コミュニケーションサービス株式会社及び株式会社PFUの株式売却に係るものであります。 当事業年度（自　2025年4月1日　至　2026年3月31日）主に、新光電気工業株式会社及び株式会社富士通ゼネラルの株式売却によるものであります。詳細は「（企業結合等関係）　２．連結子会社（新光電気工業株式会社）株式の譲渡について及び３．関連会社（株式会社富士通ゼネラル）株式の譲渡について」をご参照ください。
 jpcrp030000-asr_E01766-000:NotesRegardingGainOnSalesOfInvestmentSecuritiesTextBlock		CurrentYearDuration_NonConsolidatedMember	－	※５．投資有価証券売却益前事業年度（自　2024年4月1日　至　2025年3月31日）主に、株式会社デンソーテン及び富士電機株式会社の株式売却に係るものであります。
 jpcrp_cor:NotesRegardingGainOnSalesOfPropertyPlantAndEquipmentTextBlock	固定資産売却益の注記 [テキストブロック]	CurrentYearDuration_NonConsolidatedMember	－	※８．固定資産売却益当事業年度（自　2025年4月1日　至　2026年3月31日）Osaka Hub移転に伴う売却益であります。
 jpcrp_cor:NotesRevenueRecognitionFinancialStatementsTextBlock	収益認識関係、財務諸表 [テキストブロック]	CurrentYearDuration	－	（収益認識関係）　　　　　顧客との契約から生じる収益を理解するための基礎となる情報　　　　　「（重要な会計方針）４．収益及び費用の計上基準」に記載の通りであります。
+jpcrp_cor:ComponentsOfMajorAssetsAndLiabilitiesTextBlock	主な資産及び負債の内容 [テキストブロック]	CurrentYearDuration	－	（２）【主な資産及び負債の内容】連結財務諸表を作成しているため、記載を省略しております。
 jpcrp_cor:OverviewOfOperationalProceduresForSharesTextBlock	提出会社の株式事務の概要 [テキストブロック]	FilingDateInstant	－	第６【提出会社の株式事務の概要】事業年度4月1日から3月31日まで定時株主総会毎事業年度の終了後一定の時期基準日3月31日剰余金の配当の基準日9月30日3月31日１単元の株式数100株単元未満株式の買取り・売渡し 取扱場所（特別口座）東京都千代田区丸の内一丁目4番5号三菱UFJ信託銀行株式会社　証券代行部株主名簿管理人（特別口座）東京都千代田区丸の内一丁目4番5号三菱UFJ信託銀行株式会社取次所－買取・売渡手数料無料公告掲載方法電子公告とする。ただし、事故その他やむを得ない事由によって電子公告による公告をすることができない場合は、日本経済新聞に掲載する。 公告掲載ホームページアドレスhttps://global.fujitsu/ja-jp/ir/publicnotice株主に対する特典なし（注）当社の株主は、その有する単元未満株式について、次に掲げる権利以外の権利を行使することができない旨を定款で定めております。(1)会社法第189条第2項各号に掲げる権利(2)株主の有する株式数に応じて募集株式又は募集新株予約権の割当てを受ける権利(3)単元未満株式の売渡しを請求する権利（株主の有する当社の単元未満株式の数と併せて単元株式数となる数の当社の株式を売渡すよう当社に請求する権利）

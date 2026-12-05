@@ -139,9 +139,16 @@ jppfs_cor:ShortTermLoansPayable	短期借入金	CurrentYearInstant	円	310590000
 jppfs_cor:CurrentPortionOfBonds	１年内償還予定の社債	CurrentYearInstant	円	20000000000
 jppfs_cor:CurrentPortionOfLongTermLoansPayable	１年内返済予定の長期借入金	CurrentYearInstant	円	55386000000
 jppfs_cor:LeaseObligationsCL	リース負債、流動負債	CurrentYearInstant	円	8434000000
+jppfs_cor:OtherCL	その他、流動負債	CurrentYearInstant	円	161267000000
+jppfs_cor:CurrentLiabilities	流動負債	CurrentYearInstant	円	1613616000000
 jppfs_cor:BondsPayable	社債	CurrentYearInstant	円	105000000000
 jppfs_cor:LongTermLoansPayable	長期借入金	CurrentYearInstant	円	622300000000
 jppfs_cor:LeaseObligationsNCL	リース負債、固定負債	CurrentYearInstant	円	27350000000
+jppfs_cor:DeferredTaxLiabilitiesForLandRevaluation	再評価に係る繰延税金負債	CurrentYearInstant	円	66246000000
+jppfs_cor:NetDefinedBenefitLiability	退職給付に係る負債	CurrentYearInstant	円	58613000000
+jppfs_cor:OtherNCL	その他、固定負債	CurrentYearInstant	円	37087000000
+jppfs_cor:NoncurrentLiabilities	固定負債	CurrentYearInstant	円	940927000000
+jppfs_cor:Liabilities	負債	CurrentYearInstant	円	2554543000000
 jppfs_cor:CapitalStock	資本金	CurrentYearInstant	円	283957000000
 jppfs_cor:CapitalSurplus	資本剰余金	CurrentYearInstant	円	262954000000
 jppfs_cor:TreasuryStock	自己株式	CurrentYearInstant	円	-1109000000
@@ -149,6 +156,7 @@ jppfs_cor:ShareholdersEquity	株主資本	CurrentYearInstant	円	1497884000000
 jppfs_cor:ValuationDifferenceOnAvailableForSaleSecurities	その他有価証券評価差額金	CurrentYearInstant	円	59786000000
 jppfs_cor:SubscriptionRightsToShares	新株予約権	CurrentYearInstant	円	340000000
 jppfs_cor:NonControllingInterests	非支配株主持分	CurrentYearInstant	円	19051000000
+jppfs_cor:LiabilitiesAndNetAssets	負債純資産	CurrentYearInstant	円	4479493000000
 jppfs_cor:NetSales	売上高	CurrentYearDuration	円	4918172000000
 jppfs_cor:CostOfSales	売上原価	CurrentYearDuration	円	4031773000000
 jppfs_cor:GrossProfit	売上総利益又は売上総損失（△）	CurrentYearDuration	円	886399000000
@@ -182,10 +190,12 @@ jppfs_cor:NetChangesOfItemsOtherThanShareholdersEquity	株主資本以外の項�
 jppfs_cor:NetChangesOfItemsOtherThanShareholdersEquity	株主資本以外の項目の当期変動額（純額）	CurrentYearDuration_NonControllingInterestsMember	円	1702000000
 jppfs_cor:NetChangesOfItemsOtherThanShareholdersEquity	株主資本以外の項目の当期変動額（純額）	CurrentYearDuration	円	114111000000
 jppfs_cor:DepreciationAndAmortizationOpeCF	減価償却費、営業活動によるキャッシュ・フロー	CurrentYearDuration	円	121056000000
+jpcrp030000-asr_E02163-000:IncreaseOrDecreaseInNetDefinedBenefitAssetAndLiabilityOpeCF		CurrentYearDuration	円	-10969000000
 jppfs_cor:EquityInEarningsLossesOfAffiliatesOpeCF	持分法による投資損益（△は益）、営業活動によるキャッシュ・フロー	CurrentYearDuration	円	-16885000000
 jppfs_cor:LossGainOnSalesAndRetirementOfPropertyPlantAndEquipmentOpeCF	有形固定資産除売却損益（△は益）、営業活動によるキャッシュ・フロー	CurrentYearDuration	円	9171000000
 jppfs_cor:LossGainOnSalesOfInvestmentSecuritiesOpeCF	投資有価証券売却損益（△は益）、営業活動によるキャッシュ・フロー	CurrentYearDuration	円	-235000000
 jppfs_cor:DecreaseIncreaseInNotesAndAccountsReceivableTradeOpeCF	売上債権の増減額（△は増加）、営業活動によるキャッシュ・フロー	CurrentYearDuration	円	-24548000000
+jppfs_cor:IncreaseDecreaseInOtherCurrentLiabilitiesOpeCF	その他の流動負債の増減額（△は減少）、営業活動によるキャッシュ・フロー	CurrentYearDuration	円	27272000000
 jppfs_cor:NetCashProvidedByUsedInOperatingActivities	営業活動によるキャッシュ・フロー	CurrentYearDuration	円	223000000
 jppfs_cor:ProceedsFromSalesAndRedemptionOfInvestmentSecuritiesInvCF	投資有価証券の売却及び償還による収入、投資活動によるキャッシュ・フロー	CurrentYearDuration	円	659000000
 jppfs_cor:ProceedsFromSalesOfPropertyPlantAndEquipmentInvCF	有形固定資産の売却による収入、投資活動によるキャッシュ・フロー	CurrentYearDuration	円	1434000000
@@ -252,9 +262,17 @@ jppfs_cor:LeaseAssetsIA	リース資産、無形固定資産	CurrentYearInstant_
 jppfs_cor:CurrentPortionOfBonds	１年内償還予定の社債	CurrentYearInstant_NonConsolidatedMember	円	20000000000
 jppfs_cor:CurrentPortionOfLongTermLoansPayable	１年内返済予定の長期借入金	CurrentYearInstant_NonConsolidatedMember	円	55000000000
 jppfs_cor:LeaseObligationsCL	リース負債、流動負債	CurrentYearInstant_NonConsolidatedMember	円	1651000000
+jppfs_cor:OtherCL	その他、流動負債	CurrentYearInstant_NonConsolidatedMember	円	9263000000
+jppfs_cor:CurrentLiabilities	流動負債	CurrentYearInstant_NonConsolidatedMember	円	1020250000000
 jppfs_cor:BondsPayable	社債	CurrentYearInstant_NonConsolidatedMember	円	105000000000
 jppfs_cor:LongTermLoansPayable	長期借入金	CurrentYearInstant_NonConsolidatedMember	円	622000000000
 jppfs_cor:LeaseObligationsNCL	リース負債、固定負債	CurrentYearInstant_NonConsolidatedMember	円	3065000000
+jppfs_cor:DeferredTaxLiabilitiesForLandRevaluation	再評価に係る繰延税金負債	CurrentYearInstant_NonConsolidatedMember	円	66246000000
+jppfs_cor:ProvisionForLossOnBusinessOfSubsidiariesAndAffiliatesNCL	関係会社事業損失引当金、固定負債	CurrentYearInstant_NonConsolidatedMember	円	－
+jppfs_cor:AssetRetirementObligationsNCL	資産除去債務、固定負債	CurrentYearInstant_NonConsolidatedMember	円	3142000000
+jppfs_cor:OtherNCL	その他、固定負債	CurrentYearInstant_NonConsolidatedMember	円	7490000000
+jppfs_cor:NoncurrentLiabilities	固定負債	CurrentYearInstant_NonConsolidatedMember	円	890940000000
+jppfs_cor:Liabilities	負債	CurrentYearInstant_NonConsolidatedMember	円	1911190000000
 jppfs_cor:CapitalStock	資本金	CurrentYearInstant_NonConsolidatedMember	円	283957000000
 jppfs_cor:LegalCapitalSurplus	資本準備金	CurrentYearInstant_NonConsolidatedMember	円	193847000000
 jppfs_cor:OtherCapitalSurplus	その他資本剰余金	CurrentYearInstant_NonConsolidatedMember	円	73676000000
@@ -263,6 +281,7 @@ jppfs_cor:TreasuryStock	自己株式	CurrentYearInstant_NonConsolidatedMember	�
 jppfs_cor:ShareholdersEquity	株主資本	CurrentYearInstant_NonConsolidatedMember	円	943924000000
 jppfs_cor:ValuationDifferenceOnAvailableForSaleSecurities	その他有価証券評価差額金	CurrentYearInstant_NonConsolidatedMember	円	57034000000
 jppfs_cor:SubscriptionRightsToShares	新株予約権	CurrentYearInstant_NonConsolidatedMember	円	340000000
+jppfs_cor:LiabilitiesAndNetAssets	負債純資産	CurrentYearInstant_NonConsolidatedMember	円	3055947000000
 jppfs_cor:NetSales	売上高	CurrentYearDuration_NonConsolidatedMember	円	3135020000000
 jppfs_cor:CostOfSales	売上原価	CurrentYearDuration_NonConsolidatedMember	円	2892195000000
 jppfs_cor:GrossProfit	売上総利益又は売上総損失（△）	CurrentYearDuration_NonConsolidatedMember	円	242825000000
@@ -333,6 +352,7 @@ jpcrp_cor:ConsolidatedStatementOfCashFlowsTextBlock	連結キャッシュ・フ�
 jpcrp_cor:NumberOfUnconsolidatedSubsidiariesAndAssociatesAccountedForUsingEquityMethodAndNamesOfMajorEntitiesAccountedForUsingEquityMethodTextBlock	持分法を適用した非連結子会社又は関連会社の数及びこれらのうち主要な会社等の名称 [テキストブロック]	CurrentYearDuration	－	(1) 持分法適用会社の数　　21社主要な持分法適用会社名「第１　企業の概況　４　関係会社の状況」に記載しているため省略しております。 (2) 持分法適用会社の異動新規　１社　　防府荷役株式会社異動の理由は、株式の追加取得によるためです。
 jpcrp_cor:ChangesInScopeOfApplicationOfEquityMethodTextBlock	持分法適用の範囲の変更 [テキストブロック]	CurrentYearDuration	－	(2) 持分法適用会社の異動新規　１社　　防府荷役株式会社異動の理由は、株式の追加取得によるためです。
 jpcrp_cor:NamesOfMajorUnconsolidatedSubsidiariesAndAssociatesAndReasonsForNotBeingAccountedForUsingEquityMethodTextBlock	持分法を適用しない非連結子会社又は関連会社がある場合には、これらのうち主要な会社等の名称及び持分法を適用しない理由 [テキストブロック]	CurrentYearDuration	－	(3) 主要な持分法非適用会社の名称及び持分法を適用していない理由㈱広島東洋カープ　等当期純損益及び利益剰余金等の観点からみて、いずれもそれぞれ小規模であり、全体として連結財務諸表に重要な影響を及ぼしていないため、持分法の適用範囲から除外しております。
+jpcrp030000-asr_E02163-000:NotesRegardingAmountsOfNotesAndAccountsReceivableTradeContractAssetsAndContractLiabilitiesTextBlock		CurrentYearInstant	－	※１  受取手形及び売掛金のうち、顧客との契約から生じた債権の金額及び流動負債のその他のうち、契約負債の金額については、「(収益認識関係) ３.当期及び翌期以降の収益の金額を理解するための情報 (1) 契約残高」に記載しております。
 jpcrp_cor:NotesRegardingAccumulatedDepreciationOfPropertyPlantAndEquipmentTextBlock	有形固定資産の減価償却累計額の注記 [テキストブロック]	CurrentYearInstant	－	※３  有形固定資産に対する減価償却累計額 前連結会計年度(2025年３月31日)当連結会計年度(2026年３月31日)減価償却累計額1,419,602百万円1,500,555百万円
 jpcrp_cor:NotesRegardingSharesAndBondsEtcOfUnconsolidatedSubsidiariesAndAssociatesTextBlock	非連結子会社及び関連会社の株式及び社債等 [テキストブロック]	CurrentYearInstant	－	※５  非連結子会社及び関連会社の株式等は、次のとおりであります。 前連結会計年度(2025年３月31日)当連結会計年度(2026年３月31日)投資有価証券(株式等)148,295百万円166,125百万円(うち、共同支配企業に対する投資の金額)(146,092百万円)(163,860百万円)
 jpcrp_cor:NotesRegardingAmountOfRevenueFromContractsWithCustomersTextBlock	顧客との契約から生じる収益の金額の注記 [テキストブロック]	CurrentYearDuration	－	※１  顧客との契約から生じる収益売上高については、顧客との契約から生じる収益及びそれ以外の収益を区分して記載しておりません。顧客との契約から生じる収益の金額は、「(収益認識関係) １．収益の分解情報」に記載しております。
@@ -348,5 +368,7 @@ jpcrp_cor:NotesRevenueRecognitionConsolidatedFinancialStatementsTextBlock	収益
 jpcrp_cor:AnnexedConsolidatedDetailedScheduleOfCorporateBondsTextBlock	社債明細表、連結財務諸表 [テキストブロック]	CurrentYearDuration	－	【社債明細表】会社名銘柄発行年月日当期首残高(百万円)当期末残高(百万円)利率(％)担保償還期限マツダ㈱第29回無担保社債(社債間限定同順位特約付)2017年12月７日10,00010,0000.420なし2027年12月７日マツダ㈱第30回無担保社債(社債間限定同順位特約付)2019年９月５日20,00020,000(20,000)0.320なし2026年９月４日マツダ㈱第31回無担保社債(社債間限定同順位特約付)(トランジションボンド)2024年３月７日15,00015,0000.867なし2029年３月７日マツダ㈱第32回無担保社債(社債間限定同順位特約付)(トランジションボンド)2024年７月31日20,00020,0001.147なし2029年７月31日マツダ㈱第33回無担保社債(社債間限定同順位特約付)(トランジションボンド)2024年７月31日10,00010,0001.845なし2034年７月31日マツダ㈱第34回無担保社債(社債間限定同順位特約付)(トランジションボンド)2024年12月３日15,00015,0001.546なし2031年12月３日マツダ㈱第35回無担保社債(社債間限定同順位特約付)(トランジション/ソーシャルボンド)2025年３月17日35,00035,0001.860なし2032年３月17日合計－125,000125,000(20,000)－－－ (注)１．「当期末残高」欄の(内書)は、１年内償還予定の金額であります。２．連結決算日後５年内における１年ごとの償還予定額は以下のとおりであります。１年以内(百万円)１年超２年以内(百万円)２年超３年以内(百万円)３年超４年以内(百万円)４年超５年以内(百万円)20,00010,00015,00020,000－
 jpcrp_cor:AnnexedConsolidatedDetailedScheduleOfBorrowingsTextBlock	借入金等明細表、連結財務諸表 [テキストブロック]	CurrentYearDuration	－	【借入金等明細表】区分当期首残高(百万円)当期末残高(百万円)平均利率(％)返済期限 短期借入金32,30031,0590.02－１年以内返済予定の長期借入金111,74755,3861.05－１年以内返済予定のリース債務4,8164,4553.37－長期借入金(１年以内返済予定のものを除く)417,720622,3001.252027年４月～2081年７月リース債務(１年以内返済予定のものを除く)12,42911,6843.402027年４月～2034年３月その他有利子負債    未払金9792641.16－固定負債「その他」（長期未払金）246－1.16－合計580,237725,148－－ (注) １. 平均利率については、期末借入金等残高に対する加重平均利率を記載しております。２. 米国会計基準を適用している在外連結子会社において、ASU第2016-02号「リース」を適用しており、当該在外連結子会社に係るオペレーティング・リースに対応する債務については、１年以内返済予定のリース債務及びリース債務(１年以内返済予定のものを除く)」には含まれておりません。 ３. 長期借入金及びリース債務の連結決算日後５年内における１年ごとの返済予定額は以下のとおりであります。区分１年超２年以内(百万円)２年超３年以内(百万円)３年超４年以内(百万円)４年超５年以内(百万円)長期借入金43,00094,80074,000109,000リース債務4,1693,2731,7281,122
 jpcrp_cor:StatementOfChangesInEquityTextBlock	株主資本等変動計算書 [テキストブロック]	CurrentYearDuration	－	③ 【株主資本等変動計算書】  前事業年度(自 2024年４月１日　至 2025年３月31日) (単位：百万円) 株主資本資本金資本剰余金利益剰余金自己株式資本準備金その他資本剰余金資本剰余金合計その他利益剰余金利益剰余金合計繰越利益剰余金当期首残高283,957193,84773,729267,576509,578509,578△1,868当期変動額       剰余金の配当    △37,812△37,812 当期純利益    60,13260,132 自己株式の取得      △2自己株式の処分  5252  299土地再評価差額金の取崩    △262△262 株主資本以外の項目の当期変動額（純額）       当期変動額合計－－525222,05822,058297当期末残高283,957193,84773,781267,628531,636531,636△1,571   株主資本評価・換算差額等新株予約権純資産合計株主資本合計その他有価証券評価差額金繰延ヘッジ損益土地再評価差額金評価・換算差額等合計当期首残高1,059,24376,08324145,099221,2064711,280,920当期変動額       剰余金の配当△37,812     △37,812当期純利益60,132     60,132自己株式の取得△2     △2自己株式の処分351     351土地再評価差額金の取崩△262     △262株主資本以外の項目の当期変動額（純額） △35,124△24△1,640△36,788△73△36,861当期変動額合計22,407△35,124△24△1,640△36,788△73△14,454当期末残高1,081,65040,959－143,459184,4183981,266,466     当事業年度(自 2025年４月１日　至 2026年３月31日) (単位：百万円) 株主資本資本金資本剰余金利益剰余金自己株式資本準備金その他資本剰余金資本剰余金合計その他利益剰余金利益剰余金合計繰越利益剰余金当期首残高283,957193,84773,781267,628531,636531,636△1,571当期変動額       剰余金の配当    △34,680△34,680 当期純損失（△）    △103,408△103,408 自己株式の取得       自己株式の処分  △105△105  467土地再評価差額金の取崩       株主資本以外の項目の当期変動額（純額）       当期変動額合計－－△105△105△138,088△138,088467当期末残高283,957193,84773,676267,523393,548393,548△1,104   株主資本評価・換算差額等新株予約権純資産合計株主資本合計その他有価証券評価差額金繰延ヘッジ損益土地再評価差額金評価・換算差額等合計当期首残高1,081,65040,959－143,459184,4183981,266,466当期変動額       剰余金の配当△34,680     △34,680当期純損失（△）△103,408     △103,408自己株式の取得－     －自己株式の処分362     362土地再評価差額金の取崩－     －株主資本以外の項目の当期変動額（純額） 16,075－－16,075△5816,017当期変動額合計△137,72616,075－－16,075△58△121,709当期末残高943,92457,034－143,459200,4933401,144,757
+jpcrp_cor:NotesRegardingAssetsAndLiabilitiesIncurredFromTransactionsWithAffiliatedEntitiesTextBlock	関係会社に関する資産・負債の注記 [テキストブロック]	CurrentYearInstant_NonConsolidatedMember	－	※１　関係会社に対する主な金銭債権、金銭債務は次のとおりであります。 前事業年度(2025年３月31日)当事業年度(2026年３月31日)短期金銭債権365,292百万円398,756百万円長期金銭債権635百万円19百万円短期金銭債務264,491百万円363,979百万円長期金銭債務2,943百万円2,917百万円
 jpcrp_cor:NotesRevenueRecognitionFinancialStatementsTextBlock	収益認識関係、財務諸表 [テキストブロック]	CurrentYearDuration	－	(収益認識関係)顧客との契約から生じる収益を理解するための基礎となる情報は、「(重要な会計方針)　４ 収益及び費用の計上基準」に同一の内容を記載しているため、注記を省略しております。
+jpcrp_cor:ComponentsOfMajorAssetsAndLiabilitiesTextBlock	主な資産及び負債の内容 [テキストブロック]	CurrentYearDuration	－	(2) 【主な資産及び負債の内容】連結財務諸表を作成しているため、記載を省略しております。
 jpcrp_cor:OverviewOfOperationalProceduresForSharesTextBlock	提出会社の株式事務の概要 [テキストブロック]	FilingDateInstant	－	第６ 【提出会社の株式事務の概要】 事業年度４月１日から３月31日まで定時株主総会６月中基準日３月31日剰余金の配当の基準日９月30日、３月31日１単元の株式数100株単元未満株式の買取り・買増し     取扱場所(特別口座)大阪市中央区北浜四丁目５番33号  三井住友信託銀行株式会社　証券代行部 　 株主名簿管理人(特別口座)東京都千代田区丸の内一丁目４番１号  三井住友信託銀行株式会社    取次所―    買取・買増手数料無料公告掲載方法当社の公告は、電子公告としております。ただし、事故その他やむを得ない事由によって電子公告による公告をすることができない場合には、日本経済新聞に掲載して行います。当社の公告掲載URLは次のとおりであります。https://www.mazda.co.jp/株主に対する特典なし

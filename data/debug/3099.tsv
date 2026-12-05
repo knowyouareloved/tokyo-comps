@@ -186,8 +186,17 @@ jppfs_cor:AccumulatedDepreciationRightOfUseAssetsPPE	減価償却累計額、使
 jppfs_cor:AccumulatedDepreciationOtherPPE	減価償却累計額、その他、有形固定資産	CurrentYearInstant	円	-52501000000
 jppfs_cor:BondIssuanceCostDA	社債発行費、繰延資産	CurrentYearInstant	円	19000000
 jppfs_cor:ShortTermLoansPayable	短期借入金	CurrentYearInstant	円	17033000000
+jppfs_cor:ContractLiabilities	契約負債	CurrentYearInstant	円	102133000000
+jppfs_cor:ProvisionForPointCardCertificatesCL	ポイント引当金、流動負債	CurrentYearInstant	円	2161000000
+jppfs_cor:OtherCL	その他、流動負債	CurrentYearInstant	円	63262000000
+jppfs_cor:CurrentLiabilities	流動負債	CurrentYearInstant	円	371140000000
 jppfs_cor:BondsPayable	社債	CurrentYearInstant	円	20000000000
 jppfs_cor:LongTermLoansPayable	長期借入金	CurrentYearInstant	円	31200000000
+jppfs_cor:DeferredTaxLiabilities	繰延税金負債	CurrentYearInstant	円	131870000000
+jppfs_cor:NetDefinedBenefitLiability	退職給付に係る負債	CurrentYearInstant	円	25567000000
+jppfs_cor:OtherNCL	その他、固定負債	CurrentYearInstant	円	18039000000
+jppfs_cor:NoncurrentLiabilities	固定負債	CurrentYearInstant	円	226678000000
+jppfs_cor:Liabilities	負債	CurrentYearInstant	円	597818000000
 jppfs_cor:CapitalStock	資本金	CurrentYearInstant	円	51576000000
 jppfs_cor:CapitalSurplus	資本剰余金	CurrentYearInstant	円	256886000000
 jppfs_cor:TreasuryStock	自己株式	CurrentYearInstant	円	-36224000000
@@ -195,6 +204,7 @@ jppfs_cor:ShareholdersEquity	株主資本	CurrentYearInstant	円	573107000000
 jppfs_cor:ValuationDifferenceOnAvailableForSaleSecurities	その他有価証券評価差額金	CurrentYearInstant	円	19371000000
 jppfs_cor:SubscriptionRightsToShares	新株予約権	CurrentYearInstant	円	286000000
 jppfs_cor:NonControllingInterests	非支配株主持分	CurrentYearInstant	円	937000000
+jppfs_cor:LiabilitiesAndNetAssets	負債純資産	CurrentYearInstant	円	1217975000000
 jppfs_cor:NetSales	売上高	CurrentYearDuration	円	545626000000
 jppfs_cor:CostOfSales	売上原価	CurrentYearDuration	円	208904000000
 jppfs_cor:GrossProfit	売上総利益又は売上総損失（△）	CurrentYearDuration	円	336722000000
@@ -303,6 +313,7 @@ jppfs_cor:NetChangesOfItemsOtherThanShareholdersEquity	株主資本以外の項�
 jppfs_cor:NetChangesOfItemsOtherThanShareholdersEquity	株主資本以外の項目の当期変動額（純額）	CurrentYearDuration	円	-2447000000
 jppfs_cor:DepreciationAndAmortizationOpeCF	減価償却費、営業活動によるキャッシュ・フロー	CurrentYearDuration	円	24430000000
 jppfs_cor:AmortizationOfGoodwillOpeCF	のれん償却額、営業活動によるキャッシュ・フロー	CurrentYearDuration	円	－
+jppfs_cor:IncreaseDecreaseInNetDefinedBenefitLiabilityOpeCF	退職給付に係る負債の増減額（△は減少）、営業活動によるキャッシュ・フロー	CurrentYearDuration	円	-1202000000
 jppfs_cor:EquityInEarningsLossesOfAffiliatesOpeCF	持分法による投資損益（△は益）、営業活動によるキャッシュ・フロー	CurrentYearDuration	円	-6292000000
 jppfs_cor:LossGainOnSalesOfNoncurrentAssetsOpeCF	固定資産売却損益（△は益）、営業活動によるキャッシュ・フロー	CurrentYearDuration	円	-322000000
 jppfs_cor:LossGainOnSalesOfInvestmentSecuritiesOpeCF	投資有価証券売却損益（△は益）、営業活動によるキャッシュ・フロー	CurrentYearDuration	円	-732000000
@@ -377,8 +388,14 @@ jppfs_cor:CashAndDeposits	現金及び預金	CurrentYearInstant_NonConsolidatedM
 jppfs_cor:BondIssuanceCostDA	社債発行費、繰延資産	CurrentYearInstant_NonConsolidatedMember	円	19000000
 jppfs_cor:ShortTermLoansPayable	短期借入金	CurrentYearInstant_NonConsolidatedMember	円	13300000000
 jppfs_cor:ShortTermLoansPayableToSubsidiariesAndAffiliates	関係会社短期借入金	CurrentYearInstant_NonConsolidatedMember	円	158906000000
+jppfs_cor:OtherCL	その他、流動負債	CurrentYearInstant_NonConsolidatedMember	円	250000000
+jppfs_cor:CurrentLiabilities	流動負債	CurrentYearInstant_NonConsolidatedMember	円	176232000000
 jppfs_cor:BondsPayable	社債	CurrentYearInstant_NonConsolidatedMember	円	20000000000
 jppfs_cor:LongTermLoansPayable	長期借入金	CurrentYearInstant_NonConsolidatedMember	円	31200000000
+jppfs_cor:ProvisionForLossOnBusinessOfSubsidiariesAndAffiliatesNCL	関係会社事業損失引当金、固定負債	CurrentYearInstant_NonConsolidatedMember	円	497000000
+jppfs_cor:OtherNCL	その他、固定負債	CurrentYearInstant_NonConsolidatedMember	円	154000000
+jppfs_cor:NoncurrentLiabilities	固定負債	CurrentYearInstant_NonConsolidatedMember	円	51852000000
+jppfs_cor:Liabilities	負債	CurrentYearInstant_NonConsolidatedMember	円	228085000000
 jppfs_cor:CapitalStock	資本金	CurrentYearInstant_NonConsolidatedMember	円	51576000000
 jppfs_cor:LegalCapitalSurplus	資本準備金	CurrentYearInstant_NonConsolidatedMember	円	19924000000
 jppfs_cor:OtherCapitalSurplus	その他資本剰余金	CurrentYearInstant_NonConsolidatedMember	円	321861000000
@@ -386,6 +403,7 @@ jppfs_cor:CapitalSurplus	資本剰余金	CurrentYearInstant_NonConsolidatedMembe
 jppfs_cor:TreasuryStock	自己株式	CurrentYearInstant_NonConsolidatedMember	円	-36224000000
 jppfs_cor:ShareholdersEquity	株主資本	CurrentYearInstant_NonConsolidatedMember	円	410262000000
 jppfs_cor:SubscriptionRightsToShares	新株予約権	CurrentYearInstant_NonConsolidatedMember	円	286000000
+jppfs_cor:LiabilitiesAndNetAssets	負債純資産	CurrentYearInstant_NonConsolidatedMember	円	638635000000
 jppfs_cor:ServiceRevenueRevOA	役務収益、売上高、営業活動による収益	CurrentYearDuration_NonConsolidatedMember	円	744000000
 jppfs_cor:OperatingRevenue1	営業収益	CurrentYearDuration_NonConsolidatedMember	円	41306000000
 jppfs_cor:OperatingIncome	営業利益又は営業損失（△）	CurrentYearDuration_NonConsolidatedMember	円	33884000000
@@ -583,6 +601,8 @@ jpcrp_cor:RevenuesFromExternalCustomersInformationForEachRegionTextBlock	売上�
 jpcrp_cor:AnnexedConsolidatedDetailedScheduleOfCorporateBondsTextBlock	社債明細表、連結財務諸表 [テキストブロック]	CurrentYearDuration	－	【社債明細表】会社名銘柄発行年月日当期首残高(百万円)当期末残高(百万円)利率(％)担保償還期限㈱三越伊勢丹ホールディングス第６回無担保普通社債2017年８月31日10,00010,0000.41無担保社債2027年８月31日㈱三越伊勢丹ホールディングス第７回無担保普通社債2018年５月25日10,00010,0000.43無担保社債2028年５月25日合計－－20,00020,000－－－ (注) 連結決算日後５年内における１年ごとの償還予定額の総額１年以内(百万円)１年超２年以内(百万円)２年超３年以内(百万円)３年超４年以内(百万円)４年超５年以内(百万円)－10,00010,000－－
 jpcrp_cor:AnnexedConsolidatedDetailedScheduleOfBorrowingsTextBlock	借入金等明細表、連結財務諸表 [テキストブロック]	CurrentYearDuration	－	【借入金等明細表】区分当期首残高(百万円)当期末残高(百万円)平均利率(％)返済期限短期借入金8,0297,0332.05―１年以内に返済予定の長期借入金33,30010,0000.36―１年以内に返済予定のリース債務1,9401,9294.11―長期借入金(１年以内に返済予定のものを除く)25,00031,2001.30 2027年９月～ 2031年３月リース債務(１年以内に返済予定のものを除く)5,7535,6573.97 2027年１月～ 2032年11月その他の有利子負債－－－―合計74,02355,820－― (注) １　「平均利率」については、借入金等の期末残高に対する加重平均利率を記載しております。２　国際財務報告基準（ＩＦＲＳ）に準拠した財務諸表を連結している在外子会社を除き、リース料総額に含まれる利息相当額を控除する前の金額でリース債務を連結貸借対照表に計上しております。当該リース債務については、平均利率の算定上含めておりません。３　国際財務報告基準（ＩＦＲＳ）に準拠した財務諸表を連結している在外連結子会社について、ＩＦＲＳ第16号「リース」を適用しております。 区分１年超２年以内(百万円)２年超３年以内(百万円)３年超４年以内(百万円)４年超５年以内 (百万円)長期借入金16,500－－14,700リース債務2,0742,1001,145236
 jpcrp_cor:StatementOfChangesInEquityTextBlock	株主資本等変動計算書 [テキストブロック]	CurrentYearDuration	－	③ 【株主資本等変動計算書】  前事業年度(自 2024年４月１日　至 2025年３月31日) (単位：百万円) 株主資本資本金資本剰余金利益剰余金資本準備金その他資本剰余金資本剰余金合計その他利益剰余金利益剰余金合計繰越利益剰余金当期首残高51,47019,818378,244398,06240,28640,286当期変動額      新株の発行7575－75－－剰余金の配当－－－－△17,161△17,161当期純利益－－－－17,56117,561自己株式の取得－－－－－－自己株式の処分－－142142－－自己株式の消却－－△29,357△29,357－－株主資本以外の項目の当期変動額（純額）－－－－－－当期変動額合計7575△29,215△29,139400400当期末残高51,54619,894349,028368,92340,68640,686   株主資本評価・換算差額等新株予約権純資産合計自己株式株主資本合計その他有価証券評価差額金評価・換算差額等合計当期首残高△32,993456,825－－499457,325当期変動額      新株の発行－151－－－151剰余金の配当－△17,161－－－△17,161当期純利益－17,561－－－17,561自己株式の取得△25,015△25,015－－－△25,015自己株式の処分131273－－－273自己株式の消却29,357－－－－－株主資本以外の項目の当期変動額（純額）－－－－△152△152当期変動額合計4,473△24,189－－△152△24,342当期末残高△28,520432,635－－346432,982     当事業年度(自 2025年４月１日　至 2026年３月31日) (単位：百万円) 株主資本資本金資本剰余金利益剰余金資本準備金その他資本剰余金資本剰余金合計その他利益剰余金利益剰余金合計繰越利益剰余金当期首残高51,54619,894349,028368,92340,68640,686当期変動額      新株の発行2929－29－－剰余金の配当－－－－△21,549△21,549当期純利益－－－－33,98833,988自己株式の取得－－－－－－自己株式の処分－－00－－自己株式の消却－－△27,167△27,167－－株主資本以外の項目の当期変動額（純額）－－－－－－当期変動額合計2929△27,167△27,13712,43812,438当期末残高51,57619,924321,861341,78553,12553,125   株主資本評価・換算差額等新株予約権純資産合計自己株式株主資本合計その他有価証券評価差額金評価・換算差額等合計当期首残高△28,520432,635－－346432,982当期変動額      新株の発行－59－－－59剰余金の配当－△21,549－－－△21,549当期純利益－33,988－－－33,988自己株式の取得△35,110△35,110－－－△35,110自己株式の処分238239－－－239自己株式の消却27,167－－－－－株主資本以外の項目の当期変動額（純額）－－－－△59△59当期変動額合計△7,704△22,373－－△59△22,432当期末残高△36,224410,262－－286410,549
+jpcrp_cor:NotesRegardingAssetsAndLiabilitiesIncurredFromTransactionsWithAffiliatedEntitiesTextBlock	関係会社に関する資産・負債の注記 [テキストブロック]	CurrentYearInstant_NonConsolidatedMember	－	※１　関係会社に対する資産及び負債区分表示されたもの以外で当該関係会社に対する金銭債権又は金銭債務の金額は、次のとおりであります。  前事業年度(2025年３月31日)当事業年度(2026年３月31日)短期金銭債権7,998百万円13,010百万円短期金銭債務1,646百万円2,988百万円
 jpcrp_cor:NotesRegardingTotalAmountOfOperatingTransactionsFromOrToAffiliatedEntitiesAndTotalAmountOfNonOperatingTransactionsFromOrToAffiliatedEntitiesTextBlock	関係会社との営業取引による取引高の総額及び営業取引以外の取引による取引高の総額の注記 [テキストブロック]	CurrentYearDuration_NonConsolidatedMember	－	※１  関係会社との営業取引及び営業取引以外の取引の取引高の総額は、次のとおりであります。  前事業年度(自  2024年４月１日至  2025年３月31日)当事業年度(自  2025年４月１日至  2026年３月31日)営業取引（営業収益）27,391百万円41,306百万円営業取引（販売費及び一般管理費）906百万円812百万円営業取引以外の取引2,452百万円7,005百万円
 jpcrp_cor:NotesRevenueRecognitionFinancialStatementsTextBlock	収益認識関係、財務諸表 [テキストブロック]	CurrentYearDuration	－	(収益認識関係)顧客との契約から生じる収益を理解するための基礎となる情報収益を理解するための基礎となる情報は、「２財務諸表等　注記事項 （重要な会計方針） ３.収益及び費用の計上基準」に記載のとおりであります。
+jpcrp_cor:ComponentsOfMajorAssetsAndLiabilitiesTextBlock	主な資産及び負債の内容 [テキストブロック]	CurrentYearDuration	－	(2) 【主な資産及び負債の内容】連結財務諸表を作成しているため、記載を省略しております。
 jpcrp_cor:OverviewOfOperationalProceduresForSharesTextBlock	提出会社の株式事務の概要 [テキストブロック]	FilingDateInstant	－	第６ 【提出会社の株式事務の概要】 事業年度４月１日から３月31日まで定時株主総会６月中基準日３月31日剰余金の配当の基準日３月31日、９月30日１単元の株式数100株単元未満株式の買取り・買増し 　　取扱場所東京都府中市日鋼町一丁目１番三菱UFJ信託銀行株式会社　証券代行部　　株主名簿管理人東京都千代田区丸の内一丁目４番５号三菱UFJ信託銀行株式会社　　取次所―　　買取手数料無料公告掲載URLhttps://www.imhds.co.jp(但し、事故、その他の止むを得ない事由によって電子公告による公告をすることができない場合は、日本経済新聞に掲載する方法により行う。)株主に対する特典３月末日及び９月末日現在において、1単元以上保有している株主に対して、それぞれ６月下旬及び12月上旬に「株主様ご優待カード」（買物割引カード）を発行しております。■有効期限６月下旬発行の株主様ご優待カード　翌年７月末日12月上旬発行の株主様ご優待カード　翌年７月末日ただし、12月上旬発行の株主様ご優待カードは同年９月中間期末の株主様名簿に新規登録された株主様を対象に発行いたします。 １.株主様ご優待カードによるお買物ご優待当社グループ各店にて、現金、商品券及び全国百貨店共通商品券、自社クレジットカードで合計100円（消費税を除く）以上のお買物（割引除外品目を除く）について利用限度額内で10％引きの割引を行います。■発行基準ご所有株数ご利用限度額ご優待限度額100株以上300株未満30万円左記のご利用限度額の10％300株以上500株未満40万円500株以上1,000株未満50万円1,000株以上3,000株未満100万円3,000株以上5,000株未満150万円5,000株以上10,000株未満200万円10,000株以上 300万円 なお、12月上旬発行の株主様ご優待カードのご利用限度額は６月下旬発行の株主様ご優待カードの半額となります。■長期保有の特典確定日に300株以上かつ２年以上継続所有の株主様は上記ご利用限度額が２倍となります。 ２.株主様ご優待カード提示によるご優待当社グループの百貨店の各店舗、その他のグループ店舗（レストラン施設、スーパーマーケット等）、契約施設（ホテル・美術館）等において株主様ご優待カードの提示により、現金、商品券及び全国百貨店共通商品券で合計100円（消費税を除く）以上の施設のご利用（割引除外品目を除く）で割引やグループ百貨店各店舗の駐車場において無料駐車時間１時間延長サービスを受けることができます。（ただし、商品券及び全国百貨店共通商品券は一部店舗・施設ではご利用いただけません。） (注)　当会社の株主は、その有する単元未満株式について、次に掲げる権利以外の権利を行使することはできません。(1) 会社法第189条第２項各号に掲げる権利(2) 会社法第166条第１項の規定による請求をする権利(3) 株主の有する株式数に応じて募集株式の割当て及び募集新株予約権の割当てを受ける権利(4) 単元未満株式の売渡を請求する権利
