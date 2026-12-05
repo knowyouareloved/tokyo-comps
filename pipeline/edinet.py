@@ -1,0 +1,150 @@
+"""Minimal EDINET API v2 client: filing lists by date, and the XBRL-to-CSV zip
+for one document. The API key comes from the EDINET_API_KEY environment
+variable only and is scrubbed from anything that could be logged."""
+from __future__ import annotations
+
+import datetime as dt
+import json
+import os
+import re
+import time
+from pathlib import Path
+
+import requests
+
+BASE = "https://api.edinet-fsa.go.jp/api/v2"
+ANNUAL_REPORT = "120"       # 有価証券報告書
+ANNUAL_REPORT_AMENDED = "130"  # 訂正有価証券報告書
+
+_KEY_RE = re.compile(r"(Subscription-Key=)[^&\s'\"]+", re.I)
+
+
+class EdinetError(RuntimeError):
+    pass
+
+
+def redact(text: str, key: str | None = None) -> str:
+    text = _KEY_RE.sub(r"\1***", str(text))
+    if key:
+        text = text.replace(key, "***")
+    return text
+
+
+class Edinet:
+    def __init__(self, key: str | None = None, cache_dir: str | Path = "cache",
+                 session: requests.Session | None = None, min_interval: float = 1.0,
+                 retries: int = 4, today: dt.date | None = None):
+        self.key = key if key is not None else os.environ.get("EDINET_API_KEY", "")
+        if not self.key:
+            raise EdinetError("EDINET_API_KEY is not set. Get a free key at "
+                              "https://api.edinet-fsa.go.jp/api/auth/index.aspx?mode=1")
+        self.cache = Path(cache_dir)
+        self.s = session or requests.Session()
+        self.min_interval = min_interval
+        self.retries = retries
+        self._last = 0.0
+        self.today = today or dt.date.today()
+
+    # -- HTTP ---------------------------------------------------------------
+    def _get(self, url: str, params: dict) -> requests.Response:
+        params = {**params, "Subscription-Key": self.key}
+        err = None
+        for attempt in range(self.retries):
+            wait = self.min_interval - (time.monotonic() - self._last)
+            if wait > 0:
+                time.sleep(wait)
+            try:
+                r = self.s.get(url, params=params, timeout=60)
+                self._last = time.monotonic()
+                if r.status_code == 200:
+                    return r
+                err = f"HTTP {r.status_code}"
+                if r.status_code in (400, 401, 403, 404):
+                    break
+            except requests.RequestException as e:  # network hiccup
+                self._last = time.monotonic()
+                err = repr(e)
+            time.sleep(min(2 ** attempt * 2, 30))
+        raise EdinetError(redact(f"EDINET request failed ({err}): {url}", self.key))
+
+    def documents(self, date: dt.date) -> list[dict]:
+        """All filings submitted on `date`. Days older than 2 days are cached."""
+        path = self.cache / "lists" / f"{date.isoformat()}.json"
+        if path.exists():
+            return json.loads(path.read_text(encoding="utf-8"))
+        r = self._get(f"{BASE}/documents.json", {"date": date.isoformat(), "type": 2})
+        body = r.json()
+        meta = body.get("metadata", {})
+        status = str(meta.get("status", body.get("StatusCode", "200")))
+        if status != "200":
+            raise EdinetError(redact(f"EDINET list error for {date}: {meta.get('message') or body}", self.key))
+        results = body.get("results") or []
+        if (self.today - date).days > 2:
+            path.parent.mkdir(parents=True, exist_ok=True)
+            path.write_text(json.dumps(results, ensure_ascii=False), encoding="utf-8")
+        return results
+
+    def csv_zip(self, doc_id: str) -> bytes:
+        path = self.cache / "docs" / f"{doc_id}.zip"
+        if path.exists():
+            return path.read_bytes()
+        r = self._get(f"{BASE}/documents/{doc_id}", {"type": 5})
+        if "zip" not in r.headers.get("Content-Type", "zip") and r.content[:2] != b"PK":
+            raise EdinetError(redact(f"EDINET returned no zip for {doc_id}: {r.text[:200]}", self.key))
+        path.parent.mkdir(parents=True, exist_ok=True)
+        path.write_bytes(r.content)
+        return r.content
+
+
+# -- filing discovery -------------------------------------------------------
+def _rank(rec: dict) -> tuple:
+    # latest fiscal period first; for the same period an original annual
+    # report beats an amendment; then the later filing
+    return (rec.get("period_end") or rec["filing_date"], rec["doc_type"] == ANNUAL_REPORT,
+            rec["filing_date"])
+
+
+def _is_better(new: dict, old: dict | None) -> bool:
+    return old is None or _rank(new) > _rank(old)
+
+
+def scan_filings(client: Edinet, codes: list[str], state: dict, max_days: int = 400,
+                 log=print) -> dict:
+    """Update `state` (contents of data/filings.json) with the latest annual
+    report per 4-digit code, scanning only days not scanned before."""
+    today = client.today
+    floor = today - dt.timedelta(days=max_days)
+    scanned = state.get("scanned_through")
+    start = max(floor, dt.date.fromisoformat(scanned) + dt.timedelta(days=1)) if scanned else floor
+    # re-check the last 2 days every run: same-day lists can still grow
+    if scanned:
+        start = min(start, dt.date.fromisoformat(scanned) - dt.timedelta(days=1))
+        start = max(start, floor)
+    wanted = {c + "0": c for c in codes}
+    filings = state.setdefault("filings", {})
+    day, n = start, 0
+    while day <= today:
+        for doc in client.documents(day):
+            sec = (doc.get("secCode") or "").strip()
+            if sec not in wanted or doc.get("docTypeCode") not in (ANNUAL_REPORT, ANNUAL_REPORT_AMENDED):
+                continue
+            if str(doc.get("withdrawalStatus", "0")) != "0":
+                continue
+            rec = {
+                "doc_id": doc["docID"],
+                "doc_type": doc["docTypeCode"],
+                "edinet_code": doc.get("edinetCode"),
+                "filer_name": doc.get("filerName"),
+                "filing_date": (doc.get("submitDateTime") or day.isoformat())[:10],
+                "period_end": doc.get("periodEnd"),
+                "csv": str(doc.get("csvFlag", "1")) == "1",
+            }
+            code = wanted[sec]
+            if _is_better(rec, filings.get(code)):
+                filings[code] = rec
+        day += dt.timedelta(days=1)
+        n += 1
+        if n % 50 == 0:
+            log(f"  scanned {n} days (up to {day - dt.timedelta(days=1)})")
+    state["scanned_through"] = today.isoformat()
+    return state

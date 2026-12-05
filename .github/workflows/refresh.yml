@@ -1,0 +1,60 @@
+name: Refresh comps data
+
+on:
+  schedule:
+    - cron: "17 2 3 * *"   # 3rd of each month, 02:17 UTC (11:17 JST)
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: refresh
+  cancel-in-progress: false
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - run: pip install -r requirements.txt
+
+      - name: Check EDINET key
+        env:
+          EDINET_API_KEY: ${{ secrets.EDINET_API_KEY }}
+        run: |
+          if [ -z "$EDINET_API_KEY" ]; then
+            echo "::error::Repository secret EDINET_API_KEY is missing. Add it under Settings > Secrets and variables > Actions."
+            exit 1
+          fi
+
+      - name: Restore EDINET cache
+        uses: actions/cache@v4
+        with:
+          path: cache
+          key: edinet-${{ github.run_id }}
+          restore-keys: edinet-
+
+      - name: Build data/comps.json
+        env:
+          EDINET_API_KEY: ${{ secrets.EDINET_API_KEY }}
+        run: python -m pipeline.build --report
+
+      - name: Commit data if changed
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/comps.json data/filings.json
+          if git diff --cached --quiet; then
+            echo "No data changes."
+          else
+            git commit -m "Refresh comps data ($(date -u +%Y-%m-%d))"
+            git push
+          fi

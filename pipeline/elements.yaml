@@ -1,0 +1,142 @@
+# XBRL element IDs per metric, tried in order. The first element found in the
+# filing's current-year consolidated context wins, and its ID is recorded as
+# provenance. Fix mappings here after a real run (python -m pipeline.build --report).
+#
+# Prefixes: jppfs_cor = Japanese GAAP financial statements, jpigp_cor = IFRS,
+# jpcrp_cor = the "summary of business results" table in the annual report
+# (covers IFRS / US GAAP filers whose full statements are not tagged in detail).
+
+duration_contexts: [CurrentYearDuration]
+instant_contexts: [CurrentYearInstant]
+
+metrics:
+  revenue:
+    period: duration
+    candidates:
+      - jpigp_cor:RevenueIFRS
+      - jpigp_cor:NetSalesIFRS
+      - jpigp_cor:SalesRevenuesIFRS
+      - jpigp_cor:OperatingRevenueIFRS
+      - jpigp_cor:TotalNetRevenuesIFRS
+      - jppfs_cor:NetSales
+      - jppfs_cor:OperatingRevenue1
+      - jppfs_cor:OperatingRevenue2
+      - jppfs_cor:Revenue
+      - jpcrp_cor:RevenueIFRSSummaryOfBusinessResults
+      - jpcrp_cor:NetSalesIFRSSummaryOfBusinessResults
+      - jpcrp_cor:RevenuesUSGAAPSummaryOfBusinessResults
+      - jpcrp_cor:NetSalesSummaryOfBusinessResults
+      - jpcrp_cor:OperatingRevenue1SummaryOfBusinessResults
+      - jpcrp_cor:RevenueSummaryOfBusinessResults
+
+  operating_income:
+    period: duration
+    candidates:
+      - jpigp_cor:OperatingProfitLossIFRS
+      - jppfs_cor:OperatingIncome
+      - jppfs_cor:OperatingProfit
+      - jpcrp_cor:OperatingProfitLossIFRSSummaryOfBusinessResults
+      - jpcrp_cor:OperatingIncomeLossUSGAAPSummaryOfBusinessResults
+      - jpcrp_cor:OperatingIncomeLossSummaryOfBusinessResults
+
+  d_and_a:
+    period: duration
+    candidates:
+      - jpigp_cor:DepreciationAndAmortizationOpeCFIFRS
+      - jppfs_cor:DepreciationAndAmortizationOpeCF
+      - jppfs_cor:DepreciationOpeCF
+
+  net_income:
+    period: duration
+    candidates:
+      - jpigp_cor:ProfitLossAttributableToOwnersOfParentIFRS
+      - jppfs_cor:ProfitLossAttributableToOwnersOfParent
+      - jpcrp_cor:ProfitLossAttributableToOwnersOfParentIFRSSummaryOfBusinessResults
+      - jpcrp_cor:NetIncomeLossAttributableToOwnersOfParentUSGAAPSummaryOfBusinessResults
+      - jpcrp_cor:ProfitLossAttributableToOwnersOfParentSummaryOfBusinessResults
+
+  total_equity:
+    period: instant
+    candidates:
+      - jpigp_cor:EquityAttributableToOwnersOfParentIFRS
+      - jpcrp_cor:EquityAttributableToOwnersOfParentIFRSSummaryOfBusinessResults
+      - jpcrp_cor:EquityAttributableToOwnersOfParentUSGAAPSummaryOfBusinessResults
+    # Japanese GAAP has no single "owners' equity" line: it is derived in
+    # parse.py as NetAssets - NonControllingInterests - SubscriptionRightsToShares.
+
+  cash:
+    period: instant
+    candidates:
+      - jpigp_cor:CashAndCashEquivalentsIFRS
+      - jppfs_cor:CashAndCashEquivalents
+      - jpcrp_cor:CashAndCashEquivalentsIFRSSummaryOfBusinessResults
+      - jpcrp_cor:CashAndCashEquivalentsUSGAAPSummaryOfBusinessResults
+      - jpcrp_cor:CashAndCashEquivalentsSummaryOfBusinessResults
+      - jppfs_cor:CashAndDeposits
+
+  non_controlling_interests:
+    period: instant
+    candidates:
+      - jpigp_cor:NonControllingInterestsIFRS
+      - jppfs_cor:NonControllingInterests
+
+# Total debt = sum of the components below. Each component takes the first
+# alias found; components not reported count as zero. Lease liabilities are
+# included for every standard so EV stays consistent with EBITDA (under IFRS 16
+# lease costs sit in D&A, so the lease liability belongs in EV).
+debt_components:
+  short_term_borrowings:
+    - jpigp_cor:BorrowingsCLIFRS
+    - jpigp_cor:BondsAndBorrowingsCLIFRS
+    - jpigp_cor:InterestBearingLiabilitiesCLIFRS
+    - jppfs_cor:ShortTermBorrowings
+    - jppfs_cor:ShortTermLoansPayable
+  commercial_paper:
+    - jppfs_cor:CommercialPapersLiabilities
+  current_bonds:
+    - jpigp_cor:BondsPayableCLIFRS
+    - jppfs_cor:CurrentPortionOfBonds
+  current_long_term_borrowings:
+    - jppfs_cor:CurrentPortionOfLongTermBorrowings
+    - jppfs_cor:CurrentPortionOfLongTermLoansPayable
+  long_term_borrowings:
+    - jpigp_cor:BorrowingsNCLIFRS
+    - jpigp_cor:BondsAndBorrowingsNCLIFRS
+    - jpigp_cor:InterestBearingLiabilitiesNCLIFRS
+    - jppfs_cor:LongTermBorrowings
+    - jppfs_cor:LongTermLoansPayable
+  bonds:
+    - jpigp_cor:BondsPayableNCLIFRS
+    - jppfs_cor:BondsPayable
+  lease_current:
+    - jpigp_cor:LeaseLiabilitiesCLIFRS
+    - jppfs_cor:LeaseObligationsCL
+    - jppfs_cor:LeaseLiabilitiesCL
+  lease_noncurrent:
+    - jpigp_cor:LeaseLiabilitiesNCLIFRS
+    - jppfs_cor:LeaseObligationsNCL
+    - jppfs_cor:LeaseLiabilitiesNCL
+
+# Share counts come from the corporate-information section (提出会社の状況),
+# which uses fiscal-year-end or filing-date instants, sometimes with share-class
+# members. Year-end context is preferred.
+shares:
+  contexts: [CurrentYearInstant, FilingDateInstant]
+  issued:
+    - jpcrp_cor:NumberOfIssuedSharesAsOfFiscalYearEndIssuedSharesTotalNumberOfSharesEtc
+    - jpcrp_cor:TotalNumberOfIssuedSharesSummaryOfBusinessResults
+    - jpcrp_cor:NumberOfIssuedSharesAsOfFilingDateIssuedSharesTotalNumberOfSharesEtc
+  treasury:
+    - jpcrp_cor:TotalNumberOfSharesHeldTreasurySharesEtc
+    - jpcrp_cor:NumberOfSharesHeldInOwnNameTreasurySharesEtc
+
+# Japanese GAAP owners' equity components
+jgaap_equity:
+  net_assets: jppfs_cor:NetAssets
+  non_controlling: jppfs_cor:NonControllingInterests
+  subscription_rights: jppfs_cor:SubscriptionRightsToShares
+
+dei:
+  accounting_standard: jpdei_cor:AccountingStandardsDEI
+  fiscal_year_end: jpdei_cor:CurrentFiscalYearEndDateDEI
+  consolidated: jpdei_cor:WhetherConsolidatedFinancialStatementsArePreparedDEI

@@ -1,0 +1,95 @@
+# tokyo comps — build spec (shared by both agents)
+
+Owner: Hiroyuki Sen (GitHub knowyouareloved). Repo: knowyouareloved/tokyo-comps.
+Live: https://knowyouareloved.github.io/tokyo-comps/
+
+Trading comparables for Japanese listed companies, built on EDINET filings.
+Pick a company, see its peers' multiples, and get an implied valuation range
+("football field") in English or Japanese.
+
+## Golden rule
+Never invent financial data. The shipped site only shows numbers the pipeline
+computed from EDINET + a price feed. Test fixtures are synthetic and clearly
+labelled SYNTHETIC; they never end up in `data/comps.json`.
+
+## Layout
+```
+tokyo-comps/
+  index.html  app.js  styles.css      # static site (agent B), no build step, no deps
+  src/  (optional JS modules: i18n.js, stats.js, chart.js)
+  data/universe.json                  # hand-written, both agents read it
+  data/comps.json                     # written ONLY by the pipeline
+  pipeline/                           # python (agent A)
+    edinet.py  parse.py  prices.py  build.py  elements.yaml
+  tests/  (python: pytest; js: tests/*.mjs run with node)
+  .github/workflows/refresh.yml       # monthly + manual: runs pipeline, commits data
+  .github/workflows/ci.yml            # pytest + node tests on push
+  README.md  LICENSE (MIT, Hiroyuki Sen)
+```
+
+## data/universe.json (already written — see file)
+Sectors with peer sets keyed by 4-digit TSE code. Banks/insurers are
+deliberately excluded (EV multiples don't apply to balance-sheet businesses);
+README explains this.
+
+## data/comps.json — the contract
+```json
+{
+  "generated_at": "2027-01-05T03:00:00Z",
+  "source_note": "出典：EDINET（金融庁） / Source: EDINET, Financial Services Agency of Japan. Prices: <provider>",
+  "currency": "JPY",
+  "companies": {
+    "7203": {
+      "code": "7203",
+      "name_en": "Toyota Motor", "name_ja": "トヨタ自動車",
+      "sector": "autos",
+      "edinet_code": "E02144",            // as found in the filing list
+      "doc_id": "S100XXXX",               // annual report used
+      "filing_date": "2026-06-18",
+      "fiscal_year_end": "2026-03-31",
+      "accounting": "IFRS" | "JGAAP" | "USGAAP",
+      "units": "JPY",                     // all money values in yen (not millions)
+      "financials": {
+        "revenue": 0, "operating_income": 0, "d_and_a": 0, "ebitda": 0,
+        "net_income": 0,                  // attributable to owners of parent
+        "total_equity": 0,                // attributable to owners of parent
+        "cash": 0, "total_debt": 0, "non_controlling_interests": 0,
+        "shares_outstanding": 0           // issued minus treasury, at FY end
+      },
+      "market": {
+        "price": 0, "price_date": "2027-01-04",
+        "high_52w": 0, "low_52w": 0,
+        "market_cap": 0,                  // price * shares_outstanding
+        "enterprise_value": 0             // mcap + debt + NCI - cash
+      },
+      "multiples": {                      // null when undefined (neg denominator / missing)
+        "ev_sales": 0, "ev_ebitda": 0, "pe": 0, "pb": 0
+      },
+      "flags": ["d_and_a_missing", ...],  // anything the reader should know
+      "provenance": { "revenue": "jpcrp_cor:NetSalesSummaryOfBusinessResults", ... }
+    }
+  }
+}
+```
+Rules: multiples are null if denominator <= 0 or an input is missing. EBITDA =
+operating income + D&A (from the cash-flow statement). `provenance` records the
+XBRL element ID each number came from, so every figure is traceable.
+
+## Front-end valuation logic (agent B)
+For a target T with chosen peers P (default: its sector minus T; user can toggle peers):
+- For each multiple m in [ev_sales, ev_ebitda, pe, pb], take non-null peer values,
+  compute min, 25th pct, median, 75th pct, max (linear interpolation percentiles).
+- Implied share price for T at multiple x:
+  - EV multiples: equity = x * T.metric − debt − NCI + cash; price = equity / shares
+  - P/E: price = x * net_income / shares ; P/B: price = x * total_equity / shares
+- Football field: one horizontal bar per method spanning 25th→75th implied price,
+  whisker/marker for median, plus a "52-week trading range" bar, plus a vertical
+  line at the current price. Skip a method if < 2 peer values or T's metric <= 0,
+  and say why.
+- Also show: comps table (peers + target row highlighted, sortable), the stats rows,
+  "data as of" + source attribution + doc links to EDINET for each company.
+- EN/JA toggle (all UI strings in an i18n dict; company names in both).
+- Numbers: yen with ¥ and 兆/億 or tn/bn formatting per language; multiples to 1 dp with "x".
+
+If data/comps.json is missing or empty, the site must show a clear
+"data not generated yet" state (not broken UI). Never ship sample numbers in the site.

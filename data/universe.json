@@ -1,0 +1,54 @@
+{
+  "note": "Peer sets by sector, keyed by 4-digit TSE code. Banks and insurers are excluded on purpose: EV multiples don't describe balance-sheet businesses.",
+  "sectors": {
+    "autos": {
+      "name_en": "Automakers", "name_ja": "自動車",
+      "companies": {
+        "7203": {"name_en": "Toyota Motor", "name_ja": "トヨタ自動車"},
+        "7267": {"name_en": "Honda Motor", "name_ja": "本田技研工業"},
+        "7201": {"name_en": "Nissan Motor", "name_ja": "日産自動車"},
+        "7269": {"name_en": "Suzuki Motor", "name_ja": "スズキ"},
+        "7270": {"name_en": "Subaru", "name_ja": "SUBARU"},
+        "7261": {"name_en": "Mazda Motor", "name_ja": "マツダ"}
+      }
+    },
+    "trading": {
+      "name_en": "Trading houses (sogo shosha)", "name_ja": "総合商社",
+      "companies": {
+        "8058": {"name_en": "Mitsubishi Corporation", "name_ja": "三菱商事"},
+        "8031": {"name_en": "Mitsui & Co.", "name_ja": "三井物産"},
+        "8001": {"name_en": "ITOCHU", "name_ja": "伊藤忠商事"},
+        "8053": {"name_en": "Sumitomo Corporation", "name_ja": "住友商事"},
+        "8002": {"name_en": "Marubeni", "name_ja": "丸紅"}
+      }
+    },
+    "electronics": {
+      "name_en": "Electronics & industrials", "name_ja": "電機",
+      "companies": {
+        "6758": {"name_en": "Sony Group", "name_ja": "ソニーグループ"},
+        "6501": {"name_en": "Hitachi", "name_ja": "日立製作所"},
+        "6752": {"name_en": "Panasonic Holdings", "name_ja": "パナソニック ホールディングス"},
+        "6503": {"name_en": "Mitsubishi Electric", "name_ja": "三菱電機"},
+        "6702": {"name_en": "Fujitsu", "name_ja": "富士通"}
+      }
+    },
+    "telecom": {
+      "name_en": "Telecom", "name_ja": "通信",
+      "companies": {
+        "9432": {"name_en": "NTT", "name_ja": "NTT"},
+        "9433": {"name_en": "KDDI", "name_ja": "KDDI"},
+        "9434": {"name_en": "SoftBank Corp.", "name_ja": "ソフトバンク"}
+      }
+    },
+    "retail": {
+      "name_en": "Retail", "name_ja": "小売",
+      "companies": {
+        "9983": {"name_en": "Fast Retailing", "name_ja": "ファーストリテイリング"},
+        "3382": {"name_en": "Seven & i Holdings", "name_ja": "セブン＆アイ・ホールディングス"},
+        "8267": {"name_en": "AEON", "name_ja": "イオン"},
+        "7532": {"name_en": "Pan Pacific International", "name_ja": "パン・パシフィック・インターナショナルホールディングス"},
+        "3099": {"name_en": "Isetan Mitsukoshi Holdings", "name_ja": "三越伊勢丹ホールディングス"}
+      }
+    }
+  }
+}
