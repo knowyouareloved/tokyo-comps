@@ -1,10 +1,23 @@
-"""Latest close and 52-week range for a TSE code. Yahoo Finance's chart
-endpoint first, Stooq's daily CSV as fallback. Fails soft: returns None."""
+"""Latest close and 52-week range for TSE codes. Fails soft per company.
+
+Providers, tried in order for each code still missing a quote:
+  1. Yahoo Finance via the `yfinance` package (handles Yahoo's cookie/crumb,
+     which the bare chart endpoint now needs from cloud runners), one batched
+     request for all codes.
+  2. Google Finance quote page (https://www.google.com/finance/quote/7203:TYO):
+     last price from data-last-price, 52-week range from "Year range".
+  3. Stooq daily CSV.
+Every failure is logged to stderr with the provider, code and reason, so a
+missing price can be explained from the Actions log.
+"""
 from __future__ import annotations
 
 import csv
 import datetime as dt
+import html
 import io
+import re
+import sys
 import time
 
 import requests
@@ -14,7 +27,13 @@ UA = ("Mozilla/5.0 (Macintosh; Intel Mac OS X 14_0) AppleWebKit/537.36 "
       "(KHTML, like Gecko) Chrome/126.0 Safari/537.36")
 
 
+def _log(msg: str) -> None:
+    print(f"  [prices] {msg}", file=sys.stderr)
+
+
+# -- parsers (pure, unit-tested) ---------------------------------------------
 def from_yahoo_json(body: dict) -> dict | None:
+    """Yahoo v8 chart JSON (kept for tests / manual use)."""
     res = (body.get("chart") or {}).get("result") or []
     if not res:
         return None
@@ -37,6 +56,51 @@ def from_yahoo_json(body: dict) -> dict | None:
     }
 
 
+def from_history_rows(rows: list[tuple[dt.date, float, float, float]], provider: str) -> dict | None:
+    """rows = [(date, high, low, close)] oldest first, any length; the 52-week
+    range uses the last 365 days."""
+    rows = [r for r in rows if r[3] is not None and r[3] == r[3]]  # drop None/NaN closes
+    if not rows:
+        return None
+    last = rows[-1]
+    cutoff = last[0] - dt.timedelta(days=365)
+    year = [r for r in rows if r[0] >= cutoff]
+    highs = [r[1] for r in year if r[1] is not None and r[1] == r[1]]
+    lows = [r[2] for r in year if r[2] is not None and r[2] == r[2]]
+    return {
+        "price": float(last[3]),
+        "price_date": last[0].isoformat(),
+        "high_52w": float(max(highs)) if highs else None,
+        "low_52w": float(min(lows)) if lows else None,
+        "provider": provider,
+    }
+
+
+_NUM = r"[¥￥]?\s*([0-9][0-9,]*(?:\.[0-9]+)?)"
+
+
+def from_google_html(text: str) -> dict | None:
+    """Google Finance quote page. The main quote block carries
+    data-last-price and data-last-normal-market-timestamp attributes; the
+    stats table has a "Year range" row like "¥2,226.00 - ¥3,891.00"."""
+    m = re.search(r'data-last-price="([0-9.]+)"', text)
+    if not m:
+        return None
+    price = float(m.group(1))
+    date = None
+    ts = re.search(r'data-last-normal-market-timestamp="([0-9]+)"', text)
+    if ts:
+        date = dt.datetime.fromtimestamp(int(ts.group(1)), JST).date().isoformat()
+    hi = lo = None
+    plain = html.unescape(re.sub(r"<[^>]+>", " ", text))
+    yr = re.search(r"Year range\s+" + _NUM + r"\s*[-–]\s*" + _NUM, plain)
+    if yr:
+        lo = float(yr.group(1).replace(",", ""))
+        hi = float(yr.group(2).replace(",", ""))
+    return {"price": price, "price_date": date, "high_52w": hi, "low_52w": lo,
+            "provider": "Google Finance"}
+
+
 def from_stooq_csv(text: str, today: dt.date | None = None) -> dict | None:
     rows = [r for r in csv.DictReader(io.StringIO(text)) if r.get("Close") not in (None, "", "N/D")]
     if not rows:
@@ -54,24 +118,90 @@ def from_stooq_csv(text: str, today: dt.date | None = None) -> dict | None:
     }
 
 
-def fetch(code: str, session: requests.Session | None = None, pause: float = 0.5) -> dict | None:
-    s = session or requests.Session()
-    headers = {"User-Agent": UA}
+# -- providers ---------------------------------------------------------------
+def yfinance_batch(codes: list[str]) -> dict[str, dict]:
+    """One batched yfinance download for all codes. Returns {code: quote}."""
+    out: dict[str, dict] = {}
     try:
-        r = s.get(f"https://query1.finance.yahoo.com/v8/finance/chart/{code}.T",
-                  params={"range": "1y", "interval": "1d"}, headers=headers, timeout=30)
-        if r.status_code == 200:
-            out = from_yahoo_json(r.json())
-            if out:
-                return out
-    except (requests.RequestException, ValueError):
-        pass
-    time.sleep(pause)
+        import yfinance as yf  # optional at import time so tests run without it
+    except ImportError as e:
+        _log(f"yfinance unavailable: {e}")
+        return out
+    tickers = [f"{c}.T" for c in codes]
+    try:
+        df = yf.download(tickers, period="1y", interval="1d", group_by="ticker",
+                         auto_adjust=False, progress=False, threads=False)
+    except Exception as e:  # network / rate limit / parsing
+        _log(f"yfinance batch failed: {type(e).__name__}: {str(e)[:200]}")
+        return out
+    for c, t in zip(codes, tickers):
+        try:
+            cols = getattr(df.columns, "get_level_values", None)
+            sub = df[t] if cols is not None and getattr(df.columns, "nlevels", 1) > 1 \
+                and t in df.columns.get_level_values(0) else df
+            sub = sub.dropna(subset=["Close"])
+            rows = [(idx.date(), r["High"], r["Low"], r["Close"]) for idx, r in sub.iterrows()]
+            q = from_history_rows(rows, "Yahoo Finance (yfinance)")
+            if q:
+                out[c] = q
+            else:
+                _log(f"yfinance {c}: no rows")
+        except Exception as e:
+            _log(f"yfinance {c}: {type(e).__name__}: {str(e)[:120]}")
+    return out
+
+
+def google(code: str, s: requests.Session) -> dict | None:
+    url = f"https://www.google.com/finance/quote/{code}:TYO"
+    try:
+        r = s.get(url, headers={"User-Agent": UA, "Accept-Language": "en-US,en;q=0.9"},
+                  params={"hl": "en"}, timeout=30)
+    except requests.RequestException as e:
+        _log(f"google {code}: {type(e).__name__}")
+        return None
+    if r.status_code != 200:
+        _log(f"google {code}: HTTP {r.status_code}")
+        return None
+    q = from_google_html(r.text)
+    if not q:
+        _log(f"google {code}: price not found in page ({len(r.text)} bytes)")
+    return q
+
+
+def stooq(code: str, s: requests.Session) -> dict | None:
     try:
         r = s.get("https://stooq.com/q/d/l/", params={"s": f"{code}.jp", "i": "d"},
-                  headers=headers, timeout=30)
-        if r.status_code == 200 and r.text.startswith("Date"):
-            return from_stooq_csv(r.text)
-    except requests.RequestException:
-        pass
-    return None
+                  headers={"User-Agent": UA}, timeout=30)
+    except requests.RequestException as e:
+        _log(f"stooq {code}: {type(e).__name__}")
+        return None
+    if r.status_code != 200 or not r.text.startswith("Date"):
+        _log(f"stooq {code}: HTTP {r.status_code} {r.text[:60]!r}")
+        return None
+    return from_stooq_csv(r.text)
+
+
+def fetch_all(codes: list[str], session: requests.Session | None = None,
+              pause: float = 1.0, batch=yfinance_batch) -> dict[str, dict]:
+    """Quotes for all codes, each from the first provider that works."""
+    s = session or requests.Session()
+    quotes = batch(codes)
+    _log(f"yfinance: {len(quotes)}/{len(codes)} codes")
+    for c in codes:
+        if c in quotes:
+            continue
+        for fn in (google, stooq):
+            q = fn(c, s)
+            time.sleep(pause)
+            if q:
+                quotes[c] = q
+                break
+    missing = [c for c in codes if c not in quotes]
+    if missing:
+        _log(f"no price for: {', '.join(missing)}")
+    return quotes
+
+
+def fetch(code: str, session: requests.Session | None = None, pause: float = 0.5) -> dict | None:
+    """Single-code convenience wrapper."""
+    return fetch_all([code], session, pause).get(code)

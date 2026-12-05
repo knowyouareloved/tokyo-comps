@@ -4,6 +4,7 @@ from __future__ import annotations
 
 import csv
 import io
+import re
 import zipfile
 from dataclasses import dataclass, field
 from pathlib import Path
@@ -36,6 +37,14 @@ class Fact:
     context: str
     unit: str
     raw: str
+    label: str = ""
+
+    @property
+    def local(self) -> str:
+        """Element name without its namespace prefix, so company extension
+        elements (e.g. jpcrp030000-asr_E02144-000:SalesRevenuesIFRS) can be
+        matched by name."""
+        return self.element.split(":", 1)[-1]
 
     def number(self) -> float | None:
         text = self.raw.strip().replace(",", "")
@@ -75,11 +84,16 @@ def read_csv_bytes(data: bytes) -> list[Fact]:
         raise ValueError(f"column {want} missing in EDINET CSV header: {header}")
 
     ie, ic, iu, iv = col("element"), col("context"), col("unit"), col("value")
+    try:
+        il = col("label")
+    except ValueError:
+        il = None
     facts = []
     for r in rows[1:]:
         if len(r) <= max(ie, ic, iu, iv):
             continue
-        facts.append(Fact(r[ie].strip(), r[ic].strip(), r[iu].strip(), r[iv]))
+        label = r[il].strip() if il is not None and len(r) > il else ""
+        facts.append(Fact(r[ie].strip(), r[ic].strip(), r[iu].strip(), r[iv], label))
     return facts
 
 
@@ -128,6 +142,27 @@ class FactIndex:
                         return f.number()
         return None
 
+    def find(self, candidate: str, contexts: list[str]) -> tuple[float | None, str | None]:
+        """Value and the element it came from. `candidate` is either an exact
+        element ID or "re:<regex>" matched against the element's local name
+        in any namespace (standard taxonomies first, then company extensions)."""
+        if not candidate.startswith("re:"):
+            v = self.get(candidate, contexts)
+            return (v, candidate) if v is not None else (None, None)
+        rx = re.compile(candidate[3:])
+        names = [e for e in self.by_element if rx.search(e.split(":", 1)[-1])]
+        names.sort(key=lambda e: (not e.split(":", 1)[0].endswith("_cor"), e))
+        for e in names:
+            v = self.get(e, contexts)
+            if v is not None:
+                return v, e
+        return None, None
+
+    def any_local(self, rx: str, contexts: list[str]) -> bool:
+        r = re.compile(rx)
+        return any(r.search(e.split(":", 1)[-1]) and self.get(e, contexts) is not None
+                   for e in self.by_element)
+
     def text(self, element: str) -> str | None:
         for f in self.by_element.get(element, []):
             if f.raw.strip():
@@ -163,13 +198,17 @@ def parse_facts(facts: list[Fact], cfg: dict | None = None) -> Parsed:
 
     for metric, spec in cfg["metrics"].items():
         fin[metric] = None
-        for i, el in enumerate(spec["candidates"]):
-            v = idx.get(el, ctx[spec["period"]])
+        for cand in spec["candidates"]:
+            v, el = idx.find(cand, ctx[spec["period"]])
             if v is not None:
                 fin[metric] = v
                 prov[metric] = el
                 if "SummaryOfBusinessResults" in el:
                     flags.append(f"{metric}_from_summary")
+                if cand.startswith("re:"):
+                    flags.append(f"{metric}_via_pattern")
+                if metric == "d_and_a" and "Impairment" in el:
+                    flags.append("d_and_a_includes_impairment")
                 break
 
     # Japanese GAAP owners' equity = net assets - NCI - stock acquisition rights
@@ -183,18 +222,25 @@ def parse_facts(facts: list[Fact], cfg: dict | None = None) -> Parsed:
             prov["total_equity"] = f"{je['net_assets']} - {je['non_controlling']} - {je['subscription_rights']}"
 
     # Debt: sum of components, first alias per component
-    total, parts = 0.0, []
+    total, parts, comps = 0.0, [], []
     for comp, aliases in cfg["debt_components"].items():
-        for el in aliases:
-            v = idx.get(el, ctx["instant"])
+        for cand in aliases:
+            v, el = idx.find(cand, ctx["instant"])
             if v is not None:
                 total += v
                 parts.append(el)
+                comps.append(comp)
+                if cand.startswith("re:"):
+                    flags.append(f"debt_{comp}_via_pattern")
                 break
     fin["total_debt"] = total if parts else None
     prov["total_debt"] = " + ".join(parts) if parts else None
     if not parts:
         flags.append("debt_missing")
+    elif all(c.startswith("lease") for c in comps):
+        # only lease liabilities were found: borrowings/bonds are almost
+        # certainly tagged under a name we don't map yet
+        flags.append("debt_leases_only")
 
     # Shares outstanding = issued - treasury
     sh = cfg["shares"]
@@ -217,6 +263,8 @@ def parse_facts(facts: list[Fact], cfg: dict | None = None) -> Parsed:
             flags.append("treasury_shares_missing")
         fin["shares_outstanding"] = issued - (treasury or 0)
         prov["shares_outstanding"] = "shares_issued - treasury_shares"
+        if treasury is not None and not (0.5 * issued <= fin["shares_outstanding"] <= issued):
+            flags.append("shares_outstanding_suspicious")
 
     if fin["non_controlling_interests"] is None:
         fin["non_controlling_interests"] = 0.0
@@ -225,6 +273,11 @@ def parse_facts(facts: list[Fact], cfg: dict | None = None) -> Parsed:
     for m in ("revenue", "operating_income", "d_and_a", "net_income", "total_equity", "cash"):
         if fin.get(m) is None:
             flags.append(f"{m}_missing")
+    if fin.get("operating_income") is None and \
+            not idx.any_local(r"Operating(Profit|Income)", ctx["duration"]):
+        # e.g. the sogo shosha: their IFRS income statement has no operating
+        # profit line at all, so EV/EBITDA is genuinely not measurable
+        flags.append("operating_income_not_presented")
 
     if fin.get("operating_income") is not None and fin.get("d_and_a") is not None:
         fin["ebitda"] = fin["operating_income"] + fin["d_and_a"]
@@ -246,3 +299,34 @@ def parse_facts(facts: list[Fact], cfg: dict | None = None) -> Parsed:
 
 def parse_zip(data: bytes, cfg: dict | None = None) -> Parsed:
     return parse_facts(read_zip(data), cfg)
+
+
+# -- debug dump ---------------------------------------------------------------
+DUMP_KEYWORDS = re.compile(
+    r"revenue|sales|売上|営業収益|operating|営業利益|depreciation|amorti[sz]ation|減価償却|"
+    r"borrow|借入|bond|社債|lease|リース|commercial ?paper|コマーシャル|interest-?bearing|有利子|"
+    r"cash|現金|shares|株式数|自己株式|treasury|non-?controlling|非支配|equity|資本|debt", re.I)
+
+
+def dump_elements(facts: list[Fact], cfg: dict | None = None) -> str:
+    """TSV of current-year facts whose element or label looks relevant: the raw
+    material for fixing elements.yaml without access to EDINET."""
+    cfg = cfg or load_elements()
+    bases = cfg["duration_contexts"] + cfg["instant_contexts"] + ["FilingDateInstant"]
+    out = ["element_id\tlabel\tcontext\tunit\tvalue"]
+    seen = set()
+    for f in facts:
+        if not any(f.context == b or f.context.startswith(b + "_") for b in bases):
+            continue
+        if not (DUMP_KEYWORDS.search(f.local) or DUMP_KEYWORDS.search(f.label)):
+            continue
+        row = (f.element, f.label.replace("\t", " "), f.context, f.unit, f.raw.strip().replace("\t", " "))
+        if row in seen:
+            continue
+        seen.add(row)
+        out.append("\t".join(row))
+    return "\n".join(out) + "\n"
+
+
+def dump_zip(data: bytes, cfg: dict | None = None) -> str:
+    return dump_elements(read_zip(data), cfg)

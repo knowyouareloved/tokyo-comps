@@ -97,21 +97,41 @@ class Edinet:
 
 
 # -- filing discovery -------------------------------------------------------
+STATE_SCHEMA = 2
+
+
 def _rank(rec: dict) -> tuple:
-    # latest fiscal period first; for the same period an original annual
-    # report beats an amendment; then the later filing
-    return (rec.get("period_end") or rec["filing_date"], rec["doc_type"] == ANNUAL_REPORT,
-            rec["filing_date"])
+    # latest fiscal period first, then the later filing
+    return (rec.get("period_end") or "", rec["filing_date"], rec["doc_id"])
 
 
-def _is_better(new: dict, old: dict | None) -> bool:
-    return old is None or _rank(new) > _rank(old)
+def choose(original: dict | None, amendment: dict | None) -> dict | None:
+    """The filing to parse for one company. An amendment (130) never replaces an
+    original annual report (120): amendments are partial re-filings and are
+    often for an older fiscal year. It is used only when no original exists."""
+    return original or amendment
+
+
+def _migrate(state: dict, log=print) -> dict:
+    """Old states kept one record per company, so an amendment could clobber
+    the original. Start those over (cached day lists make the rescan cheap)."""
+    if state.get("schema") == STATE_SCHEMA:
+        return state
+    if state:
+        log("  filings.json predates schema 2: rescanning the full window")
+    return {"schema": STATE_SCHEMA, "originals": {}, "amendments": {}, "filings": {}}
 
 
 def scan_filings(client: Edinet, codes: list[str], state: dict, max_days: int = 400,
                  log=print) -> dict:
     """Update `state` (contents of data/filings.json) with the latest annual
-    report per 4-digit code, scanning only days not scanned before."""
+    report per 4-digit code, scanning only days not scanned before.
+
+    state = {"schema": 2, "scanned_through": "YYYY-MM-DD",
+             "originals": {code: rec}, "amendments": {code: rec},
+             "filings": {code: rec}}   # filings = the one chosen for parsing
+    """
+    state = _migrate(state, log)
     today = client.today
     floor = today - dt.timedelta(days=max_days)
     scanned = state.get("scanned_through")
@@ -121,7 +141,8 @@ def scan_filings(client: Edinet, codes: list[str], state: dict, max_days: int = 
         start = min(start, dt.date.fromisoformat(scanned) - dt.timedelta(days=1))
         start = max(start, floor)
     wanted = {c + "0": c for c in codes}
-    filings = state.setdefault("filings", {})
+    originals = state.setdefault("originals", {})
+    amendments = state.setdefault("amendments", {})
     day, n = start, 0
     while day <= today:
         for doc in client.documents(day):
@@ -140,11 +161,16 @@ def scan_filings(client: Edinet, codes: list[str], state: dict, max_days: int = 
                 "csv": str(doc.get("csvFlag", "1")) == "1",
             }
             code = wanted[sec]
-            if _is_better(rec, filings.get(code)):
-                filings[code] = rec
+            bucket = originals if rec["doc_type"] == ANNUAL_REPORT else amendments
+            old = bucket.get(code)
+            if old is None or _rank(rec) > _rank(old):
+                bucket[code] = rec
         day += dt.timedelta(days=1)
         n += 1
         if n % 50 == 0:
             log(f"  scanned {n} days (up to {day - dt.timedelta(days=1)})")
+    state["filings"] = {c: choose(originals.get(c), amendments.get(c))
+                        for c in sorted(set(originals) | set(amendments))}
     state["scanned_through"] = today.isoformat()
+    state["schema"] = STATE_SCHEMA
     return state

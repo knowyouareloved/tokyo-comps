@@ -3,6 +3,7 @@
     python -m pipeline.build            # scan new filing days, parse, price, write
     python -m pipeline.build --report   # also print what was found per company
     python -m pipeline.build --skip-scan  # reuse data/filings.json as is
+    python -m pipeline.build --dump-elements  # also write data/debug/<code>.tsv
 """
 from __future__ import annotations
 
@@ -36,6 +37,7 @@ def compute_market(fin: dict, quote: dict | None) -> tuple[dict, dict, list]:
     if quote:
         for k in ("price", "price_date", "high_52w", "low_52w"):
             m[k] = quote.get(k)
+        m["provider"] = quote.get("provider")
     else:
         flags.append("price_missing")
     sh = fin.get("shares_outstanding")
@@ -56,11 +58,19 @@ def compute_market(fin: dict, quote: dict | None) -> tuple[dict, dict, list]:
     for k, v in mult.items():
         if v is not None:
             mult[k] = round(v, 4)
+    # sanity checks: numbers this far out usually mean a mapping problem
+    if mult["ev_ebitda"] is not None and mult["ev_ebitda"] > 60:
+        flags.append("ev_ebitda_outlier")
+    if mult["ev_sales"] is not None and mult["ev_sales"] > 20:
+        flags.append("ev_sales_outlier")
+    if ev is not None and ev <= 0:
+        flags.append("ev_non_positive")
     return m, mult, flags
 
 
 def build_company(code: str, meta: dict, sector: str, filing: dict | None,
-                  client: ed.Edinet | None, cfg: dict, quote_fn=px.fetch) -> dict:
+                  client: ed.Edinet | None, cfg: dict, quote_fn=px.fetch,
+                  quote: dict | None = None, dump_dir: Path | None = None) -> dict:
     rec = {
         "code": code, "name_en": meta["name_en"], "name_ja": meta["name_ja"], "sector": sector,
         "edinet_code": None, "doc_id": None, "filing_date": None, "fiscal_year_end": None,
@@ -73,7 +83,13 @@ def build_company(code: str, meta: dict, sector: str, filing: dict | None,
         rec.update(edinet_code=filing.get("edinet_code"), doc_id=filing["doc_id"],
                    filing_date=filing["filing_date"], fiscal_year_end=filing.get("period_end"))
         try:
-            parsed = ps.parse_zip(client.csv_zip(filing["doc_id"]), cfg)
+            data = client.csv_zip(filing["doc_id"])
+            if filing.get("doc_type") == ed.ANNUAL_REPORT_AMENDED:
+                rec["flags"].append("amendment_used")
+            if dump_dir is not None:
+                dump_dir.mkdir(parents=True, exist_ok=True)
+                (dump_dir / f"{code}.tsv").write_text(ps.dump_zip(data, cfg), encoding="utf-8")
+            parsed = ps.parse_zip(data, cfg)
             rec["accounting"] = parsed.accounting
             rec["fiscal_year_end"] = parsed.fiscal_year_end or rec["fiscal_year_end"]
             rec["financials"] = parsed.financials
@@ -84,9 +100,13 @@ def build_company(code: str, meta: dict, sector: str, filing: dict | None,
             print(f"  ! {code}: {ed.redact(str(e), client.key if client else None)}", file=sys.stderr)
     else:
         rec["flags"].append("filing_not_found")
-    quote = quote_fn(code)
+    if quote is None:
+        quote = quote_fn(code)
     rec["market"], rec["multiples"], mflags = compute_market(rec["financials"], quote)
     rec["flags"] += mflags
+    fin = rec["financials"]
+    if fin.get("revenue") and fin["revenue"] > 1e12 and not fin.get("total_debt"):
+        rec["flags"].append("debt_zero_for_large_company")
     rec["_provider"] = quote.get("provider") if quote else None
     return rec
 
@@ -110,7 +130,8 @@ def report(companies: dict) -> str:
             el = c["provenance"].get(k, "")
             lines.append(f"   {k:26s} {fmt(c['financials'].get(k)):>12s}  {el}")
         mk = c["market"]
-        lines.append(f"   price {mk.get('price')} ({mk.get('price_date')})  EV {fmt(mk.get('enterprise_value'))}  "
+        lines.append(f"   price {mk.get('price')} ({mk.get('price_date')}, {mk.get('provider')})  "
+                     f"mcap {fmt(mk.get('market_cap'))}  EV {fmt(mk.get('enterprise_value'))}  "
                      f"multiples {c['multiples']}")
         if c["flags"]:
             lines.append(f"   flags: {', '.join(c['flags'])}")
@@ -123,6 +144,8 @@ def main(argv=None) -> int:
     ap.add_argument("--skip-scan", action="store_true")
     ap.add_argument("--days", type=int, default=400)
     ap.add_argument("--cache", default=str(ROOT / "cache"))
+    ap.add_argument("--dump-elements", action="store_true",
+                    help="write data/debug/<code>.tsv with the relevant raw facts per filing")
     args = ap.parse_args(argv)
 
     try:
@@ -144,10 +167,14 @@ def main(argv=None) -> int:
     filings = state.get("filings", {})
 
     cfg = ps.load_elements()
+    print("fetching prices…")
+    quotes = px.fetch_all(list(codes))
+    dump_dir = DATA / "debug" if args.dump_elements else None
     companies, providers = {}, set()
     for code, (sector, meta) in codes.items():
         print(f"building {code} {meta['name_en']}")
-        rec = build_company(code, meta, sector, filings.get(code), client, cfg)
+        rec = build_company(code, meta, sector, filings.get(code), client, cfg,
+                            quote=quotes.get(code) or {}, dump_dir=dump_dir)
         providers.add(rec.pop("_provider"))
         companies[code] = rec
 
