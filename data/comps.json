@@ -1,0 +1,1327 @@
+{
+ "generated_at": "2026-12-05T23:12:50Z",
+ "source_note": "出典：EDINET（金融庁） / Source: EDINET, Financial Services Agency of Japan. Prices: unavailable",
+ "currency": "JPY",
+ "companies": {
+  "7203": {
+   "code": "7203",
+   "name_en": "Toyota Motor",
+   "name_ja": "トヨタ自動車",
+   "sector": "autos",
+   "edinet_code": "E02144",
+   "doc_id": "S100Y8NY",
+   "filing_date": "2026-06-10",
+   "fiscal_year_end": "2026-03-31",
+   "accounting": "IFRS",
+   "units": "JPY",
+   "financials": {
+    "revenue": null,
+    "operating_income": 3766216000000.0,
+    "d_and_a": 2392519000000.0,
+    "ebitda": 6158735000000.0,
+    "net_income": 3848098000000.0,
+    "total_equity": 39918854000000.0,
+    "cash": 12659622000000.0,
+    "total_debt": 43205469000000.0,
+    "non_controlling_interests": 1101214000000.0,
+    "shares_outstanding": 13009058960.0
+   },
+   "market": {
+    "price": null,
+    "price_date": null,
+    "high_52w": null,
+    "low_52w": null,
+    "market_cap": null,
+    "enterprise_value": null
+   },
+   "multiples": {
+    "ev_sales": null,
+    "ev_ebitda": null,
+    "pe": null,
+    "pb": null
+   },
+   "flags": [
+    "revenue_missing",
+    "price_missing"
+   ],
+   "provenance": {
+    "operating_income": "jpigp_cor:OperatingProfitLossIFRS",
+    "d_and_a": "jpigp_cor:DepreciationAndAmortizationOpeCFIFRS",
+    "net_income": "jpigp_cor:ProfitLossAttributableToOwnersOfParentIFRS",
+    "total_equity": "jpigp_cor:EquityAttributableToOwnersOfParentIFRS",
+    "cash": "jpigp_cor:CashAndCashEquivalentsIFRS",
+    "non_controlling_interests": "jpigp_cor:NonControllingInterestsIFRS",
+    "total_debt": "jpigp_cor:InterestBearingLiabilitiesCLIFRS + jpigp_cor:InterestBearingLiabilitiesNCLIFRS",
+    "shares_issued": "jpcrp_cor:NumberOfIssuedSharesAsOfFiscalYearEndIssuedSharesTotalNumberOfSharesEtc",
+    "treasury_shares": "jpcrp_cor:TotalNumberOfSharesHeldTreasurySharesEtc",
+    "shares_outstanding": "shares_issued - treasury_shares",
+    "ebitda": "operating_income + d_and_a"
+   }
+  },
+  "7267": {
+   "code": "7267",
+   "name_en": "Honda Motor",
+   "name_ja": "本田技研工業",
+   "sector": "autos",
+   "edinet_code": "E02166",
+   "doc_id": "S100YDD9",
+   "filing_date": "2026-06-18",
+   "fiscal_year_end": "2026-03-31",
+   "accounting": "IFRS",
+   "units": "JPY",
+   "financials": {
+    "revenue": 21796610000000.0,
+    "operating_income": -414346000000.0,
+    "d_and_a": null,
+    "ebitda": null,
+    "net_income": -423941000000.0,
+    "total_equity": 11817512000000.0,
+    "cash": 5066828000000.0,
+    "total_debt": null,
+    "non_controlling_interests": 330560000000.0,
+    "shares_outstanding": 3889841800.0
+   },
+   "market": {
+    "price": null,
+    "price_date": null,
+    "high_52w": null,
+    "low_52w": null,
+    "market_cap": null,
+    "enterprise_value": null
+   },
+   "multiples": {
+    "ev_sales": null,
+    "ev_ebitda": null,
+    "pe": null,
+    "pb": null
+   },
+   "flags": [
+    "debt_missing",
+    "d_and_a_missing",
+    "price_missing"
+   ],
+   "provenance": {
+    "revenue": "jpigp_cor:RevenueIFRS",
+    "operating_income": "jpigp_cor:OperatingProfitLossIFRS",
+    "net_income": "jpigp_cor:ProfitLossAttributableToOwnersOfParentIFRS",
+    "total_equity": "jpigp_cor:EquityAttributableToOwnersOfParentIFRS",
+    "cash": "jpigp_cor:CashAndCashEquivalentsIFRS",
+    "non_controlling_interests": "jpigp_cor:NonControllingInterestsIFRS",
+    "total_debt": null,
+    "shares_issued": "jpcrp_cor:NumberOfIssuedSharesAsOfFiscalYearEndIssuedSharesTotalNumberOfSharesEtc",
+    "treasury_shares": "jpcrp_cor:TotalNumberOfSharesHeldTreasurySharesEtc",
+    "shares_outstanding": "shares_issued - treasury_shares"
+   }
+  },
+  "7201": {
+   "code": "7201",
+   "name_en": "Nissan Motor",
+   "name_ja": "日産自動車",
+   "sector": "autos",
+   "edinet_code": "E02142",
+   "doc_id": "S100YH2B",
+   "filing_date": "2026-06-22",
+   "fiscal_year_end": "2026-03-31",
+   "accounting": "JGAAP",
+   "units": "JPY",
+   "financials": {
+    "revenue": 12007888000000.0,
+    "operating_income": 58005000000.0,
+    "d_and_a": null,
+    "ebitda": null,
+    "net_income": -533095000000.0,
+    "total_equity": 4798981000000.0,
+    "cash": 2264801000000.0,
+    "total_debt": 8920122000000.0,
+    "non_controlling_interests": 442687000000.0,
+    "shares_outstanding": 3698643112.0
+   },
+   "market": {
+    "price": null,
+    "price_date": null,
+    "high_52w": null,
+    "low_52w": null,
+    "market_cap": null,
+    "enterprise_value": null
+   },
+   "multiples": {
+    "ev_sales": null,
+    "ev_ebitda": null,
+    "pe": null,
+    "pb": null
+   },
+   "flags": [
+    "d_and_a_missing",
+    "price_missing"
+   ],
+   "provenance": {
+    "revenue": "jppfs_cor:NetSales",
+    "operating_income": "jppfs_cor:OperatingIncome",
+    "net_income": "jppfs_cor:ProfitLossAttributableToOwnersOfParent",
+    "cash": "jppfs_cor:CashAndCashEquivalents",
+    "non_controlling_interests": "jppfs_cor:NonControllingInterests",
+    "total_equity": "jppfs_cor:NetAssets - jppfs_cor:NonControllingInterests - jppfs_cor:SubscriptionRightsToShares",
+    "total_debt": "jppfs_cor:ShortTermLoansPayable + jppfs_cor:CommercialPapersLiabilities + jppfs_cor:CurrentPortionOfBonds + jppfs_cor:CurrentPortionOfLongTermLoansPayable + jppfs_cor:LongTermLoansPayable + jppfs_cor:BondsPayable + jppfs_cor:LeaseObligationsCL + jppfs_cor:LeaseObligationsNCL",
+    "shares_issued": "jpcrp_cor:NumberOfIssuedSharesAsOfFiscalYearEndIssuedSharesTotalNumberOfSharesEtc",
+    "treasury_shares": "jpcrp_cor:TotalNumberOfSharesHeldTreasurySharesEtc",
+    "shares_outstanding": "shares_issued - treasury_shares"
+   }
+  },
+  "7269": {
+   "code": "7269",
+   "name_en": "Suzuki Motor",
+   "name_ja": "スズキ",
+   "sector": "autos",
+   "edinet_code": "E02167",
+   "doc_id": "S100YYB1",
+   "filing_date": "2026-08-25",
+   "fiscal_year_end": "2026-03-31",
+   "accounting": "IFRS",
+   "units": "JPY",
+   "financials": {
+    "revenue": 6292967000000.0,
+    "operating_income": 622909000000.0,
+    "d_and_a": 277781000000.0,
+    "ebitda": 900690000000.0,
+    "net_income": 439267000000.0,
+    "total_equity": 3382083000000.0,
+    "cash": 973291000000.0,
+    "total_debt": 748623000000.0,
+    "non_controlling_interests": 771025000000.0,
+    "shares_outstanding": 1929047900.0
+   },
+   "market": {
+    "price": null,
+    "price_date": null,
+    "high_52w": null,
+    "low_52w": null,
+    "market_cap": null,
+    "enterprise_value": null
+   },
+   "multiples": {
+    "ev_sales": null,
+    "ev_ebitda": null,
+    "pe": null,
+    "pb": null
+   },
+   "flags": [
+    "price_missing"
+   ],
+   "provenance": {
+    "revenue": "jpigp_cor:RevenueIFRS",
+    "operating_income": "jpigp_cor:OperatingProfitLossIFRS",
+    "d_and_a": "jpigp_cor:DepreciationAndAmortizationOpeCFIFRS",
+    "net_income": "jpigp_cor:ProfitLossAttributableToOwnersOfParentIFRS",
+    "total_equity": "jpigp_cor:EquityAttributableToOwnersOfParentIFRS",
+    "cash": "jpigp_cor:CashAndCashEquivalentsIFRS",
+    "non_controlling_interests": "jpigp_cor:NonControllingInterestsIFRS",
+    "total_debt": "jpigp_cor:BondsAndBorrowingsCLIFRS + jpigp_cor:BondsAndBorrowingsNCLIFRS",
+    "shares_issued": "jpcrp_cor:NumberOfIssuedSharesAsOfFiscalYearEndIssuedSharesTotalNumberOfSharesEtc",
+    "treasury_shares": "jpcrp_cor:TotalNumberOfSharesHeldTreasurySharesEtc",
+    "shares_outstanding": "shares_issued - treasury_shares",
+    "ebitda": "operating_income + d_and_a"
+   }
+  },
+  "7270": {
+   "code": "7270",
+   "name_en": "Subaru",
+   "name_ja": "SUBARU",
+   "sector": "autos",
+   "edinet_code": "E02152",
+   "doc_id": "S100YF9D",
+   "filing_date": "2026-06-22",
+   "fiscal_year_end": "2025-03-31",
+   "accounting": "IFRS",
+   "units": "JPY",
+   "financials": {
+    "revenue": 4685763000000.0,
+    "operating_income": 405308000000.0,
+    "d_and_a": 232541000000.0,
+    "ebitda": 637849000000.0,
+    "net_income": 338062000000.0,
+    "total_equity": 2714517000000.0,
+    "cash": 941460000000.0,
+    "total_debt": null,
+    "non_controlling_interests": 1191000000.0,
+    "shares_outstanding": 731034073.0
+   },
+   "market": {
+    "price": null,
+    "price_date": null,
+    "high_52w": null,
+    "low_52w": null,
+    "market_cap": null,
+    "enterprise_value": null
+   },
+   "multiples": {
+    "ev_sales": null,
+    "ev_ebitda": null,
+    "pe": null,
+    "pb": null
+   },
+   "flags": [
+    "debt_missing",
+    "price_missing"
+   ],
+   "provenance": {
+    "revenue": "jpigp_cor:RevenueIFRS",
+    "operating_income": "jpigp_cor:OperatingProfitLossIFRS",
+    "d_and_a": "jpigp_cor:DepreciationAndAmortizationOpeCFIFRS",
+    "net_income": "jpigp_cor:ProfitLossAttributableToOwnersOfParentIFRS",
+    "total_equity": "jpigp_cor:EquityAttributableToOwnersOfParentIFRS",
+    "cash": "jpigp_cor:CashAndCashEquivalentsIFRS",
+    "non_controlling_interests": "jpigp_cor:NonControllingInterestsIFRS",
+    "total_debt": null,
+    "shares_issued": "jpcrp_cor:NumberOfIssuedSharesAsOfFiscalYearEndIssuedSharesTotalNumberOfSharesEtc",
+    "treasury_shares": "jpcrp_cor:TotalNumberOfSharesHeldTreasurySharesEtc",
+    "shares_outstanding": "shares_issued - treasury_shares",
+    "ebitda": "operating_income + d_and_a"
+   }
+  },
+  "7261": {
+   "code": "7261",
+   "name_en": "Mazda Motor",
+   "name_ja": "マツダ",
+   "sector": "autos",
+   "edinet_code": "E02163",
+   "doc_id": "S100ZIED",
+   "filing_date": "2026-12-04",
+   "fiscal_year_end": "2024-03-31",
+   "accounting": "JGAAP",
+   "units": "JPY",
+   "financials": {
+    "revenue": 4827662000000.0,
+    "operating_income": 250503000000.0,
+    "d_and_a": 113348000000.0,
+    "ebitda": 363851000000.0,
+    "net_income": 207696000000.0,
+    "total_equity": 1737585000000.0,
+    "cash": 919265000000.0,
+    "total_debt": 575789000000.0,
+    "non_controlling_interests": 19322000000.0,
+    "shares_outstanding": 630039479.0
+   },
+   "market": {
+    "price": null,
+    "price_date": null,
+    "high_52w": null,
+    "low_52w": null,
+    "market_cap": null,
+    "enterprise_value": null
+   },
+   "multiples": {
+    "ev_sales": null,
+    "ev_ebitda": null,
+    "pe": null,
+    "pb": null
+   },
+   "flags": [
+    "price_missing"
+   ],
+   "provenance": {
+    "revenue": "jppfs_cor:NetSales",
+    "operating_income": "jppfs_cor:OperatingIncome",
+    "d_and_a": "jppfs_cor:DepreciationAndAmortizationOpeCF",
+    "net_income": "jppfs_cor:ProfitLossAttributableToOwnersOfParent",
+    "cash": "jppfs_cor:CashAndCashEquivalents",
+    "non_controlling_interests": "jppfs_cor:NonControllingInterests",
+    "total_equity": "jppfs_cor:NetAssets - jppfs_cor:NonControllingInterests - jppfs_cor:SubscriptionRightsToShares",
+    "total_debt": "jppfs_cor:ShortTermLoansPayable + jppfs_cor:CurrentPortionOfBonds + jppfs_cor:CurrentPortionOfLongTermLoansPayable + jppfs_cor:LongTermLoansPayable + jppfs_cor:BondsPayable + jppfs_cor:LeaseObligationsCL + jppfs_cor:LeaseObligationsNCL",
+    "shares_issued": "jpcrp_cor:NumberOfIssuedSharesAsOfFiscalYearEndIssuedSharesTotalNumberOfSharesEtc",
+    "treasury_shares": "jpcrp_cor:TotalNumberOfSharesHeldTreasurySharesEtc",
+    "shares_outstanding": "shares_issued - treasury_shares",
+    "ebitda": "operating_income + d_and_a"
+   }
+  },
+  "8058": {
+   "code": "8058",
+   "name_en": "Mitsubishi Corporation",
+   "name_ja": "三菱商事",
+   "sector": "trading",
+   "edinet_code": "E02529",
+   "doc_id": "S100YDK3",
+   "filing_date": "2026-06-18",
+   "fiscal_year_end": "2026-03-31",
+   "accounting": "IFRS",
+   "units": "JPY",
+   "financials": {
+    "revenue": 18915995000000.0,
+    "operating_income": null,
+    "d_and_a": null,
+    "ebitda": null,
+    "net_income": 800460000000.0,
+    "total_equity": 9440567000000.0,
+    "cash": 1841464000000.0,
+    "total_debt": 6507851000000.0,
+    "non_controlling_interests": 810007000000.0,
+    "shares_outstanding": 3687741453.0
+   },
+   "market": {
+    "price": null,
+    "price_date": null,
+    "high_52w": null,
+    "low_52w": null,
+    "market_cap": null,
+    "enterprise_value": null
+   },
+   "multiples": {
+    "ev_sales": null,
+    "ev_ebitda": null,
+    "pe": null,
+    "pb": null
+   },
+   "flags": [
+    "revenue_from_summary",
+    "operating_income_missing",
+    "d_and_a_missing",
+    "price_missing"
+   ],
+   "provenance": {
+    "revenue": "jpcrp_cor:RevenueIFRSSummaryOfBusinessResults",
+    "net_income": "jpigp_cor:ProfitLossAttributableToOwnersOfParentIFRS",
+    "total_equity": "jpigp_cor:EquityAttributableToOwnersOfParentIFRS",
+    "cash": "jpigp_cor:CashAndCashEquivalentsIFRS",
+    "non_controlling_interests": "jpigp_cor:NonControllingInterestsIFRS",
+    "total_debt": "jpigp_cor:BondsAndBorrowingsCLIFRS + jpigp_cor:BondsAndBorrowingsNCLIFRS + jpigp_cor:LeaseLiabilitiesCLIFRS + jpigp_cor:LeaseLiabilitiesNCLIFRS",
+    "shares_issued": "jpcrp_cor:NumberOfIssuedSharesAsOfFiscalYearEndIssuedSharesTotalNumberOfSharesEtc",
+    "treasury_shares": "jpcrp_cor:TotalNumberOfSharesHeldTreasurySharesEtc",
+    "shares_outstanding": "shares_issued - treasury_shares"
+   }
+  },
+  "8031": {
+   "code": "8031",
+   "name_en": "Mitsui & Co.",
+   "name_ja": "三井物産",
+   "sector": "trading",
+   "edinet_code": "E02513",
+   "doc_id": "S100YAVT",
+   "filing_date": "2026-06-12",
+   "fiscal_year_end": "2026-03-31",
+   "accounting": "IFRS",
+   "units": "JPY",
+   "financials": {
+    "revenue": 13995222000000.0,
+    "operating_income": null,
+    "d_and_a": null,
+    "ebitda": null,
+    "net_income": 833971000000.0,
+    "total_equity": 8767744000000.0,
+    "cash": 982722000000.0,
+    "total_debt": null,
+    "non_controlling_interests": 250177000000.0,
+    "shares_outstanding": 2847386976.0
+   },
+   "market": {
+    "price": null,
+    "price_date": null,
+    "high_52w": null,
+    "low_52w": null,
+    "market_cap": null,
+    "enterprise_value": null
+   },
+   "multiples": {
+    "ev_sales": null,
+    "ev_ebitda": null,
+    "pe": null,
+    "pb": null
+   },
+   "flags": [
+    "revenue_from_summary",
+    "debt_missing",
+    "operating_income_missing",
+    "d_and_a_missing",
+    "price_missing"
+   ],
+   "provenance": {
+    "revenue": "jpcrp_cor:RevenueIFRSSummaryOfBusinessResults",
+    "net_income": "jpigp_cor:ProfitLossAttributableToOwnersOfParentIFRS",
+    "total_equity": "jpigp_cor:EquityAttributableToOwnersOfParentIFRS",
+    "cash": "jpigp_cor:CashAndCashEquivalentsIFRS",
+    "non_controlling_interests": "jpigp_cor:NonControllingInterestsIFRS",
+    "total_debt": null,
+    "shares_issued": "jpcrp_cor:NumberOfIssuedSharesAsOfFiscalYearEndIssuedSharesTotalNumberOfSharesEtc",
+    "treasury_shares": "jpcrp_cor:TotalNumberOfSharesHeldTreasurySharesEtc",
+    "shares_outstanding": "shares_issued - treasury_shares"
+   }
+  },
+  "8001": {
+   "code": "8001",
+   "name_en": "ITOCHU",
+   "name_ja": "伊藤忠商事",
+   "sector": "trading",
+   "edinet_code": "E02497",
+   "doc_id": "S100YA6H",
+   "filing_date": "2026-06-12",
+   "fiscal_year_end": "2026-03-31",
+   "accounting": "IFRS",
+   "units": "JPY",
+   "financials": {
+    "revenue": 14823087000000.0,
+    "operating_income": null,
+    "d_and_a": null,
+    "ebitda": null,
+    "net_income": 900283000000.0,
+    "total_equity": 6589966000000.0,
+    "cash": 593766000000.0,
+    "total_debt": 4758069000000.0,
+    "non_controlling_interests": 598293000000.0,
+    "shares_outstanding": 6998177020.0
+   },
+   "market": {
+    "price": null,
+    "price_date": null,
+    "high_52w": null,
+    "low_52w": null,
+    "market_cap": null,
+    "enterprise_value": null
+   },
+   "multiples": {
+    "ev_sales": null,
+    "ev_ebitda": null,
+    "pe": null,
+    "pb": null
+   },
+   "flags": [
+    "revenue_from_summary",
+    "operating_income_missing",
+    "d_and_a_missing",
+    "price_missing"
+   ],
+   "provenance": {
+    "revenue": "jpcrp_cor:RevenueIFRSSummaryOfBusinessResults",
+    "net_income": "jpigp_cor:ProfitLossAttributableToOwnersOfParentIFRS",
+    "total_equity": "jpigp_cor:EquityAttributableToOwnersOfParentIFRS",
+    "cash": "jpigp_cor:CashAndCashEquivalentsIFRS",
+    "non_controlling_interests": "jpigp_cor:NonControllingInterestsIFRS",
+    "total_debt": "jpigp_cor:BondsAndBorrowingsCLIFRS + jpigp_cor:BondsAndBorrowingsNCLIFRS + jpigp_cor:LeaseLiabilitiesCLIFRS + jpigp_cor:LeaseLiabilitiesNCLIFRS",
+    "shares_issued": "jpcrp_cor:NumberOfIssuedSharesAsOfFiscalYearEndIssuedSharesTotalNumberOfSharesEtc",
+    "treasury_shares": "jpcrp_cor:TotalNumberOfSharesHeldTreasurySharesEtc",
+    "shares_outstanding": "shares_issued - treasury_shares"
+   }
+  },
+  "8053": {
+   "code": "8053",
+   "name_en": "Sumitomo Corporation",
+   "name_ja": "住友商事",
+   "sector": "trading",
+   "edinet_code": "E02528",
+   "doc_id": "S100YARD",
+   "filing_date": "2026-06-12",
+   "fiscal_year_end": "2026-03-31",
+   "accounting": "IFRS",
+   "units": "JPY",
+   "financials": {
+    "revenue": 7337259000000.0,
+    "operating_income": null,
+    "d_and_a": null,
+    "ebitda": null,
+    "net_income": 600334000000.0,
+    "total_equity": 4628555000000.0,
+    "cash": 1005442000000.0,
+    "total_debt": 4706643000000.0,
+    "non_controlling_interests": 106599000000.0,
+    "shares_outstanding": 1192660567.0
+   },
+   "market": {
+    "price": null,
+    "price_date": null,
+    "high_52w": null,
+    "low_52w": null,
+    "market_cap": null,
+    "enterprise_value": null
+   },
+   "multiples": {
+    "ev_sales": null,
+    "ev_ebitda": null,
+    "pe": null,
+    "pb": null
+   },
+   "flags": [
+    "revenue_from_summary",
+    "operating_income_missing",
+    "d_and_a_missing",
+    "price_missing"
+   ],
+   "provenance": {
+    "revenue": "jpcrp_cor:RevenueIFRSSummaryOfBusinessResults",
+    "net_income": "jpigp_cor:ProfitLossAttributableToOwnersOfParentIFRS",
+    "total_equity": "jpigp_cor:EquityAttributableToOwnersOfParentIFRS",
+    "cash": "jpigp_cor:CashAndCashEquivalentsIFRS",
+    "non_controlling_interests": "jpigp_cor:NonControllingInterestsIFRS",
+    "total_debt": "jpigp_cor:BondsAndBorrowingsCLIFRS + jpigp_cor:BondsAndBorrowingsNCLIFRS + jpigp_cor:LeaseLiabilitiesCLIFRS + jpigp_cor:LeaseLiabilitiesNCLIFRS",
+    "shares_issued": "jpcrp_cor:NumberOfIssuedSharesAsOfFiscalYearEndIssuedSharesTotalNumberOfSharesEtc",
+    "treasury_shares": "jpcrp_cor:TotalNumberOfSharesHeldTreasurySharesEtc",
+    "shares_outstanding": "shares_issued - treasury_shares"
+   }
+  },
+  "8002": {
+   "code": "8002",
+   "name_en": "Marubeni",
+   "name_ja": "丸紅",
+   "sector": "trading",
+   "edinet_code": "E02498",
+   "doc_id": "S100YAY4",
+   "filing_date": "2026-06-12",
+   "fiscal_year_end": "2026-03-31",
+   "accounting": "IFRS",
+   "units": "JPY",
+   "financials": {
+    "revenue": 8265841000000.0,
+    "operating_income": null,
+    "d_and_a": null,
+    "ebitda": null,
+    "net_income": 543852000000.0,
+    "total_equity": 4363719000000.0,
+    "cash": 551064000000.0,
+    "total_debt": 2409977000000.0,
+    "non_controlling_interests": 150079000000.0,
+    "shares_outstanding": 1638480261.0
+   },
+   "market": {
+    "price": null,
+    "price_date": null,
+    "high_52w": null,
+    "low_52w": null,
+    "market_cap": null,
+    "enterprise_value": null
+   },
+   "multiples": {
+    "ev_sales": null,
+    "ev_ebitda": null,
+    "pe": null,
+    "pb": null
+   },
+   "flags": [
+    "revenue_from_summary",
+    "operating_income_missing",
+    "d_and_a_missing",
+    "price_missing"
+   ],
+   "provenance": {
+    "revenue": "jpcrp_cor:RevenueIFRSSummaryOfBusinessResults",
+    "net_income": "jpigp_cor:ProfitLossAttributableToOwnersOfParentIFRS",
+    "total_equity": "jpigp_cor:EquityAttributableToOwnersOfParentIFRS",
+    "cash": "jpigp_cor:CashAndCashEquivalentsIFRS",
+    "non_controlling_interests": "jpigp_cor:NonControllingInterestsIFRS",
+    "total_debt": "jpigp_cor:BondsAndBorrowingsCLIFRS + jpigp_cor:BondsAndBorrowingsNCLIFRS",
+    "shares_issued": "jpcrp_cor:NumberOfIssuedSharesAsOfFiscalYearEndIssuedSharesTotalNumberOfSharesEtc",
+    "treasury_shares": "jpcrp_cor:TotalNumberOfSharesHeldTreasurySharesEtc",
+    "shares_outstanding": "shares_issued - treasury_shares"
+   }
+  },
+  "6758": {
+   "code": "6758",
+   "name_en": "Sony Group",
+   "name_ja": "ソニーグループ",
+   "sector": "electronics",
+   "edinet_code": "E01777",
+   "doc_id": "S100YE2C",
+   "filing_date": "2026-06-18",
+   "fiscal_year_end": "2026-03-31",
+   "accounting": "IFRS",
+   "units": "JPY",
+   "financials": {
+    "revenue": 12479620000000.0,
+    "operating_income": 1447507000000.0,
+    "d_and_a": 1180655000000.0,
+    "ebitda": 2628162000000.0,
+    "net_income": -326865000000.0,
+    "total_equity": 8119011000000.0,
+    "cash": 2208879000000.0,
+    "total_debt": 678866000000.0,
+    "non_controlling_interests": 394578000000.0,
+    "shares_outstanding": 5907667345.0
+   },
+   "market": {
+    "price": null,
+    "price_date": null,
+    "high_52w": null,
+    "low_52w": null,
+    "market_cap": null,
+    "enterprise_value": null
+   },
+   "multiples": {
+    "ev_sales": null,
+    "ev_ebitda": null,
+    "pe": null,
+    "pb": null
+   },
+   "flags": [
+    "price_missing"
+   ],
+   "provenance": {
+    "revenue": "jpigp_cor:NetSalesIFRS",
+    "operating_income": "jpigp_cor:OperatingProfitLossIFRS",
+    "d_and_a": "jpigp_cor:DepreciationAndAmortizationOpeCFIFRS",
+    "net_income": "jpigp_cor:ProfitLossAttributableToOwnersOfParentIFRS",
+    "total_equity": "jpigp_cor:EquityAttributableToOwnersOfParentIFRS",
+    "cash": "jpigp_cor:CashAndCashEquivalentsIFRS",
+    "non_controlling_interests": "jpigp_cor:NonControllingInterestsIFRS",
+    "total_debt": "jpigp_cor:BorrowingsCLIFRS + jpigp_cor:LeaseLiabilitiesCLIFRS + jpigp_cor:LeaseLiabilitiesNCLIFRS",
+    "shares_issued": "jpcrp_cor:NumberOfIssuedSharesAsOfFiscalYearEndIssuedSharesTotalNumberOfSharesEtc",
+    "treasury_shares": "jpcrp_cor:TotalNumberOfSharesHeldTreasurySharesEtc",
+    "shares_outstanding": "shares_issued - treasury_shares",
+    "ebitda": "operating_income + d_and_a"
+   }
+  },
+  "6501": {
+   "code": "6501",
+   "name_en": "Hitachi",
+   "name_ja": "日立製作所",
+   "sector": "electronics",
+   "edinet_code": "E01737",
+   "doc_id": "S100YGBO",
+   "filing_date": "2026-06-22",
+   "fiscal_year_end": "2026-03-31",
+   "accounting": "IFRS",
+   "units": "JPY",
+   "financials": {
+    "revenue": 10586781000000.0,
+    "operating_income": null,
+    "d_and_a": null,
+    "ebitda": null,
+    "net_income": 802368000000.0,
+    "total_equity": 6568369000000.0,
+    "cash": 1323480000000.0,
+    "total_debt": 43407000000.0,
+    "non_controlling_interests": 204238000000.0,
+    "shares_outstanding": 4499747185.0
+   },
+   "market": {
+    "price": null,
+    "price_date": null,
+    "high_52w": null,
+    "low_52w": null,
+    "market_cap": null,
+    "enterprise_value": null
+   },
+   "multiples": {
+    "ev_sales": null,
+    "ev_ebitda": null,
+    "pe": null,
+    "pb": null
+   },
+   "flags": [
+    "operating_income_missing",
+    "d_and_a_missing",
+    "price_missing"
+   ],
+   "provenance": {
+    "revenue": "jpigp_cor:RevenueIFRS",
+    "net_income": "jpigp_cor:ProfitLossAttributableToOwnersOfParentIFRS",
+    "total_equity": "jpigp_cor:EquityAttributableToOwnersOfParentIFRS",
+    "cash": "jpigp_cor:CashAndCashEquivalentsIFRS",
+    "non_controlling_interests": "jpigp_cor:NonControllingInterestsIFRS",
+    "total_debt": "jpigp_cor:BorrowingsCLIFRS",
+    "shares_issued": "jpcrp_cor:NumberOfIssuedSharesAsOfFiscalYearEndIssuedSharesTotalNumberOfSharesEtc",
+    "treasury_shares": "jpcrp_cor:TotalNumberOfSharesHeldTreasurySharesEtc",
+    "shares_outstanding": "shares_issued - treasury_shares"
+   }
+  },
+  "6752": {
+   "code": "6752",
+   "name_en": "Panasonic Holdings",
+   "name_ja": "パナソニック ホールディングス",
+   "sector": "electronics",
+   "edinet_code": "E01772",
+   "doc_id": "S100YETA",
+   "filing_date": "2026-06-19",
+   "fiscal_year_end": "2026-03-31",
+   "accounting": "IFRS",
+   "units": "JPY",
+   "financials": {
+    "revenue": 8048722000000.0,
+    "operating_income": 236407000000.0,
+    "d_and_a": 404342000000.0,
+    "ebitda": 640749000000.0,
+    "net_income": 189540000000.0,
+    "total_equity": 5211272000000.0,
+    "cash": 770179000000.0,
+    "total_debt": 254814000000.0,
+    "non_controlling_interests": 170683000000.0,
+    "shares_outstanding": 2319874497.0
+   },
+   "market": {
+    "price": null,
+    "price_date": null,
+    "high_52w": null,
+    "low_52w": null,
+    "market_cap": null,
+    "enterprise_value": null
+   },
+   "multiples": {
+    "ev_sales": null,
+    "ev_ebitda": null,
+    "pe": null,
+    "pb": null
+   },
+   "flags": [
+    "price_missing"
+   ],
+   "provenance": {
+    "revenue": "jpigp_cor:NetSalesIFRS",
+    "operating_income": "jpigp_cor:OperatingProfitLossIFRS",
+    "d_and_a": "jpigp_cor:DepreciationAndAmortizationOpeCFIFRS",
+    "net_income": "jpigp_cor:ProfitLossAttributableToOwnersOfParentIFRS",
+    "total_equity": "jpigp_cor:EquityAttributableToOwnersOfParentIFRS",
+    "cash": "jpigp_cor:CashAndCashEquivalentsIFRS",
+    "non_controlling_interests": "jpigp_cor:NonControllingInterestsIFRS",
+    "total_debt": "jpigp_cor:LeaseLiabilitiesCLIFRS + jpigp_cor:LeaseLiabilitiesNCLIFRS",
+    "shares_issued": "jpcrp_cor:NumberOfIssuedSharesAsOfFiscalYearEndIssuedSharesTotalNumberOfSharesEtc",
+    "treasury_shares": "jpcrp_cor:TotalNumberOfSharesHeldTreasurySharesEtc",
+    "shares_outstanding": "shares_issued - treasury_shares",
+    "ebitda": "operating_income + d_and_a"
+   }
+  },
+  "6503": {
+   "code": "6503",
+   "name_en": "Mitsubishi Electric",
+   "name_ja": "三菱電機",
+   "sector": "electronics",
+   "edinet_code": "E01739",
+   "doc_id": "S100YD3V",
+   "filing_date": "2026-06-19",
+   "fiscal_year_end": "2026-03-31",
+   "accounting": "IFRS",
+   "units": "JPY",
+   "financials": {
+    "revenue": 5894747000000.0,
+    "operating_income": 433095000000.0,
+    "d_and_a": 233784000000.0,
+    "ebitda": 666879000000.0,
+    "net_income": 407758000000.0,
+    "total_equity": 4484266000000.0,
+    "cash": 731609000000.0,
+    "total_debt": null,
+    "non_controlling_interests": 145727000000.0,
+    "shares_outstanding": 2047734151.0
+   },
+   "market": {
+    "price": null,
+    "price_date": null,
+    "high_52w": null,
+    "low_52w": null,
+    "market_cap": null,
+    "enterprise_value": null
+   },
+   "multiples": {
+    "ev_sales": null,
+    "ev_ebitda": null,
+    "pe": null,
+    "pb": null
+   },
+   "flags": [
+    "debt_missing",
+    "price_missing"
+   ],
+   "provenance": {
+    "revenue": "jpigp_cor:NetSalesIFRS",
+    "operating_income": "jpigp_cor:OperatingProfitLossIFRS",
+    "d_and_a": "jpigp_cor:DepreciationAndAmortizationOpeCFIFRS",
+    "net_income": "jpigp_cor:ProfitLossAttributableToOwnersOfParentIFRS",
+    "total_equity": "jpigp_cor:EquityAttributableToOwnersOfParentIFRS",
+    "cash": "jpigp_cor:CashAndCashEquivalentsIFRS",
+    "non_controlling_interests": "jpigp_cor:NonControllingInterestsIFRS",
+    "total_debt": null,
+    "shares_issued": "jpcrp_cor:NumberOfIssuedSharesAsOfFiscalYearEndIssuedSharesTotalNumberOfSharesEtc",
+    "treasury_shares": "jpcrp_cor:TotalNumberOfSharesHeldTreasurySharesEtc",
+    "shares_outstanding": "shares_issued - treasury_shares",
+    "ebitda": "operating_income + d_and_a"
+   }
+  },
+  "6702": {
+   "code": "6702",
+   "name_en": "Fujitsu",
+   "name_ja": "富士通",
+   "sector": "electronics",
+   "edinet_code": "E01766",
+   "doc_id": "S100YM3K",
+   "filing_date": "2026-06-26",
+   "fiscal_year_end": "2026-03-31",
+   "accounting": "IFRS",
+   "units": "JPY",
+   "financials": {
+    "revenue": 3502971000000.0,
+    "operating_income": 348329000000.0,
+    "d_and_a": null,
+    "ebitda": null,
+    "net_income": 449408000000.0,
+    "total_equity": 2024915000000.0,
+    "cash": 450366000000.0,
+    "total_debt": null,
+    "non_controlling_interests": 19672000000.0,
+    "shares_outstanding": 1734496365.0
+   },
+   "market": {
+    "price": null,
+    "price_date": null,
+    "high_52w": null,
+    "low_52w": null,
+    "market_cap": null,
+    "enterprise_value": null
+   },
+   "multiples": {
+    "ev_sales": null,
+    "ev_ebitda": null,
+    "pe": null,
+    "pb": null
+   },
+   "flags": [
+    "debt_missing",
+    "d_and_a_missing",
+    "price_missing"
+   ],
+   "provenance": {
+    "revenue": "jpigp_cor:RevenueIFRS",
+    "operating_income": "jpigp_cor:OperatingProfitLossIFRS",
+    "net_income": "jpigp_cor:ProfitLossAttributableToOwnersOfParentIFRS",
+    "total_equity": "jpigp_cor:EquityAttributableToOwnersOfParentIFRS",
+    "cash": "jpigp_cor:CashAndCashEquivalentsIFRS",
+    "non_controlling_interests": "jpigp_cor:NonControllingInterestsIFRS",
+    "total_debt": null,
+    "shares_issued": "jpcrp_cor:NumberOfIssuedSharesAsOfFiscalYearEndIssuedSharesTotalNumberOfSharesEtc",
+    "treasury_shares": "jpcrp_cor:TotalNumberOfSharesHeldTreasurySharesEtc",
+    "shares_outstanding": "shares_issued - treasury_shares"
+   }
+  },
+  "9432": {
+   "code": "9432",
+   "name_en": "NTT",
+   "name_ja": "NTT",
+   "sector": "telecom",
+   "edinet_code": "E04430",
+   "doc_id": "S100YCP3",
+   "filing_date": "2026-06-16",
+   "fiscal_year_end": "2026-03-31",
+   "accounting": "IFRS",
+   "units": "JPY",
+   "financials": {
+    "revenue": 14409121000000.0,
+    "operating_income": 1706221000000.0,
+    "d_and_a": null,
+    "ebitda": null,
+    "net_income": 1037032000000.0,
+    "total_equity": 9727623000000.0,
+    "cash": 1921882000000.0,
+    "total_debt": 1207932000000.0,
+    "non_controlling_interests": 489910000000.0,
+    "shares_outstanding": 81486970200.0
+   },
+   "market": {
+    "price": null,
+    "price_date": null,
+    "high_52w": null,
+    "low_52w": null,
+    "market_cap": null,
+    "enterprise_value": null
+   },
+   "multiples": {
+    "ev_sales": null,
+    "ev_ebitda": null,
+    "pe": null,
+    "pb": null
+   },
+   "flags": [
+    "revenue_from_summary",
+    "d_and_a_missing",
+    "price_missing"
+   ],
+   "provenance": {
+    "revenue": "jpcrp_cor:RevenueIFRSSummaryOfBusinessResults",
+    "operating_income": "jpigp_cor:OperatingProfitLossIFRS",
+    "net_income": "jpigp_cor:ProfitLossAttributableToOwnersOfParentIFRS",
+    "total_equity": "jpigp_cor:EquityAttributableToOwnersOfParentIFRS",
+    "cash": "jpigp_cor:CashAndCashEquivalentsIFRS",
+    "non_controlling_interests": "jpigp_cor:NonControllingInterestsIFRS",
+    "total_debt": "jpigp_cor:LeaseLiabilitiesCLIFRS + jpigp_cor:LeaseLiabilitiesNCLIFRS",
+    "shares_issued": "jpcrp_cor:NumberOfIssuedSharesAsOfFiscalYearEndIssuedSharesTotalNumberOfSharesEtc",
+    "treasury_shares": "jpcrp_cor:TotalNumberOfSharesHeldTreasurySharesEtc",
+    "shares_outstanding": "shares_issued - treasury_shares"
+   }
+  },
+  "9433": {
+   "code": "9433",
+   "name_en": "KDDI",
+   "name_ja": "KDDI",
+   "sector": "telecom",
+   "edinet_code": "E04425",
+   "doc_id": "S100YKG2",
+   "filing_date": "2026-06-25",
+   "fiscal_year_end": "2026-03-31",
+   "accounting": "IFRS",
+   "units": "JPY",
+   "financials": {
+    "revenue": 6071915000000.0,
+    "operating_income": 1099125000000.0,
+    "d_and_a": 688271000000.0,
+    "ebitda": 1787396000000.0,
+    "net_income": 707112000000.0,
+    "total_equity": 5076738000000.0,
+    "cash": 1078807000000.0,
+    "total_debt": 5375351000000.0,
+    "non_controlling_interests": 515952000000.0,
+    "shares_outstanding": 3807078474.0
+   },
+   "market": {
+    "price": null,
+    "price_date": null,
+    "high_52w": null,
+    "low_52w": null,
+    "market_cap": null,
+    "enterprise_value": null
+   },
+   "multiples": {
+    "ev_sales": null,
+    "ev_ebitda": null,
+    "pe": null,
+    "pb": null
+   },
+   "flags": [
+    "price_missing"
+   ],
+   "provenance": {
+    "revenue": "jpigp_cor:NetSalesIFRS",
+    "operating_income": "jpigp_cor:OperatingProfitLossIFRS",
+    "d_and_a": "jpigp_cor:DepreciationAndAmortizationOpeCFIFRS",
+    "net_income": "jpigp_cor:ProfitLossAttributableToOwnersOfParentIFRS",
+    "total_equity": "jpigp_cor:EquityAttributableToOwnersOfParentIFRS",
+    "cash": "jpigp_cor:CashAndCashEquivalentsIFRS",
+    "non_controlling_interests": "jpigp_cor:NonControllingInterestsIFRS",
+    "total_debt": "jpigp_cor:BondsAndBorrowingsCLIFRS + jpigp_cor:BondsAndBorrowingsNCLIFRS + jpigp_cor:LeaseLiabilitiesCLIFRS + jpigp_cor:LeaseLiabilitiesNCLIFRS",
+    "shares_issued": "jpcrp_cor:NumberOfIssuedSharesAsOfFiscalYearEndIssuedSharesTotalNumberOfSharesEtc",
+    "treasury_shares": "jpcrp_cor:TotalNumberOfSharesHeldTreasurySharesEtc",
+    "shares_outstanding": "shares_issued - treasury_shares",
+    "ebitda": "operating_income + d_and_a"
+   }
+  },
+  "9434": {
+   "code": "9434",
+   "name_en": "SoftBank Corp.",
+   "name_ja": "ソフトバンク",
+   "sector": "telecom",
+   "edinet_code": "E04426",
+   "doc_id": "S100YE76",
+   "filing_date": "2026-06-19",
+   "fiscal_year_end": "2026-03-31",
+   "accounting": "IFRS",
+   "units": "JPY",
+   "financials": {
+    "revenue": 7038680000000.0,
+    "operating_income": 1042576000000.0,
+    "d_and_a": 785278000000.0,
+    "ebitda": 1827854000000.0,
+    "net_income": 550759000000.0,
+    "total_equity": 2957859000000.0,
+    "cash": 1438799000000.0,
+    "total_debt": 6484582000000.0,
+    "non_controlling_interests": 1710596000000.0,
+    "shares_outstanding": 47856264900.0
+   },
+   "market": {
+    "price": null,
+    "price_date": null,
+    "high_52w": null,
+    "low_52w": null,
+    "market_cap": null,
+    "enterprise_value": null
+   },
+   "multiples": {
+    "ev_sales": null,
+    "ev_ebitda": null,
+    "pe": null,
+    "pb": null
+   },
+   "flags": [
+    "price_missing"
+   ],
+   "provenance": {
+    "revenue": "jpigp_cor:RevenueIFRS",
+    "operating_income": "jpigp_cor:OperatingProfitLossIFRS",
+    "d_and_a": "jpigp_cor:DepreciationAndAmortizationOpeCFIFRS",
+    "net_income": "jpigp_cor:ProfitLossAttributableToOwnersOfParentIFRS",
+    "total_equity": "jpigp_cor:EquityAttributableToOwnersOfParentIFRS",
+    "cash": "jpigp_cor:CashAndCashEquivalentsIFRS",
+    "non_controlling_interests": "jpigp_cor:NonControllingInterestsIFRS",
+    "total_debt": "jpigp_cor:InterestBearingLiabilitiesCLIFRS + jpigp_cor:InterestBearingLiabilitiesNCLIFRS",
+    "shares_issued": "jpcrp_cor:NumberOfIssuedSharesAsOfFiscalYearEndIssuedSharesTotalNumberOfSharesEtc",
+    "treasury_shares": "jpcrp_cor:TotalNumberOfSharesHeldTreasurySharesEtc",
+    "shares_outstanding": "shares_issued - treasury_shares",
+    "ebitda": "operating_income + d_and_a"
+   }
+  },
+  "9983": {
+   "code": "9983",
+   "name_en": "Fast Retailing",
+   "name_ja": "ファーストリテイリング",
+   "sector": "retail",
+   "edinet_code": "E03217",
+   "doc_id": "S100ZKET",
+   "filing_date": "2026-11-27",
+   "fiscal_year_end": "2026-08-31",
+   "accounting": "IFRS",
+   "units": "JPY",
+   "financials": {
+    "revenue": 3963389000000.0,
+    "operating_income": 743128000000.0,
+    "d_and_a": 237251000000.0,
+    "ebitda": 980379000000.0,
+    "net_income": 542516000000.0,
+    "total_equity": 2845897000000.0,
+    "cash": 1007586000000.0,
+    "total_debt": 588358000000.0,
+    "non_controlling_interests": 66256000000.0,
+    "shares_outstanding": 306859568.0
+   },
+   "market": {
+    "price": null,
+    "price_date": null,
+    "high_52w": null,
+    "low_52w": null,
+    "market_cap": null,
+    "enterprise_value": null
+   },
+   "multiples": {
+    "ev_sales": null,
+    "ev_ebitda": null,
+    "pe": null,
+    "pb": null
+   },
+   "flags": [
+    "price_missing"
+   ],
+   "provenance": {
+    "revenue": "jpigp_cor:RevenueIFRS",
+    "operating_income": "jpigp_cor:OperatingProfitLossIFRS",
+    "d_and_a": "jpigp_cor:DepreciationAndAmortizationOpeCFIFRS",
+    "net_income": "jpigp_cor:ProfitLossAttributableToOwnersOfParentIFRS",
+    "total_equity": "jpigp_cor:EquityAttributableToOwnersOfParentIFRS",
+    "cash": "jpigp_cor:CashAndCashEquivalentsIFRS",
+    "non_controlling_interests": "jpigp_cor:NonControllingInterestsIFRS",
+    "total_debt": "jpigp_cor:LeaseLiabilitiesCLIFRS + jpigp_cor:LeaseLiabilitiesNCLIFRS",
+    "shares_issued": "jpcrp_cor:NumberOfIssuedSharesAsOfFiscalYearEndIssuedSharesTotalNumberOfSharesEtc",
+    "treasury_shares": "jpcrp_cor:TotalNumberOfSharesHeldTreasurySharesEtc",
+    "shares_outstanding": "shares_issued - treasury_shares",
+    "ebitda": "operating_income + d_and_a"
+   }
+  },
+  "3382": {
+   "code": "3382",
+   "name_en": "Seven & i Holdings",
+   "name_ja": "セブン＆アイ・ホールディングス",
+   "sector": "retail",
+   "edinet_code": "E03462",
+   "doc_id": "S100Y4VB",
+   "filing_date": "2026-05-20",
+   "fiscal_year_end": "2026-02-28",
+   "accounting": "JGAAP",
+   "units": "JPY",
+   "financials": {
+    "revenue": 8893693000000.0,
+    "operating_income": 422993000000.0,
+    "d_and_a": 382009000000.0,
+    "ebitda": 805002000000.0,
+    "net_income": 292760000000.0,
+    "total_equity": 3620452000000.0,
+    "cash": 426146000000.0,
+    "total_debt": 3793778000000.0,
+    "non_controlling_interests": 27743000000.0,
+    "shares_outstanding": 2314772549.0
+   },
+   "market": {
+    "price": null,
+    "price_date": null,
+    "high_52w": null,
+    "low_52w": null,
+    "market_cap": null,
+    "enterprise_value": null
+   },
+   "multiples": {
+    "ev_sales": null,
+    "ev_ebitda": null,
+    "pe": null,
+    "pb": null
+   },
+   "flags": [
+    "price_missing"
+   ],
+   "provenance": {
+    "revenue": "jppfs_cor:NetSales",
+    "operating_income": "jppfs_cor:OperatingIncome",
+    "d_and_a": "jppfs_cor:DepreciationAndAmortizationOpeCF",
+    "net_income": "jppfs_cor:ProfitLossAttributableToOwnersOfParent",
+    "cash": "jppfs_cor:CashAndCashEquivalents",
+    "non_controlling_interests": "jppfs_cor:NonControllingInterests",
+    "total_equity": "jppfs_cor:NetAssets - jppfs_cor:NonControllingInterests - jppfs_cor:SubscriptionRightsToShares",
+    "total_debt": "jppfs_cor:ShortTermLoansPayable + jppfs_cor:CurrentPortionOfBonds + jppfs_cor:CurrentPortionOfLongTermLoansPayable + jppfs_cor:LongTermLoansPayable + jppfs_cor:BondsPayable + jppfs_cor:LeaseObligationsCL + jppfs_cor:LeaseObligationsNCL",
+    "shares_issued": "jpcrp_cor:NumberOfIssuedSharesAsOfFiscalYearEndIssuedSharesTotalNumberOfSharesEtc",
+    "treasury_shares": "jpcrp_cor:TotalNumberOfSharesHeldTreasurySharesEtc",
+    "shares_outstanding": "shares_issued - treasury_shares",
+    "ebitda": "operating_income + d_and_a"
+   }
+  },
+  "8267": {
+   "code": "8267",
+   "name_en": "AEON",
+   "name_ja": "イオン",
+   "sector": "retail",
+   "edinet_code": "E03061",
+   "doc_id": "S100YQ6Y",
+   "filing_date": "2026-07-21",
+   "fiscal_year_end": "2026-02-28",
+   "accounting": "JGAAP",
+   "units": "JPY",
+   "financials": {
+    "revenue": 9355439000000.0,
+    "operating_income": 270459000000.0,
+    "d_and_a": 362945000000.0,
+    "ebitda": 633404000000.0,
+    "net_income": 72677000000.0,
+    "total_equity": 1218422000000.0,
+    "cash": 1263123000000.0,
+    "total_debt": 4449206000000.0,
+    "non_controlling_interests": 984094000000.0,
+    "shares_outstanding": 2765768421.0
+   },
+   "market": {
+    "price": null,
+    "price_date": null,
+    "high_52w": null,
+    "low_52w": null,
+    "market_cap": null,
+    "enterprise_value": null
+   },
+   "multiples": {
+    "ev_sales": null,
+    "ev_ebitda": null,
+    "pe": null,
+    "pb": null
+   },
+   "flags": [
+    "price_missing"
+   ],
+   "provenance": {
+    "revenue": "jppfs_cor:NetSales",
+    "operating_income": "jppfs_cor:OperatingIncome",
+    "d_and_a": "jppfs_cor:DepreciationAndAmortizationOpeCF",
+    "net_income": "jppfs_cor:ProfitLossAttributableToOwnersOfParent",
+    "cash": "jppfs_cor:CashAndCashEquivalents",
+    "non_controlling_interests": "jppfs_cor:NonControllingInterests",
+    "total_equity": "jppfs_cor:NetAssets - jppfs_cor:NonControllingInterests - jppfs_cor:SubscriptionRightsToShares",
+    "total_debt": "jppfs_cor:ShortTermLoansPayable + jppfs_cor:CommercialPapersLiabilities + jppfs_cor:CurrentPortionOfBonds + jppfs_cor:CurrentPortionOfLongTermLoansPayable + jppfs_cor:LongTermLoansPayable + jppfs_cor:BondsPayable + jppfs_cor:LeaseObligationsCL + jppfs_cor:LeaseObligationsNCL",
+    "shares_issued": "jpcrp_cor:NumberOfIssuedSharesAsOfFiscalYearEndIssuedSharesTotalNumberOfSharesEtc",
+    "treasury_shares": "jpcrp_cor:TotalNumberOfSharesHeldTreasurySharesEtc",
+    "shares_outstanding": "shares_issued - treasury_shares",
+    "ebitda": "operating_income + d_and_a"
+   }
+  },
+  "7532": {
+   "code": "7532",
+   "name_en": "Pan Pacific International",
+   "name_ja": "パン・パシフィック・インターナショナルホールディングス",
+   "sector": "retail",
+   "edinet_code": "E03280",
+   "doc_id": "S100Z42G",
+   "filing_date": "2026-09-25",
+   "fiscal_year_end": "2026-06-30",
+   "accounting": "JGAAP",
+   "units": "JPY",
+   "financials": {
+    "revenue": 2445260000000.0,
+    "operating_income": 174842000000.0,
+    "d_and_a": null,
+    "ebitda": null,
+    "net_income": 110088000000.0,
+    "total_equity": 705211000000.0,
+    "cash": 218505000000.0,
+    "total_debt": 397995000000.0,
+    "non_controlling_interests": 29380000000.0,
+    "shares_outstanding": 2990842900.0
+   },
+   "market": {
+    "price": null,
+    "price_date": null,
+    "high_52w": null,
+    "low_52w": null,
+    "market_cap": null,
+    "enterprise_value": null
+   },
+   "multiples": {
+    "ev_sales": null,
+    "ev_ebitda": null,
+    "pe": null,
+    "pb": null
+   },
+   "flags": [
+    "d_and_a_missing",
+    "price_missing"
+   ],
+   "provenance": {
+    "revenue": "jppfs_cor:NetSales",
+    "operating_income": "jppfs_cor:OperatingIncome",
+    "net_income": "jppfs_cor:ProfitLossAttributableToOwnersOfParent",
+    "cash": "jppfs_cor:CashAndCashEquivalents",
+    "non_controlling_interests": "jppfs_cor:NonControllingInterests",
+    "total_equity": "jppfs_cor:NetAssets - jppfs_cor:NonControllingInterests - jppfs_cor:SubscriptionRightsToShares",
+    "total_debt": "jppfs_cor:CurrentPortionOfBonds + jppfs_cor:CurrentPortionOfLongTermLoansPayable + jppfs_cor:LongTermLoansPayable + jppfs_cor:BondsPayable + jppfs_cor:LeaseObligationsCL + jppfs_cor:LeaseObligationsNCL",
+    "shares_issued": "jpcrp_cor:NumberOfIssuedSharesAsOfFiscalYearEndIssuedSharesTotalNumberOfSharesEtc",
+    "treasury_shares": "jpcrp_cor:TotalNumberOfSharesHeldTreasurySharesEtc",
+    "shares_outstanding": "shares_issued - treasury_shares"
+   }
+  },
+  "3099": {
+   "code": "3099",
+   "name_en": "Isetan Mitsukoshi Holdings",
+   "name_ja": "三越伊勢丹ホールディングス",
+   "sector": "retail",
+   "edinet_code": "E03521",
+   "doc_id": "S100YD7C",
+   "filing_date": "2026-06-17",
+   "fiscal_year_end": "2026-03-31",
+   "accounting": "JGAAP",
+   "units": "JPY",
+   "financials": {
+    "revenue": 545626000000.0,
+    "operating_income": 80020000000.0,
+    "d_and_a": 24430000000.0,
+    "ebitda": 104450000000.0,
+    "net_income": 76096000000.0,
+    "total_equity": 618933000000.0,
+    "cash": 77343000000.0,
+    "total_debt": 68233000000.0,
+    "non_controlling_interests": 937000000.0,
+    "shares_outstanding": 351552254.0
+   },
+   "market": {
+    "price": null,
+    "price_date": null,
+    "high_52w": null,
+    "low_52w": null,
+    "market_cap": null,
+    "enterprise_value": null
+   },
+   "multiples": {
+    "ev_sales": null,
+    "ev_ebitda": null,
+    "pe": null,
+    "pb": null
+   },
+   "flags": [
+    "price_missing"
+   ],
+   "provenance": {
+    "revenue": "jppfs_cor:NetSales",
+    "operating_income": "jppfs_cor:OperatingIncome",
+    "d_and_a": "jppfs_cor:DepreciationAndAmortizationOpeCF",
+    "net_income": "jppfs_cor:ProfitLossAttributableToOwnersOfParent",
+    "cash": "jppfs_cor:CashAndCashEquivalents",
+    "non_controlling_interests": "jppfs_cor:NonControllingInterests",
+    "total_equity": "jppfs_cor:NetAssets - jppfs_cor:NonControllingInterests - jppfs_cor:SubscriptionRightsToShares",
+    "total_debt": "jppfs_cor:ShortTermLoansPayable + jppfs_cor:LongTermLoansPayable + jppfs_cor:BondsPayable",
+    "shares_issued": "jpcrp_cor:NumberOfIssuedSharesAsOfFiscalYearEndIssuedSharesTotalNumberOfSharesEtc",
+    "treasury_shares": "jpcrp_cor:TotalNumberOfSharesHeldTreasurySharesEtc",
+    "shares_outstanding": "shares_issued - treasury_shares",
+    "ebitda": "operating_income + d_and_a"
+   }
+  }
+ }
+}
