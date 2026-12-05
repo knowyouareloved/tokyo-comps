@@ -385,3 +385,34 @@ def test_market_sanity_flags():
     m, mult, flags = build.compute_market(fin, {"price": 1.0, "provider": "T"})
     assert m["provider"] == "T" and mult["ev_ebitda"] == 100
     assert "ev_ebitda_outlier" in flags and "ev_sales_outlier" not in flags
+
+
+# --- split adjustment and combined debt (SYNTHETIC) ---------------------------
+def test_split_adjusts_shares_after_fy_end():
+    from pipeline.build import compute_market
+    fin = {"shares_outstanding": 1_000, "total_debt": 0, "cash": 0, "revenue": 100,
+           "ebitda": 10, "net_income": 5, "total_equity": 50}
+    q = {"price": 10.0, "price_date": "2026-12-04", "high_52w": 12, "low_52w": 8,
+         "splits": [("2025-10-01", 2.0), ("2026-10-01", 4.0)]}
+    m, mult, flags = compute_market(fin, q, "2026-03-31")
+    assert m["market_cap"] == 10.0 * 4_000      # only the post-FY split counts
+    assert "shares_split_adjusted" in flags
+    m2, _, f2 = compute_market(fin, {**q, "splits": []}, "2026-03-31")
+    assert m2["market_cap"] == 10_000 and "shares_split_adjusted" not in f2
+
+
+def test_combined_borrowings_and_leases_not_double_counted():
+    from pipeline.parse import Fact, parse_facts
+    import pipeline.parse as ps
+    E = "jpcrp030000-asr_E99999-000:"
+    def fact(el, v, ctx="CurrentYearInstant"):
+        return Fact(element=el, context=ctx, unit="JPY", raw=str(v))
+    facts = [
+        fact("jpigp_cor:RevenueIFRS", 1000, "CurrentYearDuration"),
+        fact(E + "BondsBorrowingsAndLeaseLiabilitiesCLIFRS", 100),
+        fact(E + "BondsBorrowingsAndLeaseLiabilitiesNCLIFRS", 200),
+        fact("jpigp_cor:LeaseLiabilitiesCLIFRS", 30),
+        fact("jpigp_cor:LeaseLiabilitiesNCLIFRS", 40),
+    ]
+    p = parse_facts(facts)
+    assert p.financials["total_debt"] == 300

@@ -30,7 +30,19 @@ def ratio(num, den):
     return num / den
 
 
-def compute_market(fin: dict, quote: dict | None) -> tuple[dict, dict, list]:
+def split_factor(quote: dict | None, since: str | None) -> float:
+    """Product of stock-split ratios after `since` (ISO date). Annual-report share
+    counts are as of fiscal year end; prices are post-split, so shares must be too."""
+    if not quote or not since:
+        return 1.0
+    f = 1.0
+    for d, r in quote.get("splits") or []:
+        if d > since and r > 0:
+            f *= r
+    return f
+
+
+def compute_market(fin: dict, quote: dict | None, fy_end: str | None = None) -> tuple[dict, dict, list]:
     flags: list[str] = []
     m = {"price": None, "price_date": None, "high_52w": None, "low_52w": None,
          "market_cap": None, "enterprise_value": None}
@@ -41,6 +53,11 @@ def compute_market(fin: dict, quote: dict | None) -> tuple[dict, dict, list]:
     else:
         flags.append("price_missing")
     sh = fin.get("shares_outstanding")
+    sf = split_factor(quote, fy_end)
+    if sh and sf != 1.0:
+        sh = sh * sf
+        m["split_adjustment"] = sf
+        flags.append("shares_split_adjusted")
     if m["price"] is not None and sh:
         m["market_cap"] = m["price"] * sh
     if m["market_cap"] is not None and fin.get("total_debt") is not None and fin.get("cash") is not None:
@@ -102,7 +119,8 @@ def build_company(code: str, meta: dict, sector: str, filing: dict | None,
         rec["flags"].append("filing_not_found")
     if quote is None:
         quote = quote_fn(code)
-    rec["market"], rec["multiples"], mflags = compute_market(rec["financials"], quote)
+    rec["market"], rec["multiples"], mflags = compute_market(rec["financials"], quote,
+                                                             rec.get("fiscal_year_end"))
     rec["flags"] += mflags
     fin = rec["financials"]
     if fin.get("revenue") and fin["revenue"] > 1e12 and not fin.get("total_debt"):

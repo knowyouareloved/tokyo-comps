@@ -130,7 +130,7 @@ def yfinance_batch(codes: list[str]) -> dict[str, dict]:
     tickers = [f"{c}.T" for c in codes]
     try:
         df = yf.download(tickers, period="1y", interval="1d", group_by="ticker",
-                         auto_adjust=False, progress=False, threads=False)
+                         auto_adjust=False, actions=True, progress=False, threads=False)
     except Exception as e:  # network / rate limit / parsing
         _log(f"yfinance batch failed: {type(e).__name__}: {str(e)[:200]}")
         return out
@@ -143,6 +143,9 @@ def yfinance_batch(codes: list[str]) -> dict[str, dict]:
             rows = [(idx.date(), r["High"], r["Low"], r["Close"]) for idx, r in sub.iterrows()]
             q = from_history_rows(rows, "Yahoo Finance (yfinance)")
             if q:
+                if "Stock Splits" in sub.columns:
+                    q["splits"] = [(idx.date().isoformat(), float(v))
+                                   for idx, v in sub["Stock Splits"].items() if v and float(v) > 0]
                 out[c] = q
             else:
                 _log(f"yfinance {c}: no rows")

@@ -65,7 +65,7 @@ metrics:
       - jppfs_cor:DepreciationOpeCF
       - "re:^Depreciation(And)?Amorti[sz]ation(Expenses?)?OpeCF(IFRS)?$"
       - "re:^Depreciation.*Amorti[sz]ation.*OpeCF(IFRS)?$"   # e.g. incl. leased vehicles
-      - "re:^DepreciationOpeCF(IFRS)?$"
+      - "re:^Depreciation(Expenses?)?OpeCF(IFRS)?$"
       # last resort, flagged d_and_a_includes_impairment:
       - jpigp_cor:DepreciationAmortizationAndImpairmentLossOpeCFIFRS
       - jpigp_cor:DepreciationAmortisationAndImpairmentLossOpeCFIFRS
@@ -110,6 +110,22 @@ metrics:
 # included for every standard so EV stays consistent with EBITDA (under IFRS 16
 # lease costs sit in D&A, so the lease liability belongs in EV).
 debt_components:
+  # Combined lines that already include lease liabilities (e.g. Mitsubishi
+  # Electric, Fujitsu). When either is found, the separate lease components
+  # below are skipped so leases aren't counted twice.
+  combined_incl_leases_current:
+    - "re:^Bonds?BorrowingsAndLeaseLiabilitiesCLIFRS$"
+    - "re:^ShortTermBorrowings(And)?CurrentPortionOfLongTermDebtAndLeaseLiabilitiesIFRS$"
+    - "re:^(InterestBearing)?(Debt|Borrowings)AndLease(Liabilities|Obligations)CLIFRS$"
+  combined_incl_leases_noncurrent:
+    - "re:^Bonds?BorrowingsAndLeaseLiabilitiesNCLIFRS$"
+    - "re:^LongTermDebtAndLease(Obligations|Liabilities)NCLIFRS$"
+    - "re:^(InterestBearing)?(Debt|Borrowings)AndLease(Liabilities|Obligations)NCLIFRS$"
+  # Captive-finance funding (Honda: 資金調達に係る債務)
+  financing_liabilities_current:
+    - "re:^FinancingLiabilitiesCLIFRS$"
+  financing_liabilities_noncurrent:
+    - "re:^FinancingLiabilitiesNCLIFRS$"
   short_term_borrowings:
     - jpigp_cor:BorrowingsCLIFRS
     - jpigp_cor:BondsAndBorrowingsCLIFRS
@@ -119,7 +135,7 @@ debt_components:
     - jppfs_cor:ShortTermBorrowings
     - jppfs_cor:ShortTermLoansPayable
     - "re:^(ShortTerm)?(Corporate)?(Bonds?And)?(Borrowings|Debt|LoansPayable)CLIFRS$"
-    - "re:^InterestBearing(Liabilities|Debt)CLIFRS$"
+    - "re:^InterestBearing(Liabilities|Debt)(Other)?CLIFRS$"
   commercial_paper:
     - jppfs_cor:CommercialPapersLiabilities
     - jppfs_cor:CommercialPaper
@@ -141,7 +157,7 @@ debt_components:
     - jppfs_cor:LongTermBorrowings
     - jppfs_cor:LongTermLoansPayable
     - "re:^(LongTerm)?(Corporate)?(Bonds?And)?(Borrowings|Debt|LoansPayable)NCLIFRS$"
-    - "re:^InterestBearing(Liabilities|Debt)NCLIFRS$"
+    - "re:^InterestBearing(Liabilities|Debt)(Other)?NCLIFRS$"
   bonds:
     - jpigp_cor:BondsPayableNCLIFRS
     - jppfs_cor:BondsPayable

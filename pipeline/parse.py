@@ -223,13 +223,18 @@ def parse_facts(facts: list[Fact], cfg: dict | None = None) -> Parsed:
 
     # Debt: sum of components, first alias per component
     total, parts, comps = 0.0, [], []
+    combined = False
     for comp, aliases in cfg["debt_components"].items():
+        if comp.startswith("lease") and combined:
+            continue  # already inside a combined borrowings+leases line
         for cand in aliases:
             v, el = idx.find(cand, ctx["instant"])
             if v is not None:
                 total += v
                 parts.append(el)
                 comps.append(comp)
+                if comp.startswith("combined_incl_leases"):
+                    combined = True
                 if cand.startswith("re:"):
                     flags.append(f"debt_{comp}_via_pattern")
                 break
@@ -305,7 +310,8 @@ def parse_zip(data: bytes, cfg: dict | None = None) -> Parsed:
 DUMP_KEYWORDS = re.compile(
     r"revenue|sales|売上|営業収益|operating|営業利益|depreciation|amorti[sz]ation|減価償却|"
     r"borrow|借入|bond|社債|lease|リース|commercial ?paper|コマーシャル|interest-?bearing|有利子|"
-    r"cash|現金|shares|株式数|自己株式|treasury|non-?controlling|非支配|equity|資本|debt", re.I)
+    r"cash|現金|shares|株式数|自己株式|treasury|non-?controlling|非支配|equity|資本|debt|"
+    r"financing|資金調達|interestbearing|liabilit|負債", re.I)
 
 
 def dump_elements(facts: list[Fact], cfg: dict | None = None) -> str:
