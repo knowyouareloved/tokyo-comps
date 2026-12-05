@@ -1,7 +1,7 @@
 # tokyo comps — build spec (shared by both agents)
 
 Owner: Hiroyuki Sen (GitHub knowyouareloved). Repo: knowyouareloved/tokyo-comps.
-Live: https://knowyouareloved.github.io/tokyo-comps/
+Live: https://hiroyukisen.com/tokyo-comps/
 
 Trading comparables for Japanese listed companies, built on EDINET filings.
 Pick a company, see its peers' multiples, and get an implied valuation range

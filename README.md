@@ -4,7 +4,7 @@
 
 Pick a Tokyo-listed company, choose its peers, and see where it trades against them on EV/Sales, EV/EBITDA, P/E and P/B, plus the share price each peer multiple implies. In English or Japanese.
 
-🔗 **Live:** https://knowyouareloved.github.io/tokyo-comps/
+🔗 **Live:** https://hiroyukisen.com/tokyo-comps/
 
 ## Why I built it
 
@@ -70,4 +70,4 @@ node --test tests/*.test.mjs
 
 For education only. Not investment advice.
 
-Built by Hiroyuki Sen · [github.com/knowyouareloved](https://github.com/knowyouareloved) · [knowyouareloved.github.io](https://knowyouareloved.github.io)
+Built by Hiroyuki Sen · [github.com/knowyouareloved](https://github.com/knowyouareloved) · [hiroyukisen.com](https://hiroyukisen.com)
