@@ -185,3 +185,10 @@ details.dn ul { padding-bottom: 4px; }
 .panel.about .links a { overflow-wrap: anywhere; }
 .ff .lbl, .ff .val, .ff .sublbl, .ff .cur-lbl { paint-order: stroke; stroke: var(--panel); stroke-width: 4px; stroke-linejoin: round; }
 .ff .val-bg { fill: var(--panel); }
+
+/* touch: say the table scrolls, and give sort headers a thumb-sized target */
+.swipe-hint { display: none; margin: -4px 0 10px; font-size: 13px; color: var(--muted); }
+@media (hover: none) and (pointer: coarse) {
+  .swipe-hint { display: block; }
+  th button { min-height: 40px; }
+}

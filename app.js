@@ -146,7 +146,7 @@ function controlsHTML() {
     <div class="field"><label for="sel-target">${esc(L("target"))}</label><select id="sel-target">${targets}</select></div>
     <div class="field peers"><span class="lbl" id="peers-lbl">${esc(L("peers"))}</span>
       <div class="chips" role="group" aria-labelledby="peers-lbl">${chips}</div>
-      <p class="hint">${esc(L("peers_hint"))}</p></div>
+      <p class="hint">${esc(L(window.matchMedia && matchMedia("(hover: none) and (pointer: coarse)").matches ? "peers_hint_touch" : "peers_hint"))}</p></div>
   </div>`;
 }
 
@@ -421,6 +421,7 @@ function tableHTML() {
   <div class="panel">
     <h2>${esc(L("table_title"))}</h2>
     <p class="lede">${esc(L("stats_note"))}</p>
+    <p class="swipe-hint" aria-hidden="true">${esc(L("swipe_hint"))}</p>
     <div class="scroll" tabindex="0" aria-label="${esc(L("table_title"))}">
       <table><thead>${head}</thead><tbody>${body}${statRows}</tbody></table>
     </div>
