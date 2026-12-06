@@ -75,13 +75,36 @@ export function footballField(target, peers) {
     const mid = impliedPrice(method, s.median, target);
     const high = impliedPrice(method, s.p75, target);
     if (![low, mid, high].every(isNum)) return { ...row, reason: "target_inputs_missing" };
-    if (high <= 0) return { ...row, reason: "implied_equity_negative" };
+    // If net debt wipes out the equity at the peer median, the method can't
+    // value this company (typical for captive-finance balance sheets).
+    if (mid <= 0 || high <= 0) return { ...row, reason: "implied_equity_negative" };
+    const lowAll = impliedPrice(method, s.min, target);
+    const highAll = impliedPrice(method, s.max, target);
+    // A share price can't go below zero: clip the low ends of the bars.
     return {
-      ...row, ok: true, low, mid, high,
-      lowAll: impliedPrice(method, s.min, target),
-      highAll: impliedPrice(method, s.max, target),
+      ...row, ok: true, low: Math.max(0, low), mid, high,
+      lowAll: isNum(lowAll) ? Math.max(0, lowAll) : lowAll, highAll,
+      clipped: low < 0 || (isNum(lowAll) && lowAll < 0),
     };
   });
+}
+
+/**
+ * The method the headline verdict should use. EV/EBITDA first (EV/Sales as
+ * backup), but P/E first for sectors whose balance sheets distort EV
+ * (captive finance, trading). Methods whose premium is beyond ±maxAbs
+ * (default 300%) are skipped as not meaningful.
+ */
+export function headlineMethod(ff, price, sector, maxAbs = 3) {
+  const evDistorted = sector === "autos" || sector === "trading";
+  const order = evDistorted ? ["pe", "pb", "ev_ebitda", "ev_sales"] : ["ev_ebitda", "ev_sales", "pe", "pb"];
+  for (const m of order) {
+    const r = ff.find((x) => x.method === m && x.ok);
+    if (!r) continue;
+    const p = premium(price, r.mid);
+    if (isNum(p) && Math.abs(p) <= maxAbs) return r;
+  }
+  return null;
 }
 
 /** Price vs an implied value: +0.12 means 12% premium, −0.12 a 12% discount. */

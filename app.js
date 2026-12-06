@@ -1,9 +1,10 @@
 // tokyo comps — UI. All money math lives in src/valuation.js.
 import {
-  METHODS, METRIC_FOR, isNum, stats, footballField, premium,
+  METHODS, METRIC_FOR, isNum, stats, footballField, premium, headlineMethod,
   formatYenBig, formatPrice, formatMultiple, formatPct, niceTicks,
 } from "./src/valuation.js";
 import { STRINGS, t } from "./src/i18n.js";
+import { describeFlags, nmFlagReason } from "./src/flags.js";
 
 const $ = (s, r = document) => r.querySelector(s);
 const esc = (v) => String(v ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
@@ -122,7 +123,7 @@ function render() {
   applyStatic();
   const tgt = company(state.target);
   const ff = footballField(tgt, activePeers());
-  $("#app").innerHTML = controlsHTML() + summaryHTML(tgt, ff) + ffPanelHTML(ff) + tableHTML() + methodologyHTML(true);
+  $("#app").innerHTML = controlsHTML() + summaryHTML(tgt, ff) + notesHTML(tgt) + ffPanelHTML(ff) + tableHTML() + dataNotesHTML() + methodologyHTML(true) + aboutHTML();
   wireControls();
   wireTable();
   drawFootballField(ff);
@@ -167,7 +168,7 @@ function wireControls() {
 
 function summaryHTML(tgt, ff) {
   const m = tgt.market || {};
-  const pick = ff.find((r) => r.method === "ev_ebitda" && r.ok) || ff.find((r) => r.method === "ev_sales" && r.ok);
+  const pick = headlineMethod(ff, m.price, state.sector);
   let verdict = `<span class="muted">${esc(L("no_summary"))}</span>`;
   let implied = "—";
   if (pick) {
@@ -249,7 +250,15 @@ function paintFF(host, ff) {
   for (const tv of ticks) {
     const tx = x(tv);
     s += `<line class="grid" x1="${tx}" x2="${tx}" y1="${top - 4}" y2="${H - axisH + 2}"/>`;
-    s += `<text class="tick" x="${tx}" y="${H - 8}" text-anchor="middle">${esc(px(tv))}</text>`;
+    const ta = tx > W - 40 ? "end" : tx < 40 ? "start" : "middle";
+    s += `<text class="tick" x="${tx}" y="${H - 8}" text-anchor="${ta}">${esc(px(tv))}</text>`;
+  }
+  if (isNum(m.price)) {
+    const cx = x(m.price);
+    const label = `${L("ff_current")} ${px(m.price)}`;
+    const anchor = cx < W * 0.2 ? "start" : cx > W * 0.8 ? "end" : "middle";
+    s += `<line class="cur" x1="${cx}" x2="${cx}" y1="${top - 6}" y2="${H - axisH + 2}"/>`;
+    s += `<text class="cur-lbl" x="${anchor === "start" ? cx + 4 : anchor === "end" ? cx - 4 : cx}" y="${top - 10}" text-anchor="${anchor}">${esc(label)}</text>`;
   }
   rows.forEach((r, i) => {
     const y = top + i * rowH;
@@ -259,6 +268,8 @@ function paintFF(host, ff) {
     s += `<rect class="hit" x="0" y="${y}" width="${W}" height="${rowH - 6}" rx="4"/>`;
     const inlineSub = !narrow && r.sub ? `<tspan class="sublbl" dx="10">${esc(r.sub)}</tspan>` : "";
     s += `<text class="lbl" x="${L0}" y="${y + 14}">${esc(r.label)}${inlineSub}</text>`;
+    const vw = range.length * 7.3 + 8; // mono 12px ≈ 7.2px per glyph
+    s += `<rect class="val-bg" x="${R0 - vw + 2}" y="${y + 1}" width="${vw}" height="18" rx="3"/>`;
     s += `<text class="val" x="${R0}" y="${y + 14}" text-anchor="end">${esc(range)}</text>`;
     if (r.key === "52w") {
       s += `<rect class="range" x="${x(r.lo)}" y="${by}" width="${Math.max(2, x(r.hi) - x(r.lo))}" height="${bh}" rx="2"/>`;
@@ -273,13 +284,6 @@ function paintFF(host, ff) {
     }
     s += `</g>`;
   });
-  if (isNum(m.price)) {
-    const cx = x(m.price);
-    const label = `${L("ff_current")} ${px(m.price)}`;
-    const anchor = cx < W * 0.2 ? "start" : cx > W * 0.8 ? "end" : "middle";
-    s += `<line class="cur" x1="${cx}" x2="${cx}" y1="${top - 6}" y2="${H - axisH + 2}"/>`;
-    s += `<text class="cur-lbl" x="${anchor === "start" ? cx + 4 : anchor === "end" ? cx - 4 : cx}" y="${top - 10}" text-anchor="${anchor}">${esc(label)}</text>`;
-  }
   s += `</svg>`;
   host.innerHTML = s;
 
@@ -323,10 +327,60 @@ const COLS = [
 function nmReason(c, key) {
   const f = c.financials || {};
   const metric = f[METRIC_FOR[key]];
-  let why = L("nm_default");
-  if (isNum(metric) && metric <= 0) why = L("reason_target_metric_nonpositive").replace(/^the target's/, "the company's").replace(/^対象企業/, "当該企業");
-  const flags = (c.flags || []).filter(Boolean);
-  return flags.length ? `${why} [${flags.join(", ")}]` : why;
+  const byFlag = nmFlagReason(c.flags, key, state.lang);
+  if (byFlag) return byFlag;
+  if (isNum(metric) && metric <= 0) {
+    return state.lang === "ja"
+      ? "当該企業の数値がゼロまたはマイナスのため算出不能（例：赤字）。"
+      : "Not meaningful: the company's figure is zero or negative (e.g. a loss).";
+  }
+  return L("nm_default");
+}
+
+// ---------- notes ----------
+const CARE = { autos: "care_autos", trading: "care_trading" };
+
+function notesHTML(tgt) {
+  const care = CARE[state.sector] ? `<p class="care"><b>${esc(L("care_title"))}.</b> ${esc(L(CARE[state.sector]))}</p>` : "";
+  const { notes } = describeFlags(tgt.flags, state.lang);
+  const list = notes.length
+    ? `<div class="tnotes"><p class="kpi-l">${esc(L("target_notes"))} · ${esc(nameOf(state.target))}</p><ul>${notes.map((n) => `<li>${esc(n)}</li>`).join("")}</ul></div>`
+    : "";
+  if (!care && !list) return "";
+  return `<div class="panel notes">${care}${list}</div>`;
+}
+
+function dataNotesHTML() {
+  const items = withData(state.sector).map((code) => {
+    const c = company(code);
+    const { notes, tech } = describeFlags(c.flags, state.lang);
+    const all = [...notes, ...tech];
+    const count = all.length === 0 ? L("notes_none") : all.length === 1 ? L("notes_one") : L("notes_count", { n: all.length });
+    const body = all.length ? `<ul>${all.map((n) => `<li>${esc(n)}</li>`).join("")}</ul>` : "";
+    const open = code === state.target && notes.length ? " open" : "";
+    return `<details class="dn"${open}><summary><span class="co">${esc(nameOf(code))}</span><span class="code">${esc(code)}</span><span class="dn-count">${esc(count)}</span></summary>${body}</details>`;
+  }).join("");
+  return `
+  <div class="panel">
+    <h2>${esc(L("data_notes"))}</h2>
+    <p class="lede">${esc(L("data_notes_hint"))}</p>
+    ${items}
+  </div>`;
+}
+
+function aboutHTML() {
+  const g = state.comps?.generated_at;
+  const note = state.comps?.source_note || "";
+  const provider = (note.split(/Prices?:\s*/i)[1] || "").trim() || "—";
+  return `
+  <div class="panel about">
+    <h2>${esc(L("about_title"))}</h2>
+    <p>${esc(L("about_generated", { date: shortDate(g) }))}</p>
+    <p>${esc(L("about_filings"))}</p>
+    <p>${esc(L("about_prices", { provider }))}</p>
+    <p class="links">${esc(L("about_links"))}: <a href="https://github.com/knowyouareloved/tokyo-comps" rel="noopener">github.com/knowyouareloved/tokyo-comps</a> · ${esc(L("about_site"))}: <a href="https://hiroyukisen.com">hiroyukisen.com</a></p>
+    <p class="muted">${esc(L("footer_disclaimer"))}</p>
+  </div>`;
 }
 
 function cell(c, col) {

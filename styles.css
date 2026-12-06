@@ -168,3 +168,20 @@ tr.stat > :first-child { font-weight: 600; color: var(--muted); }
   .asof { width: 100%; order: 3; }
   h1 .jp { display: block; margin: 0; font-size: 13px; }
 }
+
+/* notes, data notes, about */
+.panel.notes { display: grid; gap: 12px; }
+.care { margin: 0; padding: 10px 14px; border-left: 3px solid var(--accent); background: color-mix(in srgb, var(--accent) 7%, transparent); border-radius: 0 6px 6px 0; font-size: 14px; line-height: 1.5; }
+.tnotes ul, details.dn ul { margin: 6px 0 0; padding-left: 18px; font-size: 13.5px; line-height: 1.5; }
+.tnotes li + li, details.dn li + li { margin-top: 4px; }
+details.dn { border-top: 1px solid var(--rule-2); padding: 8px 0; }
+details.dn:first-of-type { border-top: 0; }
+details.dn summary { cursor: pointer; display: flex; gap: 10px; align-items: baseline; flex-wrap: wrap; list-style-position: outside; }
+details.dn .co { font-weight: 500; }
+details.dn .code { font-family: "JetBrains Mono", ui-monospace, monospace; font-size: 12px; opacity: .6; }
+.dn-count { margin-left: auto; font-size: 12.5px; opacity: .7; }
+details.dn ul { padding-bottom: 4px; }
+.panel.about p { margin: 0 0 8px; font-size: 14px; line-height: 1.55; }
+.panel.about .links a { overflow-wrap: anywhere; }
+.ff .lbl, .ff .val, .ff .sublbl, .ff .cur-lbl { paint-order: stroke; stroke: var(--panel); stroke-width: 4px; stroke-linejoin: round; }
+.ff .val-bg { fill: var(--panel); }

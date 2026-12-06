@@ -109,3 +109,28 @@ test("nice ticks", () => {
   assert.ok(t.length >= 3 && t[0] >= 2830 && t.at(-1) <= 4170);
   assert.deepEqual(niceTicks(5, 5), []);
 });
+
+// --- real-data edge cases (SYNTHETIC numbers) ---
+import { headlineMethod as hm, footballField as ffx } from "../src/valuation.js";
+
+test("captive-finance style net debt: method skipped when median implied equity <= 0", () => {
+  const tgt = { financials: { revenue: 100, ebitda: 10, net_income: 5, total_equity: 50,
+    total_debt: 400, cash: 10, non_controlling_interests: 0, shares_outstanding: 10 } };
+  const peers = [1, 2, 3].map((k) => ({ multiples: { ev_sales: 0.5 * k, ev_ebitda: 5 * k, pe: 10 * k, pb: 1 * k } }));
+  const rows = ffx(tgt, peers);
+  const evs = rows.find((r) => r.method === "ev_sales");
+  assert.equal(evs.ok, false);
+  assert.equal(evs.reason, "implied_equity_negative");
+  for (const r of rows.filter((r) => r.ok)) assert.ok(r.low >= 0 && (r.lowAll ?? 0) >= 0);
+});
+
+test("headline prefers P/E for autos and skips absurd premiums", () => {
+  const ff = [
+    { method: "ev_ebitda", ok: true, mid: 1 },
+    { method: "pe", ok: true, mid: 100 },
+  ];
+  assert.equal(hm(ff, 110, "autos").method, "pe");
+  assert.equal(hm(ff, 110, "telecom").method, "pe"); // ev_ebitda premium is 10900%: skipped
+  assert.equal(hm([{ method: "ev_ebitda", ok: true, mid: 100 }], 120, "telecom").method, "ev_ebitda");
+  assert.equal(hm([], 100, "retail"), null);
+});
