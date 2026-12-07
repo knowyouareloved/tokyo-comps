@@ -28,10 +28,18 @@ tokyo-comps/
 ```
 
 ## data/universe.json (already written — see file)
-Sectors with peer sets keyed by TSE code (4 characters; alphanumeric
-since 2024, e.g. 509A). Banks/insurers are
-deliberately excluded (EV multiples don't apply to balance-sheet businesses);
-README explains this.
+Sectors with peer sets keyed by TSE code. Banks/insurers are deliberately
+excluded (EV multiples don't apply to balance-sheet businesses); README
+explains this.
+
+TSE codes are 4-character strings: digits, or since 2024 alphanumeric (e.g.
+509A). Never parse them as numbers.
+- Pipeline: `edinet.sec_code()` maps a code to EDINET's 5-character
+  `secCode` (code + "0"), case-insensitively, and raises on anything
+  malformed. A test checks every code in `universe.json`.
+- Site: the URL hash selects a company (`#7203`). `src/codes.js`
+  `parseCode()` validates it (`/^[0-9][0-9A-Z]{3}$/`, upper-cased); an
+  invalid or unknown hash falls back to the default company.
 
 ## data/comps.json — the contract
 ```json

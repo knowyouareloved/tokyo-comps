@@ -48,6 +48,16 @@ price feed ──► latest close + 52-week range                        ▼
 
 24 companies across autos, trading houses, electronics, telecom and retail (`data/universe.json`). Adding a company is one line.
 
+To add one, put its TSE code under a sector in `data/universe.json`:
+
+```json
+"7203": {"name_en": "Toyota Motor", "name_ja": "トヨタ自動車"}
+```
+
+Codes are 4 characters. Most are digits, but since 2024 new listings can get alphanumeric codes such as `509A`, so treat codes as strings, never numbers. The pipeline adds the trailing `0` that EDINET uses itself (`7203` → `72030`, `509A` → `509A0`), and a malformed code fails the tests and the EDINET scan instead of being skipped silently.
+
+Every company has its own link: `#` plus its code, e.g. [hiroyukisen.com/tokyo-comps/#7203](https://hiroyukisen.com/tokyo-comps/#7203). Codes are case-insensitive.
+
 ## Run it yourself
 
 ```bash
