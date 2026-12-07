@@ -28,7 +28,8 @@ tokyo-comps/
 ```
 
 ## data/universe.json (already written — see file)
-Sectors with peer sets keyed by 4-digit TSE code. Banks/insurers are
+Sectors with peer sets keyed by TSE code (4 characters; alphanumeric
+since 2024, e.g. 509A). Banks/insurers are
 deliberately excluded (EV multiples don't apply to balance-sheet businesses);
 README explains this.
 

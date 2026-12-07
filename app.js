@@ -5,6 +5,7 @@ import {
 } from "./src/valuation.js";
 import { STRINGS, t } from "./src/i18n.js";
 import { describeFlags, nmFlagReason } from "./src/flags.js";
+import { parseCode } from "./src/codes.js";
 
 const $ = (s, r = document) => r.querySelector(s);
 const esc = (v) => String(v ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
@@ -58,8 +59,10 @@ async function boot() {
 }
 
 function pickFromHash() {
-  const code = decodeURIComponent(location.hash.slice(1));
-  if (!/^\d{4}$/.test(code) || !company(code) || !sectorOf(code)) return false;
+  let raw;
+  try { raw = decodeURIComponent(location.hash.slice(1)); } catch { return false; }
+  const code = parseCode(raw);
+  if (!code || !company(code) || !sectorOf(code)) return false;
   if (code === state.target) return false;
   state.sector = sectorOf(code);
   state.target = code;

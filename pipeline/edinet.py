@@ -23,6 +23,19 @@ class EdinetError(RuntimeError):
     pass
 
 
+def sec_code(code: str) -> str:
+    """EDINET `secCode` for a TSE code: the 4-character code plus a trailing
+    "0". TSE codes can be alphanumeric since 2024 (e.g. 509A -> "509A0").
+    Case-insensitive; 5-character input is returned as is. Anything else
+    raises, so a typo in universe.json fails loudly instead of never matching."""
+    code = str(code).strip().upper()
+    if len(code) == 5 and code.isalnum():
+        return code
+    if len(code) != 4 or not code.isalnum():
+        raise ValueError(f"not a TSE code: {code!r}")
+    return code + "0"
+
+
 def redact(text: str, key: str | None = None) -> str:
     text = _KEY_RE.sub(r"\1***", str(text))
     if key:
@@ -125,7 +138,7 @@ def _migrate(state: dict, log=print) -> dict:
 def scan_filings(client: Edinet, codes: list[str], state: dict, max_days: int = 400,
                  log=print) -> dict:
     """Update `state` (contents of data/filings.json) with the latest annual
-    report per 4-digit code, scanning only days not scanned before.
+    report per TSE code (4 characters, alphanumeric allowed), scanning only days not scanned before.
 
     state = {"schema": 2, "scanned_through": "YYYY-MM-DD",
              "originals": {code: rec}, "amendments": {code: rec},
@@ -140,13 +153,13 @@ def scan_filings(client: Edinet, codes: list[str], state: dict, max_days: int = 
     if scanned:
         start = min(start, dt.date.fromisoformat(scanned) - dt.timedelta(days=1))
         start = max(start, floor)
-    wanted = {c + "0": c for c in codes}
+    wanted = {sec_code(c): c for c in codes}
     originals = state.setdefault("originals", {})
     amendments = state.setdefault("amendments", {})
     day, n = start, 0
     while day <= today:
         for doc in client.documents(day):
-            sec = (doc.get("secCode") or "").strip()
+            sec = (doc.get("secCode") or "").strip().upper()
             if sec not in wanted or doc.get("docTypeCode") not in (ANNUAL_REPORT, ANNUAL_REPORT_AMENDED):
                 continue
             if str(doc.get("withdrawalStatus", "0")) != "0":

@@ -416,3 +416,31 @@ def test_combined_borrowings_and_leases_not_double_counted():
     ]
     p = parse_facts(facts)
     assert p.financials["total_debt"] == 300
+
+
+@pytest.mark.parametrize("code,want", [("7203", "72030"), ("509A", "509A0"), ("509a", "509A0"),
+                                       (" 7203 ", "72030"), ("72030", "72030")])
+def test_sec_code_handles_alphanumeric_tse_codes(code, want):
+    assert ed.sec_code(code) == want
+
+
+@pytest.mark.parametrize("bad", ["", "720", "720300", "72-3", "7 03"])
+def test_sec_code_rejects_garbage(bad):
+    with pytest.raises(ValueError):
+        ed.sec_code(bad)
+
+
+def test_scan_matches_alphanumeric_code(tmp_path):
+    # SYNTHETIC: a 2024-style alphanumeric code, with secCode in lower case
+    doc = dict(_doc("S100ALNM", "120", "2026-06-25 15:00", "2026-03-31"), secCode="509a0")
+    pages = {dt.date(2026, 6, 25): [doc]}
+    state = ed.scan_filings(DaysClient(dt.date(2026, 6, 30), tmp_path, pages), ["509A"], {},
+                            max_days=10, log=lambda *a: None)
+    assert state["filings"]["509A"]["doc_id"] == "S100ALNM"
+
+
+def test_universe_codes_are_valid_tse_codes():
+    uni = json.loads((Path(__file__).parent.parent / "data" / "universe.json").read_text())
+    for sector in uni["sectors"].values():
+        for code in sector["companies"]:
+            assert ed.sec_code(code) == code + "0", code
