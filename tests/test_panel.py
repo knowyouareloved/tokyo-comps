@@ -94,13 +94,38 @@ def test_one_row_per_year_and_metric_speaks_for_the_filing():
     assert pick(rows, metric="operating_income", rel_year=0, primary=1)[0]["source"] == "statement"
 
 
-def test_statement_and_table_that_disagree_are_flagged_not_merged():
-    facts = filing(JGAAP + [("jppfs_cor:OperatingRevenue1", "CurrentYearDuration", "200")])  # a wider "sales"
+def test_statement_sales_that_are_only_a_part_give_way_to_the_line_with_the_tables_total():
+    # the mapping prefers OperatingRevenue1 (200); the company's own five-year table says 146, and NetSales has it
+    facts = filing(JGAAP + [("jppfs_cor:OperatingRevenue1", "CurrentYearDuration", "200")])
+    rows = rows_of((facts, meta()))
+    sales, = pick(rows, metric="revenue", fiscal_year_end="2026-03-31", source="statement")
+    assert (sales["value"], sales["element"], sales["flags"]) == (146 * M, "jppfs_cor:NetSales", ["revenue_matched_to_table"])
+    margin, = pick(rows, metric="operating_margin", rel_year=0)
+    assert margin["value"] == pytest.approx(0.1) and margin["element"] == "operating_income / revenue"
+    assert not any("statement_summary_differ" in r["flags"] for r in rows)
+
+
+def test_statement_and_table_that_cannot_be_reconciled_are_flagged_and_the_margin_says_what_it_is_over():
+    facts = filing(table("NetSales", [100, 110, 121, 133, 146]) + [
+        ("jppfs_cor:OperatingRevenue1", "CurrentYearDuration", "200"),        # no line has the table's 146
+        ("jppfs_cor:OperatingIncome", "CurrentYearDuration", "14.6"),
+        ("jppfs_cor:OperatingIncome", "Prior1YearDuration", "13.3")])          # and last year has no sales line at all
     rows = rows_of((facts, meta()))
     both = pick(rows, metric="revenue", fiscal_year_end="2026-03-31")
     assert sorted(r["value"] for r in both) == [146 * M, 200 * M]
     assert all("statement_summary_differ" in r["flags"] for r in both)
-    assert not any("statement_summary_differ" in r["flags"] for r in pick(rows, metric="revenue", rel_year=1))
+    for year in (0, 1):
+        margin, = pick(rows, metric="operating_margin", rel_year=year)
+        assert margin["value"] == pytest.approx(0.1)
+        assert margin["element"] == "operating_income / revenue (five-year table)"
+        assert "margin_on_table_revenue" in margin["flags"] and margin["source"] == "statement"
+
+
+def test_first_year_under_ifrs_15_is_marked_for_information():
+    rows = rows_of((filing(table("RevenueIFRS", [100, 100, 210, 220, 230]), end="2021-03-31", standard="IFRS"),
+                    meta(end="2021-03-31", filed="2021-06-20")))
+    assert [r["fiscal_year_end"] for r in pick(rows, metric="revenue") if "ifrs15_first_year" in r["flags"]] == ["2019-03-31"]
+    assert pick(pn.build_panel(rows), metric="revenue", fiscal_year_end="2019-03-31")[0]["break_before"] == []
 
 
 def test_units_are_scaled_and_said_so():
@@ -394,6 +419,18 @@ def test_a_company_added_later_sends_the_search_through_the_window_again(world, 
     ar.discover(client, archive, ["0101", "0102"], 10.0, {3: 1}, log=lambda *a: None)
     assert {r["code"] for r in archive.index["filings"].values()} == {"0101", "0102"}
     assert all(archive.index["filings"][d] == r for d, r in held.items()), "what was found before is untouched"
+
+
+def test_an_index_from_before_the_list_of_searched_codes_has_searched_for_nobody(world, tmp_path):
+    w = small_world(world, ("0101", "0102"))
+    archive, client = ar.Archive(tmp_path), sy.FakeEdinet(w, tmp_path)
+    ar.discover(client, archive, ["0101"], 10.0, {3: 1}, log=lambda *a: None)
+    del archive.index["searched"]                       # as the first real run left it
+    archive.save()
+    archive, said = ar.Archive(tmp_path), []
+    ar.discover(client, archive, ["0101", "0102"], 10.0, {3: 1}, log=lambda *a: said.append(a[0]))
+    assert {r["code"] for r in archive.index["filings"].values()} == {"0101", "0102"}
+    assert "walking the whole window again" in said[0] and archive.index["searched"] == ["0101", "0102"]
 
 
 def test_a_short_run_brings_reports_home_not_only_a_list_of_them(world, tmp_path):
