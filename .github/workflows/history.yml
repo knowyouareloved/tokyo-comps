@@ -5,8 +5,13 @@ name: Fetch filing history
 on:
   push:
     branches: [weave-data]
-    paths: [".github/workflows/history.yml", "pipeline/**", "tools/probe_edinet.py", "data/universe.json"]
+    paths: [".github/workflows/history.yml", "pipeline/**", "tools/probe_edinet.py", "data/universe*.json"]
   workflow_dispatch:
+    inputs:
+      minutes:
+        description: How long to ask EDINET before stopping cleanly
+        type: string
+        default: "100"
 
 permissions:
   contents: write
@@ -43,6 +48,16 @@ jobs:
           EDINET_API_KEY: ${{ secrets.EDINET_API_KEY }}
         run: python -m tools.probe_edinet
 
+      # Stops by itself when the time is up; the next run goes on from there.
+      - name: Find and fetch older annual reports
+        env:
+          EDINET_API_KEY: ${{ secrets.EDINET_API_KEY }}
+          MINUTES: ${{ inputs.minutes || '40' }}
+        run: python -m pipeline.archive --years 10 --budget-minutes "$MINUTES"
+
+      - name: Build the panel from what is held
+        run: python -m pipeline.panel
+
       # Even after a failure: what was downloaded is good, and the next run
       # starts from it instead of asking EDINET again.
       - name: Save EDINET cache
@@ -63,5 +78,16 @@ jobs:
             echo "Nothing new."
           else
             git commit -m "Fetch filing history ($(date -u +%Y-%m-%dT%H:%MZ))"
+            # The branch may have moved while this ran for an hour.
+            git pull --rebase origin weave-data
             git push origin HEAD:weave-data
           fi
+
+      # If the push fails, an hour of asking EDINET is still not lost.
+      - if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: history-${{ github.run_id }}
+          path: data/history
+          if-no-files-found: ignore
+          retention-days: 7
