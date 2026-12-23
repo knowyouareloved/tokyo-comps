@@ -3,11 +3,11 @@
   "from": "2016-12-23",
   "to": "2026-12-23",
   "days": 3650,
-  "days_not_scanned": 2007
+  "days_not_scanned": 1173
  },
  "reports": {
-  "held": 1277,
-  "wanted": 17,
+  "held": 1457,
+  "wanted": 1,
   "failed": 0,
   "no_csv": 0,
   "empty": 0
@@ -92,7 +92,7 @@
    "name_en": "Mazda Motor",
    "sector": "autos",
    "reports": {
-    "held": 13
+    "held": 15
    },
    "years": {
     "revenue": 14,
@@ -137,15 +137,14 @@
    "name_en": "Yamaha Motor",
    "sector": "autos",
    "reports": {
-    "held": 7,
-    "wanted": 1
+    "held": 16
    },
    "years": {
-    "revenue": 9,
-    "operating_income": 6,
-    "net_income": 9
+    "revenue": 14,
+    "operating_income": 11,
+    "net_income": 14
    },
-   "first_year": "2017-12-31",
+   "first_year": "2012-12-31",
    "last_year": "2025-12-31",
    "missing": []
   },
@@ -168,7 +167,7 @@
    "name_en": "Mitsui & Co.",
    "sector": "trading",
    "reports": {
-    "held": 11
+    "held": 12
    },
    "years": {
     "revenue": 14,
@@ -213,7 +212,7 @@
    "name_en": "Marubeni",
    "sector": "trading",
    "reports": {
-    "held": 11
+    "held": 15
    },
    "years": {
     "revenue": 14,
@@ -273,7 +272,7 @@
    "name_en": "Hitachi",
    "sector": "electronics",
    "reports": {
-    "held": 11
+    "held": 12
    },
    "years": {
     "revenue": 13,
@@ -333,7 +332,8 @@
    "name_en": "NEC",
    "sector": "electronics",
    "reports": {
-    "held": 12
+    "held": 12,
+    "wanted": 1
    },
    "years": {
     "revenue": 14,
@@ -363,7 +363,7 @@
    "name_en": "Sharp",
    "sector": "electronics",
    "reports": {
-    "held": 16
+    "held": 18
    },
    "years": {
     "revenue": 14,
@@ -378,7 +378,7 @@
    "name_en": "NTT",
    "sector": "telecom",
    "reports": {
-    "held": 10
+    "held": 11
    },
    "years": {
     "revenue": 14,
@@ -714,15 +714,14 @@
    "name_en": "Chugai Pharmaceutical",
    "sector": "pharma",
    "reports": {
-    "wanted": 1,
-    "held": 3
+    "held": 17
    },
    "years": {
-    "revenue": 7,
-    "operating_income": 4,
-    "net_income": 7
+    "revenue": 14,
+    "operating_income": 8,
+    "net_income": 14
    },
-   "first_year": "2019-12-31",
+   "first_year": "2012-12-31",
    "last_year": "2025-12-31",
    "missing": []
   },
@@ -760,15 +759,14 @@
    "name_en": "Otsuka Holdings",
    "sector": "pharma",
    "reports": {
-    "wanted": 1,
-    "held": 2
+    "held": 10
    },
    "years": {
-    "revenue": 6,
-    "operating_income": 3,
-    "net_income": 6
+    "revenue": 15,
+    "operating_income": 8,
+    "net_income": 15
    },
-   "first_year": "2020-12-31",
+   "first_year": "2011-12-31",
    "last_year": "2025-12-31",
    "missing": []
   },
@@ -911,7 +909,7 @@
    "name_en": "Odakyu Electric Railway",
    "sector": "railways",
    "reports": {
-    "held": 18
+    "held": 19
    },
    "years": {
     "revenue": 14,
@@ -1056,14 +1054,14 @@
    "first_year": null,
    "last_year": null,
    "missing": [
-    "no annual report under this code in the days scanned (2007 days not scanned yet)"
+    "no annual report under this code in the days scanned (1173 days not scanned yet)"
    ]
   },
   "3088": {
    "name_en": "MatsukiyoCocokara & Co.",
    "sector": "daily_retail",
    "reports": {
-    "held": 10
+    "held": 12
    },
    "years": {
     "revenue": 14,
@@ -1093,17 +1091,17 @@
    "name_en": "Tsuruha Holdings",
    "sector": "daily_retail",
    "reports": {
-    "held": 3
+    "held": 4
    },
    "years": {
     "revenue": 10,
-    "operating_income": 4,
+    "operating_income": 5,
     "net_income": 10
    },
-   "first_year": "2020-05-15",
+   "first_year": "2019-05-15",
    "last_year": "2026-02-28",
    "missing": [
-    "no figures for the year before 2021-02-28, 2021-05-15, 2022-02-28, 2022-05-15, 2023-02-28, 2023-05-15, 2025-02-28"
+    "no figures for the year before 2021-02-28, 2021-05-15, 2022-02-28, 2022-05-15, 2025-02-28"
    ]
   },
   "9989": {
@@ -1125,14 +1123,14 @@
    "name_en": "Cosmos Pharmaceutical",
    "sector": "daily_retail",
    "reports": {
-    "held": 3
+    "held": 10
    },
    "years": {
-    "revenue": 7,
-    "operating_income": 4,
-    "net_income": 7
+    "revenue": 14,
+    "operating_income": 11,
+    "net_income": 14
    },
-   "first_year": "2020-05-31",
+   "first_year": "2013-05-31",
    "last_year": "2026-05-31",
    "missing": []
   },
@@ -1275,15 +1273,14 @@
    "name_en": "Skylark Holdings",
    "sector": "restaurants",
    "reports": {
-    "wanted": 1,
-    "held": 2
+    "held": 14
    },
    "years": {
-    "revenue": 6,
-    "operating_income": 6,
-    "net_income": 6
+    "revenue": 14,
+    "operating_income": 14,
+    "net_income": 14
    },
-   "first_year": "2020-12-31",
+   "first_year": "2012-12-31",
    "last_year": "2025-12-31",
    "missing": []
   },
@@ -1291,15 +1288,14 @@
    "name_en": "McDonald's Holdings Japan",
    "sector": "restaurants",
    "reports": {
-    "wanted": 1,
-    "held": 2
+    "held": 10
    },
    "years": {
-    "revenue": 6,
-    "operating_income": 3,
-    "net_income": 6
+    "revenue": 14,
+    "operating_income": 11,
+    "net_income": 14
    },
-   "first_year": "2020-12-31",
+   "first_year": "2012-12-31",
    "last_year": "2025-12-31",
    "missing": []
   },
@@ -1315,7 +1311,7 @@
    "first_year": null,
    "last_year": null,
    "missing": [
-    "no annual report under this code in the days scanned (2007 days not scanned yet)"
+    "no annual report under this code in the days scanned (1173 days not scanned yet)"
    ]
   },
   "9861": {
@@ -1375,7 +1371,7 @@
    "first_year": null,
    "last_year": null,
    "missing": [
-    "no annual report under this code in the days scanned (2007 days not scanned yet)"
+    "no annual report under this code in the days scanned (1173 days not scanned yet)"
    ]
   },
   "3543": {
@@ -1562,15 +1558,14 @@
    "name_en": "Rakuten Group",
    "sector": "internet",
    "reports": {
-    "held": 6,
-    "wanted": 1
+    "held": 15
    },
    "years": {
-    "revenue": 13,
-    "operating_income": 7,
-    "net_income": 8
+    "revenue": 14,
+    "operating_income": 8,
+    "net_income": 9
    },
-   "first_year": "2013-12-31",
+   "first_year": "2012-12-31",
    "last_year": "2025-12-31",
    "missing": []
   },
@@ -1623,19 +1618,16 @@
    "name_en": "MonotaRO",
    "sector": "internet",
    "reports": {
-    "held": 3,
-    "wanted": 1
+    "held": 14
    },
    "years": {
-    "revenue": 11,
-    "operating_income": 5,
-    "net_income": 11
+    "revenue": 14,
+    "operating_income": 11,
+    "net_income": 14
    },
-   "first_year": "2013-12-31",
+   "first_year": "2012-12-31",
    "last_year": "2025-12-31",
-   "missing": [
-    "no figures for the year before 2020-12-31"
-   ]
+   "missing": []
   },
   "2371": {
    "name_en": "Kakaku.com",
@@ -1656,7 +1648,7 @@
    "name_en": "CyberAgent",
    "sector": "internet",
    "reports": {
-    "held": 8
+    "held": 10
    },
    "years": {
     "revenue": 13,
@@ -1746,51 +1738,44 @@
    "name_en": "Kirin Holdings",
    "sector": "food_drink",
    "reports": {
-    "held": 3,
-    "wanted": 1
+    "held": 11
    },
    "years": {
-    "revenue": 11,
-    "operating_income": 3,
-    "net_income": 11
+    "revenue": 14,
+    "operating_income": 10,
+    "net_income": 14
    },
-   "first_year": "2013-12-31",
+   "first_year": "2012-12-31",
    "last_year": "2025-12-31",
-   "missing": [
-    "no figures for the year before 2020-12-31"
-   ]
+   "missing": []
   },
   "2502": {
    "name_en": "Asahi Group Holdings",
    "sector": "food_drink",
    "reports": {
-    "held": 2,
-    "wanted": 1
+    "held": 10
    },
    "years": {
-    "revenue": 10,
-    "operating_income": 2,
-    "net_income": 10
+    "revenue": 13,
+    "operating_income": 7,
+    "net_income": 13
    },
    "first_year": "2012-12-31",
    "last_year": "2024-12-31",
-   "missing": [
-    "no figures for the year before 2020-12-31"
-   ]
+   "missing": []
   },
   "2587": {
    "name_en": "Suntory Beverage & Food",
    "sector": "food_drink",
    "reports": {
-    "held": 4,
-    "wanted": 1
+    "held": 14
    },
    "years": {
-    "revenue": 10,
-    "operating_income": 5,
-    "net_income": 10
+    "revenue": 14,
+    "operating_income": 10,
+    "net_income": 14
    },
-   "first_year": "2016-12-31",
+   "first_year": "2012-12-31",
    "last_year": "2025-12-31",
    "missing": []
   },
@@ -1798,7 +1783,7 @@
    "name_en": "Ajinomoto",
    "sector": "food_drink",
    "reports": {
-    "held": 10
+    "held": 11
    },
    "years": {
     "revenue": 14,
@@ -1843,15 +1828,14 @@
    "name_en": "Japan Tobacco",
    "sector": "food_drink",
    "reports": {
-    "held": 4,
-    "wanted": 1
+    "held": 12
    },
    "years": {
-    "revenue": 14,
-    "operating_income": 5,
-    "net_income": 14
+    "revenue": 15,
+    "operating_income": 8,
+    "net_income": 15
    },
-   "first_year": "2012-12-31",
+   "first_year": "2011-12-31",
    "last_year": "2025-12-31",
    "missing": []
   },
@@ -1889,15 +1873,14 @@
    "name_en": "Yamazaki Baking",
    "sector": "food_drink",
    "reports": {
-    "wanted": 1,
-    "held": 2
+    "held": 10
    },
    "years": {
-    "revenue": 6,
-    "operating_income": 3,
-    "net_income": 6
+    "revenue": 14,
+    "operating_income": 11,
+    "net_income": 14
    },
-   "first_year": "2020-12-31",
+   "first_year": "2012-12-31",
    "last_year": "2025-12-31",
    "missing": []
   },
@@ -1928,7 +1911,7 @@
    "first_year": null,
    "last_year": null,
    "missing": [
-    "no annual report under this code in the days scanned (2007 days not scanned yet)"
+    "no annual report under this code in the days scanned (1173 days not scanned yet)"
    ]
   },
   "4661": {
@@ -1995,14 +1978,14 @@
    "name_en": "H.I.S.",
    "sector": "leisure",
    "reports": {
-    "held": 9
+    "held": 10
    },
    "years": {
-    "revenue": 9,
-    "operating_income": 6,
-    "net_income": 9
+    "revenue": 13,
+    "operating_income": 8,
+    "net_income": 13
    },
-   "first_year": "2016-10-31",
+   "first_year": "2012-10-31",
    "last_year": "2024-10-31",
    "missing": []
   },
@@ -2010,15 +1993,14 @@
    "name_en": "Kao",
    "sector": "household_goods",
    "reports": {
-    "wanted": 1,
-    "held": 2
+    "held": 11
    },
    "years": {
-    "revenue": 6,
-    "operating_income": 3,
-    "net_income": 6
+    "revenue": 15,
+    "operating_income": 8,
+    "net_income": 15
    },
-   "first_year": "2020-12-31",
+   "first_year": "2011-12-31",
    "last_year": "2025-12-31",
    "missing": []
   },
@@ -2026,15 +2008,14 @@
    "name_en": "Shiseido",
    "sector": "household_goods",
    "reports": {
-    "wanted": 1,
-    "held": 2
+    "held": 11
    },
    "years": {
-    "revenue": 6,
-    "operating_income": 6,
-    "net_income": 6
+    "revenue": 15,
+    "operating_income": 15,
+    "net_income": 15
    },
-   "first_year": "2020-12-31",
+   "first_year": "2011-12-31",
    "last_year": "2025-12-31",
    "missing": []
   },
@@ -2042,15 +2023,14 @@
    "name_en": "Unicharm",
    "sector": "household_goods",
    "reports": {
-    "wanted": 1,
-    "held": 2
+    "held": 10
    },
    "years": {
-    "revenue": 6,
-    "operating_income": 0,
-    "net_income": 6
+    "revenue": 14,
+    "operating_income": 2,
+    "net_income": 14
    },
-   "first_year": "2020-12-31",
+   "first_year": "2012-12-31",
    "last_year": "2025-12-31",
    "missing": []
   },
@@ -2058,15 +2038,14 @@
    "name_en": "Lion",
    "sector": "household_goods",
    "reports": {
-    "wanted": 1,
-    "held": 2
+    "held": 10
    },
    "years": {
-    "revenue": 6,
-    "operating_income": 3,
-    "net_income": 6
+    "revenue": 14,
+    "operating_income": 11,
+    "net_income": 14
    },
-   "first_year": "2020-12-31",
+   "first_year": "2012-12-31",
    "last_year": "2025-12-31",
    "missing": []
   },
@@ -2074,18 +2053,17 @@
    "name_en": "Pigeon",
    "sector": "household_goods",
    "reports": {
-    "held": 5,
-    "wanted": 1
+    "held": 12
    },
    "years": {
-    "revenue": 13,
-    "operating_income": 7,
-    "net_income": 13
+    "revenue": 16,
+    "operating_income": 11,
+    "net_income": 16
    },
    "first_year": "2013-01-31",
    "last_year": "2025-12-31",
    "missing": [
-    "no figures for the year before 2020-12-31"
+    "no figures for the year before 2014-12-31, 2015-01-31, 2015-12-31, 2016-01-31, 2019-12-31"
    ]
   }
  }
