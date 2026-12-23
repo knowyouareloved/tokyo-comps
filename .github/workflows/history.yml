@@ -26,7 +26,11 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 120
     steps:
+      # The tip of the branch, not the commit that started this: a run that waited for another
+      # one must see the data that one committed.
       - uses: actions/checkout@v4
+        with:
+          ref: weave-data
 
       - uses: actions/setup-python@v5
         with:
