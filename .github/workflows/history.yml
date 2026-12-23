@@ -5,7 +5,7 @@ name: Fetch filing history
 on:
   push:
     branches: [weave-data]
-    paths: [".github/workflows/history.yml", "pipeline/**", "tools/probe_edinet.py", "data/universe*.json"]
+    paths: [".github/workflows/history.yml", "pipeline/**", "tools/probe_edinet.py", "data/universe*.json", "data/history/filings.json"]
   workflow_dispatch:
     inputs:
       turns:
