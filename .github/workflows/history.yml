@@ -52,7 +52,7 @@ jobs:
       - name: Find and fetch older annual reports
         env:
           EDINET_API_KEY: ${{ secrets.EDINET_API_KEY }}
-          MINUTES: ${{ inputs.minutes || '40' }}
+          MINUTES: ${{ inputs.minutes || '100' }}
         run: python -m pipeline.archive --years 10 --budget-minutes "$MINUTES"
 
       - name: Build the panel from what is held
