@@ -3,11 +3,11 @@
   "from": "2016-12-23",
   "to": "2026-12-23",
   "days": 3650,
-  "days_not_scanned": 1173
+  "days_not_scanned": 293
  },
  "reports": {
-  "held": 1457,
-  "wanted": 1,
+  "held": 1561,
+  "wanted": 27,
   "failed": 0,
   "no_csv": 0,
   "empty": 0
@@ -17,7 +17,8 @@
    "name_en": "Toyota Motor",
    "sector": "autos",
    "reports": {
-    "held": 11
+    "held": 11,
+    "wanted": 2
    },
    "years": {
     "revenue": 14,
@@ -77,7 +78,7 @@
    "name_en": "Subaru",
    "sector": "autos",
    "reports": {
-    "held": 12
+    "held": 15
    },
    "years": {
     "revenue": 14,
@@ -107,7 +108,8 @@
    "name_en": "Mitsubishi Motors",
    "sector": "autos",
    "reports": {
-    "held": 13
+    "held": 13,
+    "wanted": 1
    },
    "years": {
     "revenue": 14,
@@ -137,7 +139,7 @@
    "name_en": "Yamaha Motor",
    "sector": "autos",
    "reports": {
-    "held": 16
+    "held": 20
    },
    "years": {
     "revenue": 14,
@@ -167,7 +169,7 @@
    "name_en": "Mitsui & Co.",
    "sector": "trading",
    "reports": {
-    "held": 12
+    "held": 15
    },
    "years": {
     "revenue": 14,
@@ -182,7 +184,7 @@
    "name_en": "ITOCHU",
    "sector": "trading",
    "reports": {
-    "held": 10
+    "held": 11
    },
    "years": {
     "revenue": 14,
@@ -272,7 +274,7 @@
    "name_en": "Hitachi",
    "sector": "electronics",
    "reports": {
-    "held": 12
+    "held": 18
    },
    "years": {
     "revenue": 13,
@@ -332,8 +334,7 @@
    "name_en": "NEC",
    "sector": "electronics",
    "reports": {
-    "held": 12,
-    "wanted": 1
+    "held": 13
    },
    "years": {
     "revenue": 14,
@@ -483,7 +484,7 @@
    "name_en": "AEON",
    "sector": "retail",
    "reports": {
-    "held": 11
+    "held": 12
    },
    "years": {
     "revenue": 14,
@@ -545,7 +546,8 @@
    "name_en": "Ryohin Keikaku",
    "sector": "retail",
    "reports": {
-    "held": 11
+    "held": 11,
+    "wanted": 6
    },
    "years": {
     "revenue": 16,
@@ -714,7 +716,8 @@
    "name_en": "Chugai Pharmaceutical",
    "sector": "pharma",
    "reports": {
-    "held": 17
+    "held": 17,
+    "wanted": 1
    },
    "years": {
     "revenue": 14,
@@ -744,7 +747,7 @@
    "name_en": "Astellas Pharma",
    "sector": "pharma",
    "reports": {
-    "held": 11
+    "held": 12
    },
    "years": {
     "revenue": 14,
@@ -894,7 +897,7 @@
    "name_en": "Tobu Railway",
    "sector": "railways",
    "reports": {
-    "held": 12
+    "held": 13
    },
    "years": {
     "revenue": 14,
@@ -924,7 +927,8 @@
    "name_en": "Keio Corporation",
    "sector": "railways",
    "reports": {
-    "held": 10
+    "held": 10,
+    "wanted": 5
    },
    "years": {
     "revenue": 14,
@@ -969,7 +973,8 @@
    "name_en": "Nagoya Railroad",
    "sector": "railways",
    "reports": {
-    "held": 12
+    "held": 12,
+    "wanted": 1
    },
    "years": {
     "revenue": 14,
@@ -1045,17 +1050,17 @@
   "3038": {
    "name_en": "Kobe Bussan",
    "sector": "daily_retail",
-   "reports": {},
-   "years": {
-    "revenue": 0,
-    "operating_income": 0,
-    "net_income": 0
+   "reports": {
+    "held": 15
    },
-   "first_year": null,
-   "last_year": null,
-   "missing": [
-    "no annual report under this code in the days scanned (1173 days not scanned yet)"
-   ]
+   "years": {
+    "revenue": 14,
+    "operating_income": 11,
+    "net_income": 14
+   },
+   "first_year": "2012-10-31",
+   "last_year": "2025-10-31",
+   "missing": []
   },
   "3088": {
    "name_en": "MatsukiyoCocokara & Co.",
@@ -1076,7 +1081,8 @@
    "name_en": "Welcia Holdings",
    "sector": "daily_retail",
    "reports": {
-    "held": 15
+    "held": 16,
+    "wanted": 1
    },
    "years": {
     "revenue": 13,
@@ -1091,17 +1097,17 @@
    "name_en": "Tsuruha Holdings",
    "sector": "daily_retail",
    "reports": {
-    "held": 4
+    "held": 12
    },
    "years": {
-    "revenue": 10,
-    "operating_income": 5,
-    "net_income": 10
+    "revenue": 14,
+    "operating_income": 11,
+    "net_income": 14
    },
-   "first_year": "2019-05-15",
+   "first_year": "2013-05-15",
    "last_year": "2026-02-28",
    "missing": [
-    "no figures for the year before 2021-02-28, 2021-05-15, 2022-02-28, 2022-05-15, 2025-02-28"
+    "no figures for the year before 2025-02-28"
    ]
   },
   "9989": {
@@ -1153,7 +1159,8 @@
    "name_en": "Shimamura",
    "sector": "specialty_retail",
    "reports": {
-    "held": 11
+    "held": 11,
+    "wanted": 1
    },
    "years": {
     "revenue": 14,
@@ -1228,7 +1235,7 @@
    "name_en": "K's Holdings",
    "sector": "specialty_retail",
    "reports": {
-    "held": 16
+    "held": 17
    },
    "years": {
     "revenue": 14,
@@ -1302,17 +1309,18 @@
   "3563": {
    "name_en": "Food & Life Companies",
    "sector": "restaurants",
-   "reports": {},
-   "years": {
-    "revenue": 0,
-    "operating_income": 0,
-    "net_income": 0
+   "reports": {
+    "held": 10,
+    "wanted": 1
    },
-   "first_year": null,
-   "last_year": null,
-   "missing": [
-    "no annual report under this code in the days scanned (1173 days not scanned yet)"
-   ]
+   "years": {
+    "revenue": 12,
+    "operating_income": 12,
+    "net_income": 12
+   },
+   "first_year": "2015-09-30",
+   "last_year": "2026-09-30",
+   "missing": []
   },
   "9861": {
    "name_en": "Yoshinoya Holdings",
@@ -1333,7 +1341,7 @@
    "name_en": "Saizeriya",
    "sector": "restaurants",
    "reports": {
-    "held": 10
+    "held": 12
    },
    "years": {
     "revenue": 14,
@@ -1362,17 +1370,17 @@
   "2695": {
    "name_en": "Kura Sushi",
    "sector": "restaurants",
-   "reports": {},
-   "years": {
-    "revenue": 0,
-    "operating_income": 0,
-    "net_income": 0
+   "reports": {
+    "held": 10
    },
-   "first_year": null,
-   "last_year": null,
-   "missing": [
-    "no annual report under this code in the days scanned (1173 days not scanned yet)"
-   ]
+   "years": {
+    "revenue": 13,
+    "operating_income": 11,
+    "net_income": 13
+   },
+   "first_year": "2013-10-31",
+   "last_year": "2025-10-31",
+   "missing": []
   },
   "3543": {
    "name_en": "Komeda Holdings",
@@ -1483,7 +1491,8 @@
    "name_en": "Chubu Electric Power",
    "sector": "utilities",
    "reports": {
-    "held": 12
+    "held": 12,
+    "wanted": 1
    },
    "years": {
     "revenue": 14,
@@ -1588,7 +1597,8 @@
    "name_en": "ZOZO",
    "sector": "internet",
    "reports": {
-    "held": 10
+    "held": 10,
+    "wanted": 1
    },
    "years": {
     "revenue": 14,
@@ -1603,7 +1613,8 @@
    "name_en": "LY Corporation",
    "sector": "internet",
    "reports": {
-    "held": 14
+    "held": 15,
+    "wanted": 1
    },
    "years": {
     "revenue": 14,
@@ -1648,15 +1659,15 @@
    "name_en": "CyberAgent",
    "sector": "internet",
    "reports": {
-    "held": 10
+    "held": 22
    },
    "years": {
-    "revenue": 13,
-    "operating_income": 10,
-    "net_income": 13
+    "revenue": 14,
+    "operating_income": 11,
+    "net_income": 14
    },
    "first_year": "2013-09-30",
-   "last_year": "2025-09-30",
+   "last_year": "2026-09-30",
    "missing": []
   },
   "2432": {
@@ -1723,7 +1734,7 @@
    "name_en": "SG Holdings",
    "sector": "transport",
    "reports": {
-    "held": 9
+    "held": 10
    },
    "years": {
     "revenue": 11,
@@ -1738,7 +1749,7 @@
    "name_en": "Kirin Holdings",
    "sector": "food_drink",
    "reports": {
-    "held": 11
+    "held": 12
    },
    "years": {
     "revenue": 14,
@@ -1753,15 +1764,15 @@
    "name_en": "Asahi Group Holdings",
    "sector": "food_drink",
    "reports": {
-    "held": 10
+    "held": 13
    },
    "years": {
-    "revenue": 13,
-    "operating_income": 7,
-    "net_income": 13
+    "revenue": 14,
+    "operating_income": 8,
+    "net_income": 14
    },
    "first_year": "2012-12-31",
-   "last_year": "2024-12-31",
+   "last_year": "2025-12-31",
    "missing": []
   },
   "2587": {
@@ -1813,7 +1824,7 @@
    "name_en": "Meiji Holdings",
    "sector": "food_drink",
    "reports": {
-    "held": 12
+    "held": 18
    },
    "years": {
     "revenue": 14,
@@ -1902,17 +1913,18 @@
   "2593": {
    "name_en": "Ito En",
    "sector": "food_drink",
-   "reports": {},
-   "years": {
-    "revenue": 0,
-    "operating_income": 0,
-    "net_income": 0
+   "reports": {
+    "wanted": 5,
+    "held": 1
    },
-   "first_year": null,
-   "last_year": null,
-   "missing": [
-    "no annual report under this code in the days scanned (1173 days not scanned yet)"
-   ]
+   "years": {
+    "revenue": 5,
+    "operating_income": 2,
+    "net_income": 5
+   },
+   "first_year": "2022-04-30",
+   "last_year": "2026-04-30",
+   "missing": []
   },
   "4661": {
    "name_en": "Oriental Land",
@@ -1978,15 +1990,15 @@
    "name_en": "H.I.S.",
    "sector": "leisure",
    "reports": {
-    "held": 10
+    "held": 20
    },
    "years": {
-    "revenue": 13,
-    "operating_income": 8,
-    "net_income": 13
+    "revenue": 14,
+    "operating_income": 11,
+    "net_income": 14
    },
    "first_year": "2012-10-31",
-   "last_year": "2024-10-31",
+   "last_year": "2025-10-31",
    "missing": []
   },
   "4452": {
@@ -2008,7 +2020,7 @@
    "name_en": "Shiseido",
    "sector": "household_goods",
    "reports": {
-    "held": 11
+    "held": 12
    },
    "years": {
     "revenue": 15,
