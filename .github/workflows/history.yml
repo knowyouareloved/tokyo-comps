@@ -8,10 +8,10 @@ on:
     paths: [".github/workflows/history.yml", "pipeline/**", "tools/probe_edinet.py", "data/universe*.json"]
   workflow_dispatch:
     inputs:
-      minutes:
-        description: How long to ask EDINET before stopping cleanly
+      turns:
+        description: Turns of 25 minutes before stopping cleanly
         type: string
-        default: "100"
+        default: "4"
 
 permissions:
   contents: write
@@ -52,15 +52,28 @@ jobs:
           EDINET_API_KEY: ${{ secrets.EDINET_API_KEY }}
         run: python -m tools.probe_edinet
 
-      # Stops by itself when the time is up; the next run goes on from there.
+      # In turns of 25 minutes, each one committed: the parser meets real reports early, and a
+      # run that dies loses little. Every turn stops by itself and the next goes on from there.
       - name: Find and fetch older annual reports
         env:
           EDINET_API_KEY: ${{ secrets.EDINET_API_KEY }}
-          MINUTES: ${{ inputs.minutes || '100' }}
-        run: python -m pipeline.archive --years 10 --budget-minutes "$MINUTES"
-
-      - name: Build the panel from what is held
-        run: python -m pipeline.panel
+          TURNS: ${{ inputs.turns || '4' }}
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          for turn in $(seq "$TURNS"); do
+            echo "== turn $turn"
+            python -m pipeline.archive --years 10 --budget-minutes 25 | tee /tmp/turn.log
+            [ "${PIPESTATUS[0]}" = 0 ] || exit 1
+            python -m pipeline.panel
+            git add data/history
+            if ! git diff --cached --quiet; then
+              git commit -q -m "Fetch filing history ($(date -u +%Y-%m-%dT%H:%MZ))"
+              git pull -q --rebase origin weave-data
+              git push -q origin HEAD:weave-data
+            fi
+            if grep -q "left for the next run: 0 days, 0 reports" /tmp/turn.log; then break; fi
+          done
 
       # Even after a failure: what was downloaded is good, and the next run
       # starts from it instead of asking EDINET again.
@@ -71,7 +84,7 @@ jobs:
           path: cache
           key: edinet-history-${{ github.run_id }}-${{ github.run_attempt }}
 
-      - name: Commit what was fetched
+      - name: Commit what a failed turn still found
         if: always()
         run: |
           git config user.name "github-actions[bot]"
