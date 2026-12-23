@@ -9,7 +9,7 @@ code,edinet_code,name_en,name_ja,sector,sector_en,sector_ja,fye_month,standard_l
 2503,E00395,Kirin Holdings,キリンホールディングス,food_drink,"Food, drink and tobacco",食品・飲料,12,IFRS,2012-12-31,2025-12-31,2017-03-30,12
 2587,E27622,Suntory Beverage & Food,サントリー食品インターナショナル,food_drink,"Food, drink and tobacco",食品・飲料,12,IFRS,2012-12-31,2025-12-31,2017-03-31,14
 2593,E00414,Ito En,伊藤園,food_drink,"Food, drink and tobacco",食品・飲料,4,JGAAP,2013-04-30,2026-04-30,2017-07-26,10
-2651,E03345,Lawson,ローソン,daily_retail,"Convenience stores, supermarkets and drugstores",コンビニ・スーパー・ドラッグストア,2,IFRS,2016-02-29,2024-02-29,2017-05-31,11
+2651,E03345,Lawson,ローソン,daily_retail,"Convenience stores, supermarkets and drugstores",コンビニ・スーパー・ドラッグストア,2,IFRS,2013-02-28,2024-02-29,2017-05-31,11
 2670,E02925,ABC-Mart,エービーシー・マート,specialty_retail,"Clothing, electronics and home stores",専門店,2,JGAAP,2013-02-28,2026-02-28,2017-05-31,14
 2695,E03375,Kura Sushi,くら寿司,restaurants,Restaurants and cafes,外食,10,JGAAP,2013-10-31,2025-10-31,2017-01-30,10
 2702,E03366,McDonald's Holdings Japan,日本マクドナルドホールディングス,restaurants,Restaurants and cafes,外食,12,JGAAP,2012-12-31,2025-12-31,2017-03-27,10
@@ -76,7 +76,7 @@ code,edinet_code,name_en,name_ja,sector,sector_en,sector_ja,fye_month,standard_l
 7453,E03248,Ryohin Keikaku,良品計画,retail,Retail,小売,8,JGAAP,2013-02-28,2026-08-31,2017-05-25,17
 7532,E03280,Pan Pacific International,パン・パシフィック・インターナショナルホールディングス,retail,Retail,小売,6,JGAAP,2013-06-30,2026-06-30,2017-09-27,10
 7550,E03291,Zensho Holdings,ゼンショーホールディングス,restaurants,Restaurants and cafes,外食,3,JGAAP,2013-03-31,2026-03-31,2017-06-30,10
-7564,E03296,Workman,ワークマン,specialty_retail,"Clothing, electronics and home stores",専門店,3,JGAAP,2016-03-31,2026-03-31,2017-06-29,10
+7564,E03296,Workman,ワークマン,specialty_retail,"Clothing, electronics and home stores",専門店,3,JGAAP,2013-03-31,2026-03-31,2017-06-29,10
 7581,E03305,Saizeriya,サイゼリヤ,restaurants,Restaurants and cafes,外食,8,JGAAP,2013-08-31,2026-08-31,2017-11-28,12
 7611,E03318,Hiday Hidaka,ハイデイ日高,restaurants,Restaurants and cafes,外食,2,JGAAP,2013-02-28,2026-02-28,2017-05-26,12
 7649,E03344,Sugi Holdings,スギホールディングス,daily_retail,"Convenience stores, supermarkets and drugstores",コンビニ・スーパー・ドラッグストア,2,JGAAP,2013-02-28,2026-02-28,2017-05-24,10
@@ -87,7 +87,7 @@ code,edinet_code,name_en,name_ja,sector,sector_en,sector_ja,fye_month,standard_l
 8001,E02497,ITOCHU,伊藤忠商事,trading,Trading houses (sogo shosha),総合商社,3,IFRS,2013-03-31,2026-03-31,2017-06-23,11
 8002,E02498,Marubeni,丸紅,trading,Trading houses (sogo shosha),総合商社,3,IFRS,2013-03-31,2026-03-31,2017-06-23,15
 8015,E02505,Toyota Tsusho,豊田通商,trading,Trading houses (sogo shosha),総合商社,3,IFRS,2013-03-31,2026-03-31,2017-06-30,14
-8028,E03125,FamilyMart,ファミリーマート,daily_retail,"Convenience stores, supermarkets and drugstores",コンビニ・スーパー・ドラッグストア,2,IFRS,2016-02-29,2020-02-29,2018-05-25,3
+8028,E03125,FamilyMart,ファミリーマート,daily_retail,"Convenience stores, supermarkets and drugstores",コンビニ・スーパー・ドラッグストア,2,IFRS,2014-02-28,2020-02-29,2018-05-25,3
 8031,E02513,Mitsui & Co.,三井物産,trading,Trading houses (sogo shosha),総合商社,3,IFRS,2013-03-31,2026-03-31,2017-06-21,15
 8035,E02652,Tokyo Electron,東京エレクトロン,chip_equipment,Chip-making equipment,半導体製造装置,3,JGAAP,2013-03-31,2026-03-31,2017-06-20,10
 8053,E02528,Sumitomo Corporation,住友商事,trading,Trading houses (sogo shosha),総合商社,3,IFRS,2013-03-31,2026-03-31,2017-06-23,14

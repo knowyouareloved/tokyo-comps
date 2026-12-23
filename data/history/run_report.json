@@ -547,14 +547,14 @@
     "held": 17
    },
    "years": {
-    "revenue": 16,
+    "revenue": 15,
     "operating_income": 12,
-    "net_income": 16
+    "net_income": 15
    },
    "first_year": "2013-02-28",
    "last_year": "2026-08-31",
    "missing": [
-    "no figures for the year before 2015-08-31, 2016-02-29, 2020-08-31"
+    "no figures for the year before 2020-08-31"
    ]
   },
   "8233": {
@@ -1001,11 +1001,11 @@
     "held": 11
    },
    "years": {
-    "revenue": 9,
+    "revenue": 12,
     "operating_income": 7,
     "net_income": 12
    },
-   "first_year": "2016-02-29",
+   "first_year": "2013-02-28",
    "last_year": "2024-02-29",
    "missing": []
   },
@@ -1016,11 +1016,11 @@
     "held": 3
    },
    "years": {
-    "revenue": 5,
+    "revenue": 7,
     "operating_income": 0,
     "net_income": 7
    },
-   "first_year": "2016-02-29",
+   "first_year": "2014-02-28",
    "last_year": "2020-02-29",
    "missing": []
   },
@@ -1170,11 +1170,11 @@
     "held": 10
    },
    "years": {
-    "revenue": 11,
+    "revenue": 14,
     "operating_income": 11,
     "net_income": 14
    },
-   "first_year": "2016-03-31",
+   "first_year": "2013-03-31",
    "last_year": "2026-03-31",
    "missing": []
   },
@@ -2055,14 +2055,14 @@
     "held": 12
    },
    "years": {
-    "revenue": 16,
+    "revenue": 14,
     "operating_income": 11,
-    "net_income": 16
+    "net_income": 14
    },
    "first_year": "2013-01-31",
    "last_year": "2025-12-31",
    "missing": [
-    "no figures for the year before 2014-12-31, 2015-01-31, 2015-12-31, 2016-01-31, 2019-12-31"
+    "no figures for the year before 2019-12-31"
    ]
   }
  }
