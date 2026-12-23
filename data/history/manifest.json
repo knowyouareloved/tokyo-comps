@@ -2,7 +2,7 @@
  "schema": "tokyo-comps/panel@1",
  "parser": 3,
  "synthetic": false,
- "generated_at": "2026-12-23T16:16:06Z",
+ "generated_at": "2026-12-23T16:18:37Z",
  "source": "出典：EDINET（金融庁） / Source: EDINET, Financial Services Agency of Japan (PDL 1.0), annual reports. Processed by pipeline/panel.py.",
  "counts": {
   "companies": 136,
@@ -16,11 +16,11 @@
    "rows": 136
   },
   "facts.csv": {
-   "sha256": "3cb0428777e2f84d10f56385e2861abde532d473fab5e5077e7ab85c6924a9ee",
+   "sha256": "3b961b6b5fc9c493b60d58f1f86dd4b3991f0eac9d58c584391a4a2fe72610ac",
    "rows": 109964
   },
   "panel.csv": {
-   "sha256": "dc3a0f709333ba90e9360d531f071ce49f8ebb229d7933ee0de25513d0b71aef",
+   "sha256": "d3941a0e597157eadc0228de2feab455032a82240b7423933bfcc1459cd91567",
    "rows": 24447
   }
  },
