@@ -1,5 +1,13 @@
 {
  "filers": {
+  "2212": {
+   "edinet_code": "E00375",
+   "filer_names": [
+    "山崎製パン株式会社"
+   ],
+   "from_memory": true,
+   "name_ok": true
+  },
   "2229": {
    "edinet_code": "E25303",
    "filer_names": [
@@ -48,6 +56,14 @@
    "from_memory": true,
    "name_ok": true
   },
+  "2503": {
+   "edinet_code": "E00395",
+   "filer_names": [
+    "キリンホールディングス株式会社"
+   ],
+   "from_memory": true,
+   "name_ok": true
+  },
   "2587": {
    "edinet_code": "E27622",
    "filer_names": [
@@ -68,6 +84,14 @@
    "edinet_code": "E02925",
    "filer_names": [
     "株式会社エービーシー・マート"
+   ],
+   "from_memory": true,
+   "name_ok": true
+  },
+  "2702": {
+   "edinet_code": "E03366",
+   "filer_names": [
+    "日本マクドナルドホールディングス株式会社"
    ],
    "from_memory": true,
    "name_ok": true
@@ -116,6 +140,14 @@
    "edinet_code": "E00492",
    "filer_names": [
     "日本たばこ産業株式会社"
+   ],
+   "from_memory": true,
+   "name_ok": true
+  },
+  "3048": {
+   "edinet_code": "E03481",
+   "filer_names": [
+    "株式会社ビックカメラ"
    ],
    "from_memory": true,
    "name_ok": true
@@ -178,6 +210,22 @@
    "from_memory": true,
    "name_ok": true
   },
+  "3197": {
+   "edinet_code": "E03515",
+   "filer_names": [
+    "株式会社すかいらーくホールディングス"
+   ],
+   "from_memory": true,
+   "name_ok": true
+  },
+  "3349": {
+   "edinet_code": "E03446",
+   "filer_names": [
+    "株式会社コスモス薬品"
+   ],
+   "from_memory": true,
+   "name_ok": true
+  },
   "3382": {
    "edinet_code": "E03462",
    "filer_names": [
@@ -216,6 +264,22 @@
     "株式会社インターネットイニシアティブ"
    ],
    "from_memory": false,
+   "name_ok": true
+  },
+  "4385": {
+   "edinet_code": "E34064",
+   "filer_names": [
+    "株式会社メルカリ"
+   ],
+   "from_memory": true,
+   "name_ok": true
+  },
+  "4452": {
+   "edinet_code": "E00883",
+   "filer_names": [
+    "花王株式会社"
+   ],
+   "from_memory": true,
    "name_ok": true
   },
   "4502": {
@@ -266,6 +330,14 @@
    "from_memory": false,
    "name_ok": true
   },
+  "4578": {
+   "edinet_code": "E21183",
+   "filer_names": [
+    "大塚ホールディングス株式会社"
+   ],
+   "from_memory": false,
+   "name_ok": true
+  },
   "4661": {
    "edinet_code": "E04707",
    "filer_names": [
@@ -305,6 +377,22 @@
    "filer_names": [
     "楽天グループ株式会社",
     "楽天株式会社"
+   ],
+   "from_memory": true,
+   "name_ok": true
+  },
+  "4911": {
+   "edinet_code": "E00990",
+   "filer_names": [
+    "株式会社資生堂"
+   ],
+   "from_memory": true,
+   "name_ok": true
+  },
+  "4912": {
+   "edinet_code": "E00991",
+   "filer_names": [
+    "ライオン株式会社"
    ],
    "from_memory": true,
    "name_ok": true
@@ -399,6 +487,14 @@
    "from_memory": false,
    "name_ok": true
   },
+  "6920": {
+   "edinet_code": "E01991",
+   "filer_names": [
+    "レーザーテック株式会社"
+   ],
+   "from_memory": false,
+   "name_ok": true
+  },
   "7201": {
    "edinet_code": "E02142",
    "filer_names": [
@@ -479,6 +575,14 @@
    "from_memory": false,
    "name_ok": true
   },
+  "7532": {
+   "edinet_code": "E03280",
+   "filer_names": [
+    "株式会社パン・パシフィック・インターナショナルホールディングス"
+   ],
+   "from_memory": false,
+   "name_ok": true
+  },
   "7550": {
    "edinet_code": "E03291",
    "filer_names": [
@@ -491,6 +595,14 @@
    "edinet_code": "E03296",
    "filer_names": [
     "株式会社ワークマン"
+   ],
+   "from_memory": true,
+   "name_ok": true
+  },
+  "7581": {
+   "edinet_code": "E03305",
+   "filer_names": [
+    "株式会社サイゼリヤ"
    ],
    "from_memory": true,
    "name_ok": true
@@ -606,6 +718,14 @@
     "三菱商事株式会社"
    ],
    "from_memory": false,
+   "name_ok": true
+  },
+  "8113": {
+   "edinet_code": "E00678",
+   "filer_names": [
+    "ユニ・チャーム株式会社"
+   ],
+   "from_memory": true,
    "name_ok": true
   },
   "8153": {
@@ -890,6 +1010,14 @@
    "from_memory": true,
    "name_ok": true
   },
+  "9603": {
+   "edinet_code": "E04358",
+   "filer_names": [
+    "株式会社エイチ・アイ・エス"
+   ],
+   "from_memory": true,
+   "name_ok": true
+  },
   "9831": {
    "edinet_code": "E03139",
    "filer_names": [
@@ -923,6 +1051,14 @@
    "from_memory": true,
    "name_ok": true
   },
+  "9983": {
+   "edinet_code": "E03217",
+   "filer_names": [
+    "株式会社ファーストリテイリング"
+   ],
+   "from_memory": false,
+   "name_ok": true
+  },
   "9989": {
    "edinet_code": "E03226",
    "filer_names": [
@@ -943,7 +1079,9 @@
    "filing_date": "2017-04-28",
    "parent_doc_id": null,
    "period_end": "2017-01-31",
-   "status": "wanted"
+   "rows": 803,
+   "sha256": "e7e79a431789ea5fc9c0679050995cbbf5a962693185ece7b1f0ac9f8a033456",
+   "status": "held"
   },
   "S100A82O": {
    "code": "2502",
@@ -2443,6 +2581,90 @@
    "sha256": "e7ec0185454d02ee4a3f77be1eb185ff5e6395a8f5965fd68085efae632025a2",
    "status": "held"
   },
+  "S100BEA6": {
+   "code": "8233",
+   "description": "訂正有価証券報告書－第151期(2016/03/01－2017/02/28)",
+   "doc_id": "S100BEA6",
+   "doc_type": "130",
+   "edinet_code": "E03013",
+   "filer_name": "株式会社髙島屋",
+   "filing_date": "2017-09-26",
+   "parent_doc_id": "S100AA9L",
+   "period_end": null,
+   "rows": 829,
+   "sha256": "e7085338aab1c009060f478424c5d614ee24135d1f39bb61db8f3e8b90ac439d",
+   "status": "held"
+  },
+  "S100BEHO": {
+   "code": "6920",
+   "description": "有価証券報告書－第55期(2016/07/01－2017/06/30)",
+   "doc_id": "S100BEHO",
+   "doc_type": "120",
+   "edinet_code": "E01991",
+   "filer_name": "レーザーテック株式会社",
+   "filing_date": "2017-09-28",
+   "parent_doc_id": null,
+   "period_end": "2017-06-30",
+   "rows": 645,
+   "sha256": "a12cb0a0690d5193b635fc67dd5ed0371901cbf635516e2142c4b4a5115f69c9",
+   "status": "held"
+  },
+  "S100BEIT": {
+   "code": "7532",
+   "description": "有価証券報告書－第37期(2016/07/01－2017/06/30)",
+   "doc_id": "S100BEIT",
+   "doc_type": "120",
+   "edinet_code": "E03280",
+   "filer_name": "株式会社パン・パシフィック・インターナショナルホールディングス",
+   "filing_date": "2017-09-27",
+   "parent_doc_id": null,
+   "period_end": "2017-06-30",
+   "rows": 747,
+   "sha256": "835d3e9aaf406a131eb77648ce3072b1ab0ef0485353a85fa02259cfb361e681",
+   "status": "held"
+  },
+  "S100BT7H": {
+   "code": "3048",
+   "description": "有価証券報告書－第37期(2016/09/01－2017/08/31)",
+   "doc_id": "S100BT7H",
+   "doc_type": "120",
+   "edinet_code": "E03481",
+   "filer_name": "株式会社ビックカメラ",
+   "filing_date": "2017-11-17",
+   "parent_doc_id": null,
+   "period_end": "2017-08-31",
+   "rows": 785,
+   "sha256": "4af537dd2cd0fb7cc925008d432061e6f7332e19b50786dd6e69c8f20f9041e9",
+   "status": "held"
+  },
+  "S100BUR3": {
+   "code": "7581",
+   "description": "有価証券報告書－第45期(2016/09/01－2017/08/31)",
+   "doc_id": "S100BUR3",
+   "doc_type": "120",
+   "edinet_code": "E03305",
+   "filer_name": "株式会社サイゼリヤ",
+   "filing_date": "2017-11-28",
+   "parent_doc_id": null,
+   "period_end": "2017-08-31",
+   "rows": 739,
+   "sha256": "b2940ba3f3a32345c98f0b1c5fed79ce6e17ead5db1584663f81bcfc5b514fbc",
+   "status": "held"
+  },
+  "S100BV2Q": {
+   "code": "9983",
+   "description": "有価証券報告書－第56期(2016/09/01－2017/08/31)",
+   "doc_id": "S100BV2Q",
+   "doc_type": "120",
+   "edinet_code": "E03217",
+   "filer_name": "株式会社ファーストリテイリング",
+   "filing_date": "2017-11-30",
+   "parent_doc_id": null,
+   "period_end": "2017-08-31",
+   "rows": 445,
+   "sha256": "4dec97ab699e7a4de8e5e2892ea272fd755ff26d436938fe2dbcca9f1e7dc1b8",
+   "status": "held"
+  },
   "S100CT3Y": {
    "code": "3064",
    "description": "訂正有価証券報告書－第18期(平成29年1月1日－平成29年12月31日)",
@@ -2453,7 +2675,9 @@
    "filing_date": "2018-04-17",
    "parent_doc_id": "S100CNM6",
    "period_end": null,
-   "status": "wanted"
+   "rows": 707,
+   "sha256": "a9ca7c0864c4384a9d57d510bb4052e7324f37873c4463145a469bfa1aaa74ce",
+   "status": "held"
   },
   "S100CUBT": {
    "code": "2914",
@@ -2465,7 +2689,9 @@
    "filing_date": "2018-04-24",
    "parent_doc_id": "S100CNNP",
    "period_end": null,
-   "status": "wanted"
+   "rows": 485,
+   "sha256": "fcf39b2cd96af847337ade7c3d971780922bd6598fcf1d5c34c295844bc876fa",
+   "status": "held"
   },
   "S100CUKL": {
    "code": "4755",
@@ -2477,7 +2703,9 @@
    "filing_date": "2018-04-25",
    "parent_doc_id": "S100CO0J",
    "period_end": null,
-   "status": "wanted"
+   "rows": 449,
+   "sha256": "c5b670b2a3594b4c32790eb7d6c93e7187678b0541afd499d19719c1ea483e86",
+   "status": "held"
   },
   "S100CUU7": {
    "code": "7956",
@@ -2489,7 +2717,9 @@
    "filing_date": "2018-04-27",
    "parent_doc_id": null,
    "period_end": "2018-01-31",
-   "status": "wanted"
+   "rows": 823,
+   "sha256": "ef09fef57fe6e4b00c125b0c5395adccdd5bf1ad177c52e15a866d03db802aa1",
+   "status": "held"
   },
   "S100CV0N": {
    "code": "9502",
@@ -4017,6 +4247,104 @@
    "sha256": "f75ee9ff034efba8475e357499c966f50a4b8b88ee406895c426d13d079229fa",
    "status": "held"
   },
+  "S100E5W9": {
+   "code": "7532",
+   "description": "有価証券報告書－第38期(平成29年7月1日－平成30年6月30日)",
+   "doc_id": "S100E5W9",
+   "doc_type": "120",
+   "edinet_code": "E03280",
+   "filer_name": "株式会社パン・パシフィック・インターナショナルホールディングス",
+   "filing_date": "2018-09-26",
+   "parent_doc_id": null,
+   "period_end": "2018-06-30",
+   "rows": 743,
+   "sha256": "7a6c7662666f90054edc9e8c83986d8fa40c057bdc9673a2e5da4e634f8e89fb",
+   "status": "held"
+  },
+  "S100E6G2": {
+   "code": "6920",
+   "description": "有価証券報告書－第56期(平成29年7月1日－平成30年6月30日)",
+   "doc_id": "S100E6G2",
+   "doc_type": "120",
+   "edinet_code": "E01991",
+   "filer_name": "レーザーテック株式会社",
+   "filing_date": "2018-09-27",
+   "parent_doc_id": null,
+   "period_end": "2018-06-30",
+   "rows": 635,
+   "sha256": "dbe2acaae0a23d0e772fcc1c9639c44a4c730220e253b992a9a4cd53d3c5b3a2",
+   "status": "held"
+  },
+  "S100E76A": {
+   "code": "4385",
+   "description": "有価証券報告書－第6期(平成29年7月1日－平成30年6月30日)",
+   "doc_id": "S100E76A",
+   "doc_type": "120",
+   "edinet_code": "E34064",
+   "filer_name": "株式会社メルカリ",
+   "filing_date": "2018-09-28",
+   "parent_doc_id": null,
+   "period_end": "2018-06-30",
+   "rows": 553,
+   "sha256": "36b7de3c360e385186eab47eed1a14132838fdd39a89010037a7ea0db5dcd2a5",
+   "status": "held"
+  },
+  "S100E76W": {
+   "code": "2503",
+   "description": "訂正有価証券報告書－第179期(平成29年1月1日－平成29年12月31日)",
+   "doc_id": "S100E76W",
+   "doc_type": "130",
+   "edinet_code": "E00395",
+   "filer_name": "キリンホールディングス株式会社",
+   "filing_date": "2018-09-28",
+   "parent_doc_id": "S100COD8",
+   "period_end": null,
+   "rows": 423,
+   "sha256": "a64e34078c7606136df3dcb9bc14a73a5633d22922b7ff0f6e3305aff3d271a5",
+   "status": "held"
+  },
+  "S100ELDC": {
+   "code": "3048",
+   "description": "有価証券報告書－第38期(平成29年9月1日－平成30年8月31日)",
+   "doc_id": "S100ELDC",
+   "doc_type": "120",
+   "edinet_code": "E03481",
+   "filer_name": "株式会社ビックカメラ",
+   "filing_date": "2018-11-16",
+   "parent_doc_id": null,
+   "period_end": "2018-08-31",
+   "rows": 815,
+   "sha256": "9e083a6cd621b007848e2b92f63eb3f99342b8043afbb3d6ad38713555152256",
+   "status": "held"
+  },
+  "S100ENDL": {
+   "code": "7581",
+   "description": "有価証券報告書－第46期(平成29年9月1日－平成30年8月31日)",
+   "doc_id": "S100ENDL",
+   "doc_type": "120",
+   "edinet_code": "E03305",
+   "filer_name": "株式会社サイゼリヤ",
+   "filing_date": "2018-11-28",
+   "parent_doc_id": null,
+   "period_end": "2018-08-31",
+   "rows": 725,
+   "sha256": "ec590fb87cc1f71d0fe3077a14fbb52adb391073dec7e0752bd9d7bd0a86b0b9",
+   "status": "held"
+  },
+  "S100ENUV": {
+   "code": "9983",
+   "description": "有価証券報告書－第57期(平成29年9月1日－平成30年8月31日)",
+   "doc_id": "S100ENUV",
+   "doc_type": "120",
+   "edinet_code": "E03217",
+   "filer_name": "株式会社ファーストリテイリング",
+   "filing_date": "2018-11-30",
+   "parent_doc_id": null,
+   "period_end": "2018-08-31",
+   "rows": 431,
+   "sha256": "d435ee40f7ba6d56745294d51d186df228096141509160f31ef53715af29460e",
+   "status": "held"
+  },
   "S100FGA5": {
    "code": "9502",
    "description": "有価証券報告書－第95期(平成30年4月1日－平成31年3月31日)",
@@ -4041,7 +4369,9 @@
    "filing_date": "2019-04-19",
    "parent_doc_id": "S100ESN9",
    "period_end": null,
-   "status": "wanted"
+   "rows": 663,
+   "sha256": "d6fd2a058fb076816d286831ec14aad2b9890ef4575dc0925d382706aa61e3a3",
+   "status": "held"
   },
   "S100FNHY": {
    "code": "4751",
@@ -4053,7 +4383,9 @@
    "filing_date": "2019-04-19",
    "parent_doc_id": "S100C0N6",
    "period_end": null,
-   "status": "wanted"
+   "rows": 674,
+   "sha256": "a9ccc91c700ef982bd3bb9d0ff85d3ae2eff8ec58cae184897d06a5e659ec08e",
+   "status": "held"
   },
   "S100FO2G": {
    "code": "4689",
@@ -4065,7 +4397,9 @@
    "filing_date": "2019-04-23",
    "parent_doc_id": "S100D5RI",
    "period_end": null,
-   "status": "wanted"
+   "rows": 455,
+   "sha256": "d28870bd6b5792ad6fdf1a3dde1c52c93c2022009f4e37aaddb12013fe3d476f",
+   "status": "held"
   },
   "S100FOXI": {
    "code": "7956",
@@ -4077,7 +4411,9 @@
    "filing_date": "2019-04-26",
    "parent_doc_id": null,
    "period_end": "2019-01-31",
-   "status": "wanted"
+   "rows": 795,
+   "sha256": "49421c5df5eaf244c767a4fd83fa584847703c93805108af00defbc11467d952",
+   "status": "held"
   },
   "S100FRFD": {
    "code": "2651",
@@ -5689,6 +6025,146 @@
    "sha256": "e3499c2fe186ed4797f8cddd8f79a678ceebaf138abb44a531949d6825fe760a",
    "status": "held"
   },
+  "S100H024": {
+   "code": "7532",
+   "description": "有価証券報告書－第39期(平成30年7月1日－令和1年6月30日)",
+   "doc_id": "S100H024",
+   "doc_type": "120",
+   "edinet_code": "E03280",
+   "filer_name": "株式会社パン・パシフィック・インターナショナルホールディングス",
+   "filing_date": "2019-09-25",
+   "parent_doc_id": null,
+   "period_end": "2019-06-30",
+   "rows": 758,
+   "sha256": "cb9e1c839479ad64c1dc3a57f9c694d1bb864ce9ee443897f2548416483803ec",
+   "status": "held"
+  },
+  "S100H0U9": {
+   "code": "4385",
+   "description": "有価証券報告書－第7期(平成30年7月1日－令和1年6月30日)",
+   "doc_id": "S100H0U9",
+   "doc_type": "120",
+   "edinet_code": "E34064",
+   "filer_name": "株式会社メルカリ",
+   "filing_date": "2019-09-27",
+   "parent_doc_id": null,
+   "period_end": "2019-06-30",
+   "rows": 650,
+   "sha256": "aa67b086937a13a12f4b987eaab10ea4c8a2d3d3f2a2f777b53f84d0b407f1dc",
+   "status": "held"
+  },
+  "S100H1DX": {
+   "code": "6920",
+   "description": "有価証券報告書－第57期(平成30年7月1日－令和1年6月30日)",
+   "doc_id": "S100H1DX",
+   "doc_type": "120",
+   "edinet_code": "E01991",
+   "filer_name": "レーザーテック株式会社",
+   "filing_date": "2019-09-30",
+   "parent_doc_id": null,
+   "period_end": "2019-06-30",
+   "rows": 647,
+   "sha256": "80ebd4f259b80ee94fa19be050746d2a9d4a8eb5b02ebf61d4b479b4b82ad822",
+   "status": "held"
+  },
+  "S100HBJD": {
+   "code": "9861",
+   "description": "訂正有価証券報告書－第62期(平成30年3月1日－平成31年2月28日)",
+   "doc_id": "S100HBJD",
+   "doc_type": "130",
+   "edinet_code": "E03153",
+   "filer_name": "株式会社吉野家ホールディングス",
+   "filing_date": "2019-11-11",
+   "parent_doc_id": "S100FUJN",
+   "period_end": null,
+   "rows": 828,
+   "sha256": "12c2e8da7b256edc582c01ef5bf0c39de20403d7a77cc01fc3de0c27ef9e35a8",
+   "status": "held"
+  },
+  "S100HDWA": {
+   "code": "9007",
+   "description": "訂正有価証券報告書－第98期(平成30年4月1日－平成31年3月31日)",
+   "doc_id": "S100HDWA",
+   "doc_type": "130",
+   "edinet_code": "E04088",
+   "filer_name": "小田急電鉄株式会社",
+   "filing_date": "2019-11-14",
+   "parent_doc_id": "S100GBDX",
+   "period_end": null,
+   "rows": 837,
+   "sha256": "a2a9ad8a60dd3223f126280b3f68f1fecc33ad20ec5e3b6b669ad0f59a41eb46",
+   "status": "held"
+  },
+  "S100HDXH": {
+   "code": "9007",
+   "description": "訂正有価証券報告書－第97期(平成29年4月1日－平成30年3月31日)",
+   "doc_id": "S100HDXH",
+   "doc_type": "130",
+   "edinet_code": "E04088",
+   "filer_name": "小田急電鉄株式会社",
+   "filing_date": "2019-11-14",
+   "parent_doc_id": "S100DHC7",
+   "period_end": null,
+   "rows": 830,
+   "sha256": "d34001587747b206a00ec5135c56d55e2ee5dd4be8c14eab970004d4e713625e",
+   "status": "held"
+  },
+  "S100HDYT": {
+   "code": "9007",
+   "description": "訂正有価証券報告書－第96期(2016/04/01－2017/03/31)",
+   "doc_id": "S100HDYT",
+   "doc_type": "130",
+   "edinet_code": "E04088",
+   "filer_name": "小田急電鉄株式会社",
+   "filing_date": "2019-11-14",
+   "parent_doc_id": "S100AP0H",
+   "period_end": null,
+   "rows": 837,
+   "sha256": "e76c07abf55714fb59935d29b3b798b32400bea3c9b2fc5211ee0b3d6681a6c6",
+   "status": "held"
+  },
+  "S100HFB3": {
+   "code": "3048",
+   "description": "有価証券報告書－第39期(平成30年9月1日－令和1年8月31日)",
+   "doc_id": "S100HFB3",
+   "doc_type": "120",
+   "edinet_code": "E03481",
+   "filer_name": "株式会社ビックカメラ",
+   "filing_date": "2019-11-18",
+   "parent_doc_id": null,
+   "period_end": "2019-08-31",
+   "rows": 810,
+   "sha256": "cb8071423dad0190f3451859005c52d87e8469f4bc9f2ccf8c3d28c7aa7a637c",
+   "status": "held"
+  },
+  "S100HH1I": {
+   "code": "7581",
+   "description": "有価証券報告書－第47期(平成30年9月1日－令和1年8月31日)",
+   "doc_id": "S100HH1I",
+   "doc_type": "120",
+   "edinet_code": "E03305",
+   "filer_name": "株式会社サイゼリヤ",
+   "filing_date": "2019-11-27",
+   "parent_doc_id": null,
+   "period_end": "2019-08-31",
+   "rows": 719,
+   "sha256": "4a56c94085521361cd13da9350e493776a2b6a81d78b27752d5b9fe96abed3c6",
+   "status": "held"
+  },
+  "S100HHAF": {
+   "code": "9983",
+   "description": "有価証券報告書－第58期(平成30年9月1日－令和1年8月31日)",
+   "doc_id": "S100HHAF",
+   "doc_type": "120",
+   "edinet_code": "E03217",
+   "filer_name": "株式会社ファーストリテイリング",
+   "filing_date": "2019-11-29",
+   "parent_doc_id": null,
+   "period_end": "2019-08-31",
+   "rows": 758,
+   "sha256": "6c169e6e6a43df570e6b3b00f19a069e1f4952faa940f1ff2ebf61a7415e3311",
+   "status": "held"
+  },
   "S100IHJG": {
    "code": "4755",
    "description": "訂正有価証券報告書－第23期(平成31年1月1日－令和1年12月31日)",
@@ -5713,7 +6189,9 @@
    "filing_date": "2020-04-24",
    "parent_doc_id": "S100I91E",
    "period_end": null,
-   "status": "wanted"
+   "rows": 833,
+   "sha256": "b75c34ed9bdd8794dda1627e3ce18445288451b011b555e01304bf74499e4707",
+   "status": "held"
   },
   "S100ILF5": {
    "code": "9843",
@@ -7213,6 +7691,104 @@
    "sha256": "6e29286ae06b3e04ef2fca8d8c61fae70efc1b0038b44b5c429b3782e4c77948",
    "status": "held"
   },
+  "S100JQVH": {
+   "code": "4385",
+   "description": "有価証券報告書－第8期(令和1年7月1日－令和2年6月30日)",
+   "doc_id": "S100JQVH",
+   "doc_type": "120",
+   "edinet_code": "E34064",
+   "filer_name": "株式会社メルカリ",
+   "filing_date": "2020-09-25",
+   "parent_doc_id": null,
+   "period_end": "2020-06-30",
+   "rows": 668,
+   "sha256": "91ff2410d97ff66f83d213ed4b0f27b224b099baa52c5b3f141f7ce00f810c54",
+   "status": "held"
+  },
+  "S100JRT9": {
+   "code": "6920",
+   "description": "有価証券報告書－第58期(令和1年7月1日－令和2年6月30日)",
+   "doc_id": "S100JRT9",
+   "doc_type": "120",
+   "edinet_code": "E01991",
+   "filer_name": "レーザーテック株式会社",
+   "filing_date": "2020-09-29",
+   "parent_doc_id": null,
+   "period_end": "2020-06-30",
+   "rows": 621,
+   "sha256": "0f5ddaf7d41cfe4b735b1ced0ac1207eb52955f604b8157b53d8140e8e45b0ba",
+   "status": "held"
+  },
+  "S100JRWG": {
+   "code": "7532",
+   "description": "有価証券報告書－第40期(令和1年7月1日－令和2年6月30日)",
+   "doc_id": "S100JRWG",
+   "doc_type": "120",
+   "edinet_code": "E03280",
+   "filer_name": "株式会社パン・パシフィック・インターナショナルホールディングス",
+   "filing_date": "2020-09-29",
+   "parent_doc_id": null,
+   "period_end": "2020-06-30",
+   "rows": 764,
+   "sha256": "15d93d98ca4b8d9fcb2b1bbdb0253a754fc44ccc97d4bf8677ffee3950dec1cd",
+   "status": "held"
+  },
+  "S100K8EM": {
+   "code": "3048",
+   "description": "有価証券報告書－第40期(令和1年9月1日－令和2年8月31日)",
+   "doc_id": "S100K8EM",
+   "doc_type": "120",
+   "edinet_code": "E03481",
+   "filer_name": "株式会社ビックカメラ",
+   "filing_date": "2020-11-20",
+   "parent_doc_id": null,
+   "period_end": "2020-08-31",
+   "rows": 785,
+   "sha256": "fffdf412f7773ec235180908e31425cec2332a0990180918d05b7aadaca555de",
+   "status": "held"
+  },
+  "S100K938": {
+   "code": "7581",
+   "description": "有価証券報告書－第48期(令和1年9月1日－令和2年8月31日)",
+   "doc_id": "S100K938",
+   "doc_type": "120",
+   "edinet_code": "E03305",
+   "filer_name": "株式会社サイゼリヤ",
+   "filing_date": "2020-11-26",
+   "parent_doc_id": null,
+   "period_end": "2020-08-31",
+   "rows": 753,
+   "sha256": "bc9af5b34d6d5967c1cf69ced24e9347efadec1240ae7322e277c76f1c66bb6b",
+   "status": "held"
+  },
+  "S100K9IP": {
+   "code": "9983",
+   "description": "有価証券報告書－第59期(令和1年9月1日－令和2年8月31日)",
+   "doc_id": "S100K9IP",
+   "doc_type": "120",
+   "edinet_code": "E03217",
+   "filer_name": "株式会社ファーストリテイリング",
+   "filing_date": "2020-11-27",
+   "parent_doc_id": null,
+   "period_end": "2020-08-31",
+   "rows": 768,
+   "sha256": "0a14fec09ec1ad651cfdf9392758dfbd0a1a387738c5b391d81091458239b81c",
+   "status": "held"
+  },
+  "S100KA0X": {
+   "code": "7453",
+   "description": "有価証券報告書－第42期(令和2年3月1日－令和2年8月31日)",
+   "doc_id": "S100KA0X",
+   "doc_type": "120",
+   "edinet_code": "E03248",
+   "filer_name": "株式会社　良品計画",
+   "filing_date": "2020-11-30",
+   "parent_doc_id": null,
+   "period_end": "2020-08-31",
+   "rows": 876,
+   "sha256": "f57922f5fb93107453229aaf5eec3229b4cfb3e4bdd1c9066f68bf7d740aa5d6",
+   "status": "held"
+  },
   "S100L6JG": {
    "code": "2587",
    "description": "訂正有価証券報告書－第12期(令和2年1月1日－令和2年12月31日)",
@@ -7223,7 +7799,9 @@
    "filing_date": "2021-04-15",
    "parent_doc_id": "S100L2ED",
    "period_end": null,
-   "status": "wanted"
+   "rows": 774,
+   "sha256": "07628111e1070e72d4576538f10bc3b3ca4d1a1716649874c6d35e3d4264c156",
+   "status": "held"
   },
   "S100LBVH": {
    "code": "9843",
@@ -8849,6 +9427,118 @@
    "sha256": "785e0bba122a8894e583abc6027ec69ec3e67cbbc6d1691161979b451b09f6c9",
    "status": "held"
   },
+  "S100MI7Y": {
+   "code": "6920",
+   "description": "有価証券報告書－第59期(令和2年7月1日－令和3年6月30日)",
+   "doc_id": "S100MI7Y",
+   "doc_type": "120",
+   "edinet_code": "E01991",
+   "filer_name": "レーザーテック株式会社",
+   "filing_date": "2021-09-29",
+   "parent_doc_id": null,
+   "period_end": "2021-06-30",
+   "rows": 601,
+   "sha256": "9f12b5cfec19d1f70d48f11f5c3dddbf20142bc1dc9db3a0fa188dee1cd871d2",
+   "status": "held"
+  },
+  "S100MIDS": {
+   "code": "7532",
+   "description": "有価証券報告書－第41期(令和2年7月1日－令和3年6月30日)",
+   "doc_id": "S100MIDS",
+   "doc_type": "120",
+   "edinet_code": "E03280",
+   "filer_name": "株式会社パン・パシフィック・インターナショナルホールディングス",
+   "filing_date": "2021-09-29",
+   "parent_doc_id": null,
+   "period_end": "2021-06-30",
+   "rows": 768,
+   "sha256": "cf91d61be29c9ade4009958305d35c75bf9bce9b1f4c600fc090e3c76941048b",
+   "status": "held"
+  },
+  "S100MIGF": {
+   "code": "4385",
+   "description": "有価証券報告書－第9期(令和2年7月1日－令和3年6月30日)",
+   "doc_id": "S100MIGF",
+   "doc_type": "120",
+   "edinet_code": "E34064",
+   "filer_name": "株式会社メルカリ",
+   "filing_date": "2021-09-29",
+   "parent_doc_id": null,
+   "period_end": "2021-06-30",
+   "rows": 680,
+   "sha256": "34659eeed57a73314589040fd5433c6b9397aed2db4d8fc2449e9e25356f15ba",
+   "status": "held"
+  },
+  "S100MX71": {
+   "code": "3048",
+   "description": "有価証券報告書－第41期(令和2年9月1日－令和3年8月31日)",
+   "doc_id": "S100MX71",
+   "doc_type": "120",
+   "edinet_code": "E03481",
+   "filer_name": "株式会社ビックカメラ",
+   "filing_date": "2021-11-22",
+   "parent_doc_id": null,
+   "period_end": "2021-08-31",
+   "rows": 797,
+   "sha256": "cf1461deb6f46dd30970d1ff0559642a58224f8d384a2edec07f85b2ef0eb598",
+   "status": "held"
+  },
+  "S100MXPX": {
+   "code": "7581",
+   "description": "有価証券報告書－第49期(令和2年9月1日－令和3年8月31日)",
+   "doc_id": "S100MXPX",
+   "doc_type": "120",
+   "edinet_code": "E03305",
+   "filer_name": "株式会社サイゼリヤ",
+   "filing_date": "2021-11-25",
+   "parent_doc_id": null,
+   "period_end": "2021-08-31",
+   "rows": 745,
+   "sha256": "c1bc2edfa7ee7ee950a11a7628d6c6de3a0270deccef3a4ad0e660c527a3884b",
+   "status": "held"
+  },
+  "S100MXXW": {
+   "code": "9983",
+   "description": "有価証券報告書－第60期(令和2年9月1日－令和3年8月31日)",
+   "doc_id": "S100MXXW",
+   "doc_type": "120",
+   "edinet_code": "E03217",
+   "filer_name": "株式会社ファーストリテイリング",
+   "filing_date": "2021-11-26",
+   "parent_doc_id": null,
+   "period_end": "2021-08-31",
+   "rows": 772,
+   "sha256": "f94f44244468ad76b66279f1d881012961bf169501692dc9a0357dd0940e5c89",
+   "status": "held"
+  },
+  "S100MYFI": {
+   "code": "7453",
+   "description": "有価証券報告書－第43期(令和2年9月1日－令和3年8月31日)",
+   "doc_id": "S100MYFI",
+   "doc_type": "120",
+   "edinet_code": "E03248",
+   "filer_name": "株式会社　良品計画",
+   "filing_date": "2021-11-29",
+   "parent_doc_id": null,
+   "period_end": "2021-08-31",
+   "rows": 893,
+   "sha256": "dadc53d3ee95bff338b2a5747ebc5338d4c6f038841706338d8e87579f6cc956",
+   "status": "held"
+  },
+  "S100MYV1": {
+   "code": "9048",
+   "description": "訂正有価証券報告書－第157期(令和2年4月1日－令和3年3月31日)",
+   "doc_id": "S100MYV1",
+   "doc_type": "130",
+   "edinet_code": "E04101",
+   "filer_name": "名古屋鉄道株式会社",
+   "filing_date": "2021-11-30",
+   "parent_doc_id": "S100LLAW",
+   "period_end": null,
+   "rows": 871,
+   "sha256": "528caa64114f7e61a601ce84db9cb9bd3865c2cf962d4db08ed41a663770a5d8",
+   "status": "held"
+  },
   "S100NM6F": {
    "code": "9502",
    "description": "有価証券報告書－第98期(令和3年4月1日－令和4年3月31日)",
@@ -10431,6 +11121,104 @@
    "sha256": "db0f550cc2455147481231e987bc4200551f408699664be74d59b61818cc3f1c",
    "status": "held"
   },
+  "S100P8KO": {
+   "code": "4385",
+   "description": "有価証券報告書－第10期(令和3年7月1日－令和4年6月30日)",
+   "doc_id": "S100P8KO",
+   "doc_type": "120",
+   "edinet_code": "E34064",
+   "filer_name": "株式会社メルカリ",
+   "filing_date": "2022-09-28",
+   "parent_doc_id": null,
+   "period_end": "2022-06-30",
+   "rows": 655,
+   "sha256": "6954177d9452f64d143b1e653e54c1088b1f584269d66ea45f454d0f41447b0a",
+   "status": "held"
+  },
+  "S100P951": {
+   "code": "7532",
+   "description": "有価証券報告書－第42期(令和3年7月1日－令和4年6月30日)",
+   "doc_id": "S100P951",
+   "doc_type": "120",
+   "edinet_code": "E03280",
+   "filer_name": "株式会社パン・パシフィック・インターナショナルホールディングス",
+   "filing_date": "2022-09-28",
+   "parent_doc_id": null,
+   "period_end": "2022-06-30",
+   "rows": 756,
+   "sha256": "08e29be1758cecba4d9f4e8d4cbb5739955f9dbac6a450d841643a77d7be80ba",
+   "status": "held"
+  },
+  "S100P96S": {
+   "code": "6920",
+   "description": "有価証券報告書－第60期(令和3年7月1日－令和4年6月30日)",
+   "doc_id": "S100P96S",
+   "doc_type": "120",
+   "edinet_code": "E01991",
+   "filer_name": "レーザーテック株式会社",
+   "filing_date": "2022-09-29",
+   "parent_doc_id": null,
+   "period_end": "2022-06-30",
+   "rows": 613,
+   "sha256": "8e82b7f4c57e6d92c4c42ef1f135a75dcf89297fdb1aca95cfb6d022d04b788b",
+   "status": "held"
+  },
+  "S100PNT4": {
+   "code": "3048",
+   "description": "有価証券報告書－第42期(令和3年9月1日－令和4年8月31日)",
+   "doc_id": "S100PNT4",
+   "doc_type": "120",
+   "edinet_code": "E03481",
+   "filer_name": "株式会社ビックカメラ",
+   "filing_date": "2022-11-18",
+   "parent_doc_id": null,
+   "period_end": "2022-08-31",
+   "rows": 837,
+   "sha256": "659e9de417a5b66b054005637331566f00be47fe980fbe3261e7a654a7c4e97c",
+   "status": "held"
+  },
+  "S100POA3": {
+   "code": "7453",
+   "description": "有価証券報告書－第44期(令和3年9月1日－令和4年8月31日)",
+   "doc_id": "S100POA3",
+   "doc_type": "120",
+   "edinet_code": "E03248",
+   "filer_name": "株式会社　良品計画",
+   "filing_date": "2022-11-24",
+   "parent_doc_id": null,
+   "period_end": "2022-08-31",
+   "rows": 872,
+   "sha256": "8812e29e429931726b6254d5dddee8b294331bf51c63ec666445bc8965e10cb8",
+   "status": "held"
+  },
+  "S100POPP": {
+   "code": "9983",
+   "description": "有価証券報告書－第61期(令和3年9月1日－令和4年8月31日)",
+   "doc_id": "S100POPP",
+   "doc_type": "120",
+   "edinet_code": "E03217",
+   "filer_name": "株式会社ファーストリテイリング",
+   "filing_date": "2022-11-25",
+   "parent_doc_id": null,
+   "period_end": "2022-08-31",
+   "rows": 772,
+   "sha256": "ca36a495c35ecde4c4a99f9c174dbe4d228ea9c5c7d34583b76c7eafa66f5439",
+   "status": "held"
+  },
+  "S100PPJX": {
+   "code": "7581",
+   "description": "有価証券報告書－第50期(令和3年9月1日－令和4年8月31日)",
+   "doc_id": "S100PPJX",
+   "doc_type": "120",
+   "edinet_code": "E03305",
+   "filer_name": "株式会社サイゼリヤ",
+   "filing_date": "2022-11-29",
+   "parent_doc_id": null,
+   "period_end": "2022-08-31",
+   "rows": 755,
+   "sha256": "98a63dcc1a65f32d60b90e6e6f0f0b2601c843f8d530312df605679caaefe9c1",
+   "status": "held"
+  },
   "S100QR59": {
    "code": "8227",
    "description": "有価証券報告書－第70期(2022/02/21－2023/02/20)",
@@ -11901,6 +12689,154 @@
    "sha256": "c1dd5da7d14133d3dfc5c8b8a7e67bb6ed84bb179ede4e9889d00e477765bceb",
    "status": "held"
   },
+  "S100RULS": {
+   "code": "9603",
+   "description": "訂正有価証券報告書－第42期(2021/11/01－2022/10/31)",
+   "doc_id": "S100RULS",
+   "doc_type": "130",
+   "edinet_code": "E04358",
+   "filer_name": "株式会社エイチ・アイ・エス",
+   "filing_date": "2023-09-13",
+   "parent_doc_id": "S100Q11V",
+   "period_end": null,
+   "rows": 877,
+   "sha256": "be4f7cf52dab302d63bcaff0823d187956a99c6cf95a74f55754d794aa75d304",
+   "status": "held"
+  },
+  "S100RWZQ": {
+   "code": "6920",
+   "description": "有価証券報告書－第61期(2022/07/01－2023/06/30)",
+   "doc_id": "S100RWZQ",
+   "doc_type": "120",
+   "edinet_code": "E01991",
+   "filer_name": "レーザーテック株式会社",
+   "filing_date": "2023-09-28",
+   "parent_doc_id": null,
+   "period_end": "2023-06-30",
+   "rows": 640,
+   "sha256": "286a801920ffe13e77c0a61c1c661eff860936fdcae8475176a3db0194d4a8f9",
+   "status": "held"
+  },
+  "S100RX47": {
+   "code": "7532",
+   "description": "有価証券報告書－第43期(2022/07/01－2023/06/30)",
+   "doc_id": "S100RX47",
+   "doc_type": "120",
+   "edinet_code": "E03280",
+   "filer_name": "株式会社パン・パシフィック・インターナショナルホールディングス",
+   "filing_date": "2023-09-27",
+   "parent_doc_id": null,
+   "period_end": "2023-06-30",
+   "rows": 745,
+   "sha256": "f423b148aae433e2ae49a78e686a4dfa52a84e5b991842466da6ca9f40dbe86b",
+   "status": "held"
+  },
+  "S100RX8V": {
+   "code": "4385",
+   "description": "有価証券報告書－第11期(2022/07/01－2023/06/30)",
+   "doc_id": "S100RX8V",
+   "doc_type": "120",
+   "edinet_code": "E34064",
+   "filer_name": "株式会社メルカリ",
+   "filing_date": "2023-09-28",
+   "parent_doc_id": null,
+   "period_end": "2023-06-30",
+   "rows": 673,
+   "sha256": "d2cd107a0e0c622ad67f0f102501b20f5b8ac9bdb78cb360d83ccf4ffe5ad96c",
+   "status": "held"
+  },
+  "S100SBV6": {
+   "code": "7453",
+   "description": "有価証券報告書－第45期(2022/09/01－2023/08/31)",
+   "doc_id": "S100SBV6",
+   "doc_type": "120",
+   "edinet_code": "E03248",
+   "filer_name": "株式会社　良品計画",
+   "filing_date": "2023-11-24",
+   "parent_doc_id": null,
+   "period_end": "2023-08-31",
+   "rows": 834,
+   "sha256": "7a153f62ca1e7b2d4d11f8bf82e753d79ae748aec25851529a8804ef72d3927f",
+   "status": "held"
+  },
+  "S100SCP0": {
+   "code": "3048",
+   "description": "有価証券報告書－第43期(2022/09/01－2023/08/31)",
+   "doc_id": "S100SCP0",
+   "doc_type": "120",
+   "edinet_code": "E03481",
+   "filer_name": "株式会社ビックカメラ",
+   "filing_date": "2023-11-24",
+   "parent_doc_id": null,
+   "period_end": "2023-08-31",
+   "rows": 821,
+   "sha256": "32f260bf2a4c3428807ec87915bf857bfee1b12065f2694b79f66629202a5d2d",
+   "status": "held"
+  },
+  "S100SCWN": {
+   "code": "7581",
+   "description": "有価証券報告書－第51期(2022/09/01－2023/08/31)",
+   "doc_id": "S100SCWN",
+   "doc_type": "120",
+   "edinet_code": "E03305",
+   "filer_name": "株式会社サイゼリヤ",
+   "filing_date": "2023-11-28",
+   "parent_doc_id": null,
+   "period_end": "2023-08-31",
+   "rows": 759,
+   "sha256": "1a59b6d7352e3c9fe49cf5103a1774384b253d9fd778e0b773a51d91878b5005",
+   "status": "held"
+  },
+  "S100SD9V": {
+   "code": "9983",
+   "description": "有価証券報告書－第62期(2022/09/01－2023/08/31)",
+   "doc_id": "S100SD9V",
+   "doc_type": "120",
+   "edinet_code": "E03217",
+   "filer_name": "株式会社ファーストリテイリング",
+   "filing_date": "2023-11-30",
+   "parent_doc_id": null,
+   "period_end": "2023-08-31",
+   "rows": 768,
+   "sha256": "691936c587335bf5517005ca450335b153c9394b80a1381bbe463b98fac4b377",
+   "status": "held"
+  },
+  "S100T2ZS": {
+   "code": "4452",
+   "description": "有価証券報告書－第118期(2023/01/01－2023/12/31)",
+   "doc_id": "S100T2ZS",
+   "doc_type": "120",
+   "edinet_code": "E00883",
+   "filer_name": "花王株式会社",
+   "filing_date": "2024-03-22",
+   "parent_doc_id": null,
+   "period_end": "2023-12-31",
+   "status": "wanted"
+  },
+  "S100T32B": {
+   "code": "7272",
+   "description": "有価証券報告書－第89期(2023/01/01－2023/12/31)",
+   "doc_id": "S100T32B",
+   "doc_type": "120",
+   "edinet_code": "E02168",
+   "filer_name": "ヤマハ発動機株式会社",
+   "filing_date": "2024-03-22",
+   "parent_doc_id": null,
+   "period_end": "2023-12-31",
+   "status": "wanted"
+  },
+  "S100T3GA": {
+   "code": "2212",
+   "description": "有価証券報告書－第76期(2023/01/01－2023/12/31)",
+   "doc_id": "S100T3GA",
+   "doc_type": "120",
+   "edinet_code": "E00375",
+   "filer_name": "山崎製パン株式会社",
+   "filing_date": "2024-03-28",
+   "parent_doc_id": null,
+   "period_end": "2023-12-31",
+   "status": "wanted"
+  },
   "S100T3LA": {
    "code": "9502",
    "description": "有価証券報告書－第100期(2023/04/01－2024/03/31)",
@@ -11913,6 +12849,202 @@
    "period_end": "2024-03-31",
    "rows": 805,
    "sha256": "f4de9c1a9b855144532915e923d273cfeef06b95e375d363dd3681806c2bb412",
+   "status": "held"
+  },
+  "S100T3QS": {
+   "code": "2914",
+   "description": "有価証券報告書－第39期(2023/01/01－2023/12/31)",
+   "doc_id": "S100T3QS",
+   "doc_type": "120",
+   "edinet_code": "E00492",
+   "filer_name": "日本たばこ産業株式会社",
+   "filing_date": "2024-03-22",
+   "parent_doc_id": null,
+   "period_end": "2023-12-31",
+   "status": "wanted"
+  },
+  "S100T3XS": {
+   "code": "4912",
+   "description": "有価証券報告書－第163期(2023/01/01－2023/12/31)",
+   "doc_id": "S100T3XS",
+   "doc_type": "120",
+   "edinet_code": "E00991",
+   "filer_name": "ライオン株式会社",
+   "filing_date": "2024-03-29",
+   "parent_doc_id": null,
+   "period_end": "2023-12-31",
+   "status": "wanted"
+  },
+  "S100T45G": {
+   "code": "4911",
+   "description": "有価証券報告書－第124期(2023/01/01－2023/12/31)",
+   "doc_id": "S100T45G",
+   "doc_type": "120",
+   "edinet_code": "E00990",
+   "filer_name": "株式会社資生堂",
+   "filing_date": "2024-03-26",
+   "parent_doc_id": null,
+   "period_end": "2023-12-31",
+   "status": "wanted"
+  },
+  "S100T4G7": {
+   "code": "2502",
+   "description": "有価証券報告書－第100期(2023/01/01－2023/12/31)",
+   "doc_id": "S100T4G7",
+   "doc_type": "120",
+   "edinet_code": "E00394",
+   "filer_name": "アサヒグループホールディングス株式会社",
+   "filing_date": "2024-03-27",
+   "parent_doc_id": null,
+   "period_end": "2023-12-31",
+   "status": "wanted"
+  },
+  "S100T4LQ": {
+   "code": "2702",
+   "description": "有価証券報告書－第53期(2023/01/01－2023/12/31)",
+   "doc_id": "S100T4LQ",
+   "doc_type": "120",
+   "edinet_code": "E03366",
+   "filer_name": "日本マクドナルドホールディングス株式会社",
+   "filing_date": "2024-03-27",
+   "parent_doc_id": null,
+   "period_end": "2023-12-31",
+   "status": "wanted"
+  },
+  "S100T4MO": {
+   "code": "2503",
+   "description": "有価証券報告書－第185期(2023/01/01－2023/12/31)",
+   "doc_id": "S100T4MO",
+   "doc_type": "120",
+   "edinet_code": "E00395",
+   "filer_name": "キリンホールディングス株式会社",
+   "filing_date": "2024-03-28",
+   "parent_doc_id": null,
+   "period_end": "2023-12-31",
+   "status": "wanted"
+  },
+  "S100T4N7": {
+   "code": "3064",
+   "description": "有価証券報告書－第24期(2023/01/01－2023/12/31)",
+   "doc_id": "S100T4N7",
+   "doc_type": "120",
+   "edinet_code": "E03497",
+   "filer_name": "株式会社ＭｏｎｏｔａＲＯ",
+   "filing_date": "2024-03-26",
+   "parent_doc_id": null,
+   "period_end": "2023-12-31",
+   "status": "wanted"
+  },
+  "S100T4X3": {
+   "code": "4755",
+   "description": "有価証券報告書－第27期(2023/01/01－2023/12/31)",
+   "doc_id": "S100T4X3",
+   "doc_type": "120",
+   "edinet_code": "E05080",
+   "filer_name": "楽天グループ株式会社",
+   "filing_date": "2024-03-28",
+   "parent_doc_id": null,
+   "period_end": "2023-12-31",
+   "status": "wanted"
+  },
+  "S100T5CY": {
+   "code": "7956",
+   "description": "有価証券報告書－第67期(2023/01/01－2023/12/31)",
+   "doc_id": "S100T5CY",
+   "doc_type": "120",
+   "edinet_code": "E02404",
+   "filer_name": "ピジョン株式会社",
+   "filing_date": "2024-03-29",
+   "parent_doc_id": null,
+   "period_end": "2023-12-31",
+   "status": "wanted"
+  },
+  "S100T5H8": {
+   "code": "4519",
+   "description": "有価証券報告書－第113期(2023/01/01－2023/12/31)",
+   "doc_id": "S100T5H8",
+   "doc_type": "120",
+   "edinet_code": "E00932",
+   "filer_name": "中外製薬株式会社",
+   "filing_date": "2024-03-28",
+   "parent_doc_id": null,
+   "period_end": "2023-12-31",
+   "status": "wanted"
+  },
+  "S100T5WP": {
+   "code": "8113",
+   "description": "有価証券報告書－第64期(2023/01/01－2023/12/31)",
+   "doc_id": "S100T5WP",
+   "doc_type": "120",
+   "edinet_code": "E00678",
+   "filer_name": "ユニ・チャーム株式会社",
+   "filing_date": "2024-03-28",
+   "parent_doc_id": null,
+   "period_end": "2023-12-31",
+   "status": "wanted"
+  },
+  "S100T62P": {
+   "code": "2587",
+   "description": "有価証券報告書－第15期(2023/01/01－2023/12/31)",
+   "doc_id": "S100T62P",
+   "doc_type": "120",
+   "edinet_code": "E27622",
+   "filer_name": "サントリー食品インターナショナル株式会社",
+   "filing_date": "2024-03-28",
+   "parent_doc_id": null,
+   "period_end": "2023-12-31",
+   "status": "wanted"
+  },
+  "S100T6PL": {
+   "code": "3197",
+   "description": "有価証券報告書－第13期(2023/01/01－2023/12/31)",
+   "doc_id": "S100T6PL",
+   "doc_type": "120",
+   "edinet_code": "E03515",
+   "filer_name": "株式会社すかいらーくホールディングス",
+   "filing_date": "2024-03-29",
+   "parent_doc_id": null,
+   "period_end": "2023-12-31",
+   "status": "wanted"
+  },
+  "S100T6VU": {
+   "code": "4578",
+   "description": "有価証券報告書－第16期(2023/01/01－2023/12/31)",
+   "doc_id": "S100T6VU",
+   "doc_type": "120",
+   "edinet_code": "E21183",
+   "filer_name": "大塚ホールディングス株式会社",
+   "filing_date": "2024-03-29",
+   "parent_doc_id": null,
+   "period_end": "2023-12-31",
+   "status": "wanted"
+  },
+  "S100T8XP": {
+   "code": "4689",
+   "description": "訂正有価証券報告書－第27期(2021/04/01－2022/03/31)",
+   "doc_id": "S100T8XP",
+   "doc_type": "130",
+   "edinet_code": "E05000",
+   "filer_name": "ＬＩＮＥヤフー株式会社",
+   "filing_date": "2024-04-10",
+   "parent_doc_id": "S100O94C",
+   "period_end": null,
+   "rows": 723,
+   "sha256": "ba6218bcb2627a8059541aaebfcd20b3436d1cef7f3ffe011d8dea21ebe28acd",
+   "status": "held"
+  },
+  "S100T8XQ": {
+   "code": "4689",
+   "description": "訂正有価証券報告書－第28期(2022/04/01－2023/03/31)",
+   "doc_id": "S100T8XQ",
+   "doc_type": "130",
+   "edinet_code": "E05000",
+   "filer_name": "ＬＩＮＥヤフー株式会社",
+   "filing_date": "2024-04-10",
+   "parent_doc_id": "S100QY1D",
+   "period_end": null,
+   "rows": 717,
+   "sha256": "ead583420d5ad92391c33cd3deae827640f9bd219d760c58ff2aae710ed367bb",
    "status": "held"
   },
   "S100TB9F": {
@@ -13467,6 +14599,454 @@
    "period_end": null,
    "rows": 788,
    "sha256": "6ee4c0b8c8bb9aca8a4e360209ee2d054d8ea7578356a2f2bfeaf977de7909af",
+   "status": "held"
+  },
+  "S100UAMF": {
+   "code": "3349",
+   "description": "有価証券報告書－第42期(2023/06/01－2024/05/31)",
+   "doc_id": "S100UAMF",
+   "doc_type": "120",
+   "edinet_code": "E03446",
+   "filer_name": "株式会社コスモス薬品",
+   "filing_date": "2024-08-29",
+   "parent_doc_id": null,
+   "period_end": "2024-05-31",
+   "rows": 725,
+   "sha256": "37e520d8622b27a6493a48bf6602dec9ba41c04543b71f6b8d1de8ac27790ff7",
+   "status": "held"
+  },
+  "S100UEYZ": {
+   "code": "4385",
+   "description": "有価証券報告書－第12期(2023/07/01－2024/06/30)",
+   "doc_id": "S100UEYZ",
+   "doc_type": "120",
+   "edinet_code": "E34064",
+   "filer_name": "株式会社メルカリ",
+   "filing_date": "2024-09-25",
+   "parent_doc_id": null,
+   "period_end": "2024-06-30",
+   "rows": 687,
+   "sha256": "5f6ab52b69dc106e696e2cc3dc8e2b9e1818e9b5067150702c486226920fdf86",
+   "status": "held"
+  },
+  "S100UFKD": {
+   "code": "6920",
+   "description": "有価証券報告書－第62期(2023/07/01－2024/06/30)",
+   "doc_id": "S100UFKD",
+   "doc_type": "120",
+   "edinet_code": "E01991",
+   "filer_name": "レーザーテック株式会社",
+   "filing_date": "2024-09-27",
+   "parent_doc_id": null,
+   "period_end": "2024-06-30",
+   "rows": 632,
+   "sha256": "2225cc9109acacb706926fb0697995d2e6f28ecf7f519e9826a032ddf4182f71",
+   "status": "held"
+  },
+  "S100UG6Y": {
+   "code": "7532",
+   "description": "有価証券報告書－第44期(2023/07/01－2024/06/30)",
+   "doc_id": "S100UG6Y",
+   "doc_type": "120",
+   "edinet_code": "E03280",
+   "filer_name": "株式会社パン・パシフィック・インターナショナルホールディングス",
+   "filing_date": "2024-09-27",
+   "parent_doc_id": null,
+   "period_end": "2024-06-30",
+   "rows": 723,
+   "sha256": "65c810e379990e921e2ddaf1db24f194a16b833bf837098ad8541d70cd01fa97",
+   "status": "held"
+  },
+  "S100UTSJ": {
+   "code": "7453",
+   "description": "有価証券報告書－第46期(2023/09/01－2024/08/31)",
+   "doc_id": "S100UTSJ",
+   "doc_type": "120",
+   "edinet_code": "E03248",
+   "filer_name": "株式会社　良品計画",
+   "filing_date": "2024-11-25",
+   "parent_doc_id": null,
+   "period_end": "2024-08-31",
+   "rows": 853,
+   "sha256": "235aecc2f0e1f9a41036714ffbf2c4fdab8eb2f60e2a49ed20d03bc80de1dd0f",
+   "status": "held"
+  },
+  "S100UTTK": {
+   "code": "3048",
+   "description": "有価証券報告書－第44期(2023/09/01－2024/08/31)",
+   "doc_id": "S100UTTK",
+   "doc_type": "120",
+   "edinet_code": "E03481",
+   "filer_name": "株式会社ビックカメラ",
+   "filing_date": "2024-11-22",
+   "parent_doc_id": null,
+   "period_end": "2024-08-31",
+   "rows": 823,
+   "sha256": "01d3554cf7a130fb62afcde709efa7480e98d9bec87a3901a7bdc295bda16ffb",
+   "status": "held"
+  },
+  "S100UUP3": {
+   "code": "7581",
+   "description": "有価証券報告書－第52期(2023/09/01－2024/08/31)",
+   "doc_id": "S100UUP3",
+   "doc_type": "120",
+   "edinet_code": "E03305",
+   "filer_name": "株式会社サイゼリヤ",
+   "filing_date": "2024-11-28",
+   "parent_doc_id": null,
+   "period_end": "2024-08-31",
+   "rows": 761,
+   "sha256": "c13d507f27d8bca2ea59631920e276baad5e0a4bc72540dcbc3018699b5c2f7f",
+   "status": "held"
+  },
+  "S100UV0T": {
+   "code": "9983",
+   "description": "有価証券報告書－第63期(2023/09/01－2024/08/31)",
+   "doc_id": "S100UV0T",
+   "doc_type": "120",
+   "edinet_code": "E03217",
+   "filer_name": "株式会社ファーストリテイリング",
+   "filing_date": "2024-11-29",
+   "parent_doc_id": null,
+   "period_end": "2024-08-31",
+   "rows": 768,
+   "sha256": "a83b910bcc3fe1d8d0c3bb44e92a7d50f69d11c5af6c3855fb9181fb6287287c",
+   "status": "held"
+  },
+  "S100VFIF": {
+   "code": "8113",
+   "description": "有価証券報告書－第65期(2024/01/01－2024/12/31)",
+   "doc_id": "S100VFIF",
+   "doc_type": "120",
+   "edinet_code": "E00678",
+   "filer_name": "ユニ・チャーム株式会社",
+   "filing_date": "2025-03-21",
+   "parent_doc_id": null,
+   "period_end": "2024-12-31",
+   "rows": 748,
+   "sha256": "50c6ff3f3beeda91c19a81b40e816c7d71e9fee26299b613b4be29b4eb4fc007",
+   "status": "held"
+  },
+  "S100VFNW": {
+   "code": "4452",
+   "description": "有価証券報告書－第119期(2024/01/01－2024/12/31)",
+   "doc_id": "S100VFNW",
+   "doc_type": "120",
+   "edinet_code": "E00883",
+   "filer_name": "花王株式会社",
+   "filing_date": "2025-03-21",
+   "parent_doc_id": null,
+   "period_end": "2024-12-31",
+   "rows": 817,
+   "sha256": "f8dafd657ab2ad3c96adb55a52cedc308494ee86f5ace746652c897aa7cb1299",
+   "status": "held"
+  },
+  "S100VFVQ": {
+   "code": "4911",
+   "description": "有価証券報告書－第125期(2024/01/01－2024/12/31)",
+   "doc_id": "S100VFVQ",
+   "doc_type": "120",
+   "edinet_code": "E00990",
+   "filer_name": "株式会社資生堂",
+   "filing_date": "2025-03-26",
+   "parent_doc_id": null,
+   "period_end": "2024-12-31",
+   "rows": 892,
+   "sha256": "c67a1409d05019063adb62982093fb8dc593dba9efb37b6b95ccd5bc0a03f328",
+   "status": "held"
+  },
+  "S100VFYU": {
+   "code": "7272",
+   "description": "有価証券報告書－第90期(2024/01/01－2024/12/31)",
+   "doc_id": "S100VFYU",
+   "doc_type": "120",
+   "edinet_code": "E02168",
+   "filer_name": "ヤマハ発動機株式会社",
+   "filing_date": "2025-03-26",
+   "parent_doc_id": null,
+   "period_end": "2024-12-31",
+   "rows": 870,
+   "sha256": "02e86f802be841689b11377f696f9383a26ac812e83d18ae03c3f1e5bc3e35f4",
+   "status": "held"
+  },
+  "S100VGD6": {
+   "code": "2212",
+   "description": "有価証券報告書－第77期(2024/01/01－2024/12/31)",
+   "doc_id": "S100VGD6",
+   "doc_type": "120",
+   "edinet_code": "E00375",
+   "filer_name": "山崎製パン株式会社",
+   "filing_date": "2025-03-28",
+   "parent_doc_id": null,
+   "period_end": "2024-12-31",
+   "rows": 807,
+   "sha256": "9abd948c4501590613836dc1661fd42fa4c5b1357400b926b4726312b5cf620a",
+   "status": "held"
+  },
+  "S100VGOW": {
+   "code": "7272",
+   "description": "訂正有価証券報告書－第89期(2023/01/01－2023/12/31)",
+   "doc_id": "S100VGOW",
+   "doc_type": "130",
+   "edinet_code": "E02168",
+   "filer_name": "ヤマハ発動機株式会社",
+   "filing_date": "2025-03-26",
+   "parent_doc_id": "S100T32B",
+   "period_end": null,
+   "rows": 787,
+   "sha256": "3353bd8a71dde9d5c5e9c0426e728b52c8df0bf8cd9ba2b9c895a1634c0a3427",
+   "status": "held"
+  },
+  "S100VH4I": {
+   "code": "2702",
+   "description": "有価証券報告書－第54期(2024/01/01－2024/12/31)",
+   "doc_id": "S100VH4I",
+   "doc_type": "120",
+   "edinet_code": "E03366",
+   "filer_name": "日本マクドナルドホールディングス株式会社",
+   "filing_date": "2025-03-26",
+   "parent_doc_id": null,
+   "period_end": "2024-12-31",
+   "rows": 723,
+   "sha256": "5e1cca2aadd4503071e3a063fa48558ec2142511425cfde3992754d9e65fcefb",
+   "status": "held"
+  },
+  "S100VH7L": {
+   "code": "2503",
+   "description": "有価証券報告書－第186期(2024/01/01－2024/12/31)",
+   "doc_id": "S100VH7L",
+   "doc_type": "120",
+   "edinet_code": "E00395",
+   "filer_name": "キリンホールディングス株式会社",
+   "filing_date": "2025-03-28",
+   "parent_doc_id": null,
+   "period_end": "2024-12-31",
+   "rows": 811,
+   "sha256": "6b1a065d2deb44b415b8e3d571bd4cf24577572a1a4aa3bcb2e3dd2febb09e64",
+   "status": "held"
+  },
+  "S100VH9B": {
+   "code": "2914",
+   "description": "有価証券報告書－第40期(2024/01/01－2024/12/31)",
+   "doc_id": "S100VH9B",
+   "doc_type": "120",
+   "edinet_code": "E00492",
+   "filer_name": "日本たばこ産業株式会社",
+   "filing_date": "2025-03-26",
+   "parent_doc_id": null,
+   "period_end": "2024-12-31",
+   "rows": 826,
+   "sha256": "a751b58fabbe4922bc3ec6ef9dffa4ddf8ed08e19c2b81298d59b2daac098c9d",
+   "status": "held"
+  },
+  "S100VHAD": {
+   "code": "7956",
+   "description": "有価証券報告書－第68期(2024/01/01－2024/12/31)",
+   "doc_id": "S100VHAD",
+   "doc_type": "120",
+   "edinet_code": "E02404",
+   "filer_name": "ピジョン株式会社",
+   "filing_date": "2025-03-28",
+   "parent_doc_id": null,
+   "period_end": "2024-12-31",
+   "rows": 765,
+   "sha256": "380cd694c8a881b65f4bbc40c5093ce56d6e7fccfca453442b5662da48030231",
+   "status": "held"
+  },
+  "S100VHBT": {
+   "code": "4519",
+   "description": "有価証券報告書－第114期(2024/01/01－2024/12/31)",
+   "doc_id": "S100VHBT",
+   "doc_type": "120",
+   "edinet_code": "E00932",
+   "filer_name": "中外製薬株式会社",
+   "filing_date": "2025-03-27",
+   "parent_doc_id": null,
+   "period_end": "2024-12-31",
+   "rows": 653,
+   "sha256": "23f604dd7c11d59a3845d7c4bb3f9ce37e8e1edb25d7f337f8d24a1f8ccb90e7",
+   "status": "held"
+  },
+  "S100VHC1": {
+   "code": "2502",
+   "description": "有価証券報告書－第101期(2024/01/01－2024/12/31)",
+   "doc_id": "S100VHC1",
+   "doc_type": "120",
+   "edinet_code": "E00394",
+   "filer_name": "アサヒグループホールディングス株式会社",
+   "filing_date": "2025-03-27",
+   "parent_doc_id": null,
+   "period_end": "2024-12-31",
+   "rows": 757,
+   "sha256": "485074699b6f6ff0cc489efd540c5e05dbe92075d732aa95486bbb4f2485ec15",
+   "status": "held"
+  },
+  "S100VHTU": {
+   "code": "3064",
+   "description": "有価証券報告書－第25期(2024/01/01－2024/12/31)",
+   "doc_id": "S100VHTU",
+   "doc_type": "120",
+   "edinet_code": "E03497",
+   "filer_name": "株式会社ＭｏｎｏｔａＲＯ",
+   "filing_date": "2025-03-27",
+   "parent_doc_id": null,
+   "period_end": "2024-12-31",
+   "rows": 707,
+   "sha256": "f9e89c078fa66bc010b694370f539bdef9aaaeeee9f36f9d19bf630529944a7e",
+   "status": "held"
+  },
+  "S100VHVQ": {
+   "code": "2587",
+   "description": "有価証券報告書－第16期(2024/01/01－2024/12/31)",
+   "doc_id": "S100VHVQ",
+   "doc_type": "120",
+   "edinet_code": "E27622",
+   "filer_name": "サントリー食品インターナショナル株式会社",
+   "filing_date": "2025-03-27",
+   "parent_doc_id": null,
+   "period_end": "2024-12-31",
+   "rows": 759,
+   "sha256": "e62cd7cb2b2b374c970dd73c368e06e9b96fba8eff71fc0b09e5304af67a1fdc",
+   "status": "held"
+  },
+  "S100VHZ5": {
+   "code": "4755",
+   "description": "有価証券報告書－第28期(2024/01/01－2024/12/31)",
+   "doc_id": "S100VHZ5",
+   "doc_type": "120",
+   "edinet_code": "E05080",
+   "filer_name": "楽天グループ株式会社",
+   "filing_date": "2025-03-28",
+   "parent_doc_id": null,
+   "period_end": "2024-12-31",
+   "rows": 899,
+   "sha256": "04b7f2e2ea6a8d802b067e990c52fc6c12f30d46d8562ed147f8a8f581946863",
+   "status": "held"
+  },
+  "S100VI3N": {
+   "code": "3391",
+   "description": "訂正有価証券報告書－第62期(2023/05/16－2024/05/15)",
+   "doc_id": "S100VI3N",
+   "doc_type": "130",
+   "edinet_code": "E03464",
+   "filer_name": "株式会社ツルハホールディングス",
+   "filing_date": "2025-03-28",
+   "parent_doc_id": "S100U7K7",
+   "period_end": null,
+   "rows": 712,
+   "sha256": "850fec5bcae81dc72264327ba39d0afca9125a37adbde2576509522b786d23c5",
+   "status": "held"
+  },
+  "S100VI9U": {
+   "code": "4912",
+   "description": "有価証券報告書－第164期(2024/01/01－2024/12/31)",
+   "doc_id": "S100VI9U",
+   "doc_type": "120",
+   "edinet_code": "E00991",
+   "filer_name": "ライオン株式会社",
+   "filing_date": "2025-03-31",
+   "parent_doc_id": null,
+   "period_end": "2024-12-31",
+   "rows": 775,
+   "sha256": "852dfa6228dd997f6a44d83f93887a4906d3c1dda842c5f441e9660e83fcc757",
+   "status": "held"
+  },
+  "S100VJ30": {
+   "code": "4578",
+   "description": "有価証券報告書－第17期(2024/01/01－2024/12/31)",
+   "doc_id": "S100VJ30",
+   "doc_type": "120",
+   "edinet_code": "E21183",
+   "filer_name": "大塚ホールディングス株式会社",
+   "filing_date": "2025-03-31",
+   "parent_doc_id": null,
+   "period_end": "2024-12-31",
+   "rows": 749,
+   "sha256": "77505560f61f4057fad06279741f62db6e19c8055c7d53fff30e99923a3d076d",
+   "status": "held"
+  },
+  "S100VJA4": {
+   "code": "3197",
+   "description": "有価証券報告書－第14期(2024/01/01－2024/12/31)",
+   "doc_id": "S100VJA4",
+   "doc_type": "120",
+   "edinet_code": "E03515",
+   "filer_name": "株式会社すかいらーくホールディングス",
+   "filing_date": "2025-03-31",
+   "parent_doc_id": null,
+   "period_end": "2024-12-31",
+   "rows": 757,
+   "sha256": "bbf3c1273ab6df8b7f57cbbef8631bcffbd3a103c9803cdb31d14c25318af8bf",
+   "status": "held"
+  },
+  "S100VJC2": {
+   "code": "9603",
+   "description": "訂正有価証券報告書－第40期(2019/11/01－2020/10/31)",
+   "doc_id": "S100VJC2",
+   "doc_type": "130",
+   "edinet_code": "E04358",
+   "filer_name": "株式会社エイチ・アイ・エス",
+   "filing_date": "2025-03-31",
+   "parent_doc_id": "S100KLLA",
+   "period_end": null,
+   "rows": 882,
+   "sha256": "fbeae0754307b51b9d6811ae8b2a3e868c5abfe6c054a7f0a32860e42e8afe01",
+   "status": "held"
+  },
+  "S100VJCA": {
+   "code": "9603",
+   "description": "訂正有価証券報告書－第41期(2020/11/01－2021/10/31)",
+   "doc_id": "S100VJCA",
+   "doc_type": "130",
+   "edinet_code": "E04358",
+   "filer_name": "株式会社エイチ・アイ・エス",
+   "filing_date": "2025-03-31",
+   "parent_doc_id": "S100NAOV",
+   "period_end": null,
+   "rows": 887,
+   "sha256": "dedd14667bfb5a6404f497772ef9db20dae62294d67d68a92cf36d950f93426a",
+   "status": "held"
+  },
+  "S100VJCO": {
+   "code": "9603",
+   "description": "訂正有価証券報告書－第42期(2021/11/01－2022/10/31)",
+   "doc_id": "S100VJCO",
+   "doc_type": "130",
+   "edinet_code": "E04358",
+   "filer_name": "株式会社エイチ・アイ・エス",
+   "filing_date": "2025-03-31",
+   "parent_doc_id": "S100Q11V",
+   "period_end": null,
+   "rows": 883,
+   "sha256": "ae0aec37efc60d9aad60898470d7959c84e45f4ccfdc7e7958981f20d4af8d30",
+   "status": "held"
+  },
+  "S100VJD8": {
+   "code": "9603",
+   "description": "訂正有価証券報告書－第43期(2022/11/01－2023/10/31)",
+   "doc_id": "S100VJD8",
+   "doc_type": "130",
+   "edinet_code": "E04358",
+   "filer_name": "株式会社エイチ・アイ・エス",
+   "filing_date": "2025-03-31",
+   "parent_doc_id": "S100SO25",
+   "period_end": null,
+   "rows": 897,
+   "sha256": "79f8d1e113375813cbc7694a63be2e48862f0711e65cb10d4269f064a78e2d20",
+   "status": "held"
+  },
+  "S100VJFD": {
+   "code": "9603",
+   "description": "有価証券報告書－第44期(2023/11/01－2024/10/31)",
+   "doc_id": "S100VJFD",
+   "doc_type": "120",
+   "edinet_code": "E04358",
+   "filer_name": "株式会社エイチ・アイ・エス",
+   "filing_date": "2025-03-31",
+   "parent_doc_id": null,
+   "period_end": "2024-10-31",
+   "rows": 883,
+   "sha256": "8f1f40a6041f32c9a73c10dfb56800814b5d1fd635c45c0ffc88f9fa71ba9be9",
    "status": "held"
   },
   "S100VPXE": {
@@ -15063,6 +16643,538 @@
    "period_end": null,
    "rows": 824,
    "sha256": "9ae3e914910680d557d7937144b29b0b14853bb07b56d17cf795dc6c69e76e19",
+   "status": "held"
+  },
+  "S100WLSP": {
+   "code": "3349",
+   "description": "有価証券報告書－第43期(2024/06/01－2025/05/31)",
+   "doc_id": "S100WLSP",
+   "doc_type": "120",
+   "edinet_code": "E03446",
+   "filer_name": "株式会社コスモス薬品",
+   "filing_date": "2025-08-28",
+   "parent_doc_id": null,
+   "period_end": "2025-05-31",
+   "rows": 725,
+   "sha256": "ee953b720b66a4f1aef4a6d54f20451ee532fb5a990783ec2ba37d7844fa35e9",
+   "status": "held"
+  },
+  "S100WQ7F": {
+   "code": "6920",
+   "description": "有価証券報告書－第63期(2024/07/01－2025/06/30)",
+   "doc_id": "S100WQ7F",
+   "doc_type": "120",
+   "edinet_code": "E01991",
+   "filer_name": "レーザーテック株式会社",
+   "filing_date": "2025-09-25",
+   "parent_doc_id": null,
+   "period_end": "2025-06-30",
+   "rows": 621,
+   "sha256": "71d0a38c3c276962ed14f5da876d4e61de608273b57de80bc84d002e32527b71",
+   "status": "held"
+  },
+  "S100WQDW": {
+   "code": "4385",
+   "description": "有価証券報告書－第13期(2024/07/01－2025/06/30)",
+   "doc_id": "S100WQDW",
+   "doc_type": "120",
+   "edinet_code": "E34064",
+   "filer_name": "株式会社メルカリ",
+   "filing_date": "2025-09-24",
+   "parent_doc_id": null,
+   "period_end": "2025-06-30",
+   "rows": 705,
+   "sha256": "9555fabe80f5fce8869fddf3276fd95ed773d7535672d83a4775f9713fb7f7f1",
+   "status": "held"
+  },
+  "S100WR05": {
+   "code": "7532",
+   "description": "有価証券報告書－第45期(2024/07/01－2025/06/30)",
+   "doc_id": "S100WR05",
+   "doc_type": "120",
+   "edinet_code": "E03280",
+   "filer_name": "株式会社パン・パシフィック・インターナショナルホールディングス",
+   "filing_date": "2025-09-25",
+   "parent_doc_id": null,
+   "period_end": "2025-06-30",
+   "rows": 728,
+   "sha256": "92debd43cb38549a7e566d4e29a530be717b0aacde75d90930dff251bc1e22ff",
+   "status": "held"
+  },
+  "S100X0SC": {
+   "code": "4689",
+   "description": "訂正有価証券報告書－第30期(2024/04/01－2025/03/31)",
+   "doc_id": "S100X0SC",
+   "doc_type": "130",
+   "edinet_code": "E05000",
+   "filer_name": "ＬＩＮＥヤフー株式会社",
+   "filing_date": "2025-11-10",
+   "parent_doc_id": "S100VYGU",
+   "period_end": null,
+   "rows": 782,
+   "sha256": "7f4f2a179e27440ab2e21c571e2a0d2838ba9bbb3173929d50a24d192f3140c1",
+   "status": "held"
+  },
+  "S100X5J8": {
+   "code": "3048",
+   "description": "有価証券報告書－第45期(2024/09/01－2025/08/31)",
+   "doc_id": "S100X5J8",
+   "doc_type": "120",
+   "edinet_code": "E03481",
+   "filer_name": "株式会社ビックカメラ",
+   "filing_date": "2025-11-19",
+   "parent_doc_id": null,
+   "period_end": "2025-08-31",
+   "rows": 803,
+   "sha256": "2610d22ff8cc9e15e04083afd4d288ec512065fad42e67448f1590ca7723c05e",
+   "status": "held"
+  },
+  "S100X5NI": {
+   "code": "7453",
+   "description": "有価証券報告書－第47期(2024/09/01－2025/08/31)",
+   "doc_id": "S100X5NI",
+   "doc_type": "120",
+   "edinet_code": "E03248",
+   "filer_name": "株式会社　良品計画",
+   "filing_date": "2025-11-21",
+   "parent_doc_id": null,
+   "period_end": "2025-08-31",
+   "rows": 819,
+   "sha256": "c30c7f60ba8a6179edcc29db4364cd71bc404077af7ca896d6f56e03df9ecddc",
+   "status": "held"
+  },
+  "S100X5Z0": {
+   "code": "7581",
+   "description": "有価証券報告書－第53期(2024/09/01－2025/08/31)",
+   "doc_id": "S100X5Z0",
+   "doc_type": "120",
+   "edinet_code": "E03305",
+   "filer_name": "株式会社サイゼリヤ",
+   "filing_date": "2025-11-25",
+   "parent_doc_id": null,
+   "period_end": "2025-08-31",
+   "rows": 749,
+   "sha256": "a1aae35b78eb9a4712e342ea8c1555d15ff466aa2a6d28ac76da11f0ece8a64a",
+   "status": "held"
+  },
+  "S100X6X6": {
+   "code": "9983",
+   "description": "有価証券報告書－第64期(2024/09/01－2025/08/31)",
+   "doc_id": "S100X6X6",
+   "doc_type": "120",
+   "edinet_code": "E03217",
+   "filer_name": "株式会社ファーストリテイリング",
+   "filing_date": "2025-11-28",
+   "parent_doc_id": null,
+   "period_end": "2025-08-31",
+   "rows": 768,
+   "sha256": "ebef5340798095d25135ededaead318dbcaed375696d305b2ebfa96642d99c4a",
+   "status": "held"
+  },
+  "S100X77T": {
+   "code": "8282",
+   "description": "訂正有価証券報告書－第41期(2020/04/01－2021/03/31)",
+   "doc_id": "S100X77T",
+   "doc_type": "130",
+   "edinet_code": "E03128",
+   "filer_name": "株式会社ケーズホールディングス",
+   "filing_date": "2025-12-02",
+   "parent_doc_id": "S100LTKO",
+   "period_end": null,
+   "rows": 743,
+   "sha256": "6328bfcae1b4578bb784f8a9b2f3ee2bcc86a9b5e84896a16c3f2f7b28e373f3",
+   "status": "held"
+  },
+  "S100X77W": {
+   "code": "8282",
+   "description": "訂正有価証券報告書－第42期(2021/04/01－2022/03/31)",
+   "doc_id": "S100X77W",
+   "doc_type": "130",
+   "edinet_code": "E03128",
+   "filer_name": "株式会社ケーズホールディングス",
+   "filing_date": "2025-12-02",
+   "parent_doc_id": "S100OHYG",
+   "period_end": null,
+   "rows": 777,
+   "sha256": "21c0cc28bd59e1114be599c0f769a2011b003fc0f5713077ada71e37082c81b7",
+   "status": "held"
+  },
+  "S100X77X": {
+   "code": "8282",
+   "description": "訂正有価証券報告書－第43期(2022/04/01－2023/03/31)",
+   "doc_id": "S100X77X",
+   "doc_type": "130",
+   "edinet_code": "E03128",
+   "filer_name": "株式会社ケーズホールディングス",
+   "filing_date": "2025-12-02",
+   "parent_doc_id": "S100R63T",
+   "period_end": null,
+   "rows": 753,
+   "sha256": "8d54e3533beded0cdd5427c1d97dea7245795279eba7c4b207652b7b43c675c0",
+   "status": "held"
+  },
+  "S100X77Y": {
+   "code": "8282",
+   "description": "訂正有価証券報告書－第44期(2023/04/01－2024/03/31)",
+   "doc_id": "S100X77Y",
+   "doc_type": "130",
+   "edinet_code": "E03128",
+   "filer_name": "株式会社ケーズホールディングス",
+   "filing_date": "2025-12-02",
+   "parent_doc_id": "S100TTOT",
+   "period_end": null,
+   "rows": 725,
+   "sha256": "dcabd85807c56b6bbf0f9516bd7eedbb471b05646e76f2389f441224f89b2011",
+   "status": "held"
+  },
+  "S100X781": {
+   "code": "8282",
+   "description": "訂正有価証券報告書－第45期(2024/04/01－2025/03/31)",
+   "doc_id": "S100X781",
+   "doc_type": "130",
+   "edinet_code": "E03128",
+   "filer_name": "株式会社ケーズホールディングス",
+   "filing_date": "2025-12-02",
+   "parent_doc_id": "S100W60H",
+   "period_end": null,
+   "rows": 739,
+   "sha256": "42919ddda6f690421c424a48e74b0e48916b6aa78e7b157f7e89a06ab4b70305",
+   "status": "held"
+  },
+  "S100X9AC": {
+   "code": "9603",
+   "description": "訂正有価証券報告書－第43期(2022/11/01－2023/10/31)",
+   "doc_id": "S100X9AC",
+   "doc_type": "130",
+   "edinet_code": "E04358",
+   "filer_name": "株式会社エイチ・アイ・エス",
+   "filing_date": "2025-12-09",
+   "parent_doc_id": "S100SO25",
+   "period_end": null,
+   "rows": 897,
+   "sha256": "5d35e47717167b5f1e8b3621a0e292311ad1bc7ac9284ba0c326415bd3a67a97",
+   "status": "held"
+  },
+  "S100X9AD": {
+   "code": "9603",
+   "description": "訂正有価証券報告書－第44期(2023/11/01－2024/10/31)",
+   "doc_id": "S100X9AD",
+   "doc_type": "130",
+   "edinet_code": "E04358",
+   "filer_name": "株式会社エイチ・アイ・エス",
+   "filing_date": "2025-12-09",
+   "parent_doc_id": "S100VJFD",
+   "period_end": null,
+   "rows": 883,
+   "sha256": "42b9ea4b534fc78ddc0bff3f3ea7a440ab62ba931303a2d348fa8cbdc16478fb",
+   "status": "held"
+  },
+  "S100X9AF": {
+   "code": "9603",
+   "description": "訂正有価証券報告書－第42期(2021/11/01－2022/10/31)",
+   "doc_id": "S100X9AF",
+   "doc_type": "130",
+   "edinet_code": "E04358",
+   "filer_name": "株式会社エイチ・アイ・エス",
+   "filing_date": "2025-12-09",
+   "parent_doc_id": "S100Q11V",
+   "period_end": null,
+   "rows": 883,
+   "sha256": "b0a2004f89d7b3e0d82811fa83457e463f97547aedd176f32df7f15afac09aa4",
+   "status": "held"
+  },
+  "S100XQ5C": {
+   "code": "2212",
+   "description": "有価証券報告書－第78期(2025/01/01－2025/12/31)",
+   "doc_id": "S100XQ5C",
+   "doc_type": "120",
+   "edinet_code": "E00375",
+   "filer_name": "山崎製パン株式会社",
+   "filing_date": "2026-03-24",
+   "parent_doc_id": null,
+   "period_end": "2025-12-31",
+   "rows": 796,
+   "sha256": "b658c37a131404344b55347bf1d1f1a7461d509bfa240f414fa37baef9ad5071",
+   "status": "held"
+  },
+  "S100XRTH": {
+   "code": "7272",
+   "description": "有価証券報告書－第91期(2025/01/01－2025/12/31)",
+   "doc_id": "S100XRTH",
+   "doc_type": "120",
+   "edinet_code": "E02168",
+   "filer_name": "ヤマハ発動機株式会社",
+   "filing_date": "2026-03-23",
+   "parent_doc_id": null,
+   "period_end": "2025-12-31",
+   "rows": 882,
+   "sha256": "e9b8dde3b22894b845c6324477fdb8a182d80a3e727602e97b651f3f9101df8a",
+   "status": "held"
+  },
+  "S100XS22": {
+   "code": "2702",
+   "description": "有価証券報告書－第55期(2025/01/01－2025/12/31)",
+   "doc_id": "S100XS22",
+   "doc_type": "120",
+   "edinet_code": "E03366",
+   "filer_name": "日本マクドナルドホールディングス株式会社",
+   "filing_date": "2026-03-19",
+   "parent_doc_id": null,
+   "period_end": "2025-12-31",
+   "rows": 735,
+   "sha256": "02f1c66ff5b04a2fc4a354b2ac257ab1723551ad9c00f9f075d73d5bf7580e73",
+   "status": "held"
+  },
+  "S100XS40": {
+   "code": "7956",
+   "description": "有価証券報告書－第69期(2025/01/01－2025/12/31)",
+   "doc_id": "S100XS40",
+   "doc_type": "120",
+   "edinet_code": "E02404",
+   "filer_name": "ピジョン株式会社",
+   "filing_date": "2026-03-19",
+   "parent_doc_id": null,
+   "period_end": "2025-12-31",
+   "rows": 773,
+   "sha256": "3bf818fe28d9d24f2645db55c87c90de69f6cd2935a86fbdc3281cb23a03ddff",
+   "status": "held"
+  },
+  "S100XS9O": {
+   "code": "7272",
+   "description": "訂正有価証券報告書－第90期(2024/01/01－2024/12/31)",
+   "doc_id": "S100XS9O",
+   "doc_type": "130",
+   "edinet_code": "E02168",
+   "filer_name": "ヤマハ発動機株式会社",
+   "filing_date": "2026-03-23",
+   "parent_doc_id": "S100VFYU",
+   "period_end": null,
+   "rows": 870,
+   "sha256": "098904ebe8975338348d96909a999a5f696e03ed4adaf836edceb77c9d940160",
+   "status": "held"
+  },
+  "S100XSCU": {
+   "code": "4911",
+   "description": "有価証券報告書－第126期(2025/01/01－2025/12/31)",
+   "doc_id": "S100XSCU",
+   "doc_type": "120",
+   "edinet_code": "E00990",
+   "filer_name": "株式会社資生堂",
+   "filing_date": "2026-03-23",
+   "parent_doc_id": null,
+   "period_end": "2025-12-31",
+   "rows": 879,
+   "sha256": "a23a74362f2bdeffe2efba0002efccc0b73fa0b61e62fac0fc1be44908eb2bc1",
+   "status": "held"
+  },
+  "S100XSEU": {
+   "code": "8113",
+   "description": "有価証券報告書－第66期(2025/01/01－2025/12/31)",
+   "doc_id": "S100XSEU",
+   "doc_type": "120",
+   "edinet_code": "E00678",
+   "filer_name": "ユニ・チャーム株式会社",
+   "filing_date": "2026-03-23",
+   "parent_doc_id": null,
+   "period_end": "2025-12-31",
+   "rows": 755,
+   "sha256": "47a3d1f88401417346e730062c128c0d82d1fbe40a262b35c0a24a2291a1521d",
+   "status": "held"
+  },
+  "S100XSOA": {
+   "code": "2587",
+   "description": "有価証券報告書－第17期(2025/01/01－2025/12/31)",
+   "doc_id": "S100XSOA",
+   "doc_type": "120",
+   "edinet_code": "E27622",
+   "filer_name": "サントリー食品インターナショナル株式会社",
+   "filing_date": "2026-03-23",
+   "parent_doc_id": null,
+   "period_end": "2025-12-31",
+   "rows": 745,
+   "sha256": "add5b578b670c96339b5902e880c84775f9f03743589aee024509e072ef91a15",
+   "status": "held"
+  },
+  "S100XSSA": {
+   "code": "2914",
+   "description": "有価証券報告書－第41期(2025/01/01－2025/12/31)",
+   "doc_id": "S100XSSA",
+   "doc_type": "120",
+   "edinet_code": "E00492",
+   "filer_name": "日本たばこ産業株式会社",
+   "filing_date": "2026-03-23",
+   "parent_doc_id": null,
+   "period_end": "2025-12-31",
+   "rows": 872,
+   "sha256": "008f1ff8eea13e776e8563af222c923cf862842818102c63e18f2cc7223f74d0",
+   "status": "held"
+  },
+  "S100XSYP": {
+   "code": "3064",
+   "description": "有価証券報告書－第26期(2025/01/01－2025/12/31)",
+   "doc_id": "S100XSYP",
+   "doc_type": "120",
+   "edinet_code": "E03497",
+   "filer_name": "株式会社ＭｏｎｏｔａＲＯ",
+   "filing_date": "2026-03-25",
+   "parent_doc_id": null,
+   "period_end": "2025-12-31",
+   "rows": 716,
+   "sha256": "fac76e62a3e9c28af78e667dcc0e6344eb8377f93f3443b6c67cb13dcea29ebc",
+   "status": "held"
+  },
+  "S100XT6G": {
+   "code": "4452",
+   "description": "有価証券報告書－第120期(2025/01/01－2025/12/31)",
+   "doc_id": "S100XT6G",
+   "doc_type": "120",
+   "edinet_code": "E00883",
+   "filer_name": "花王株式会社",
+   "filing_date": "2026-03-25",
+   "parent_doc_id": null,
+   "period_end": "2025-12-31",
+   "rows": 807,
+   "sha256": "457ff8c90cb5e4561378178f612efc23a039371a328fd7f276da6ab371099c39",
+   "status": "held"
+  },
+  "S100XTBJ": {
+   "code": "4519",
+   "description": "有価証券報告書－第115期(2025/01/01－2025/12/31)",
+   "doc_id": "S100XTBJ",
+   "doc_type": "120",
+   "edinet_code": "E00932",
+   "filer_name": "中外製薬株式会社",
+   "filing_date": "2026-03-25",
+   "parent_doc_id": null,
+   "period_end": "2025-12-31",
+   "rows": 650,
+   "sha256": "401e44f203bce2258943e30d82f1c4be5762fcbece4c8024e2f16519d61f9acd",
+   "status": "held"
+  },
+  "S100XTNW": {
+   "code": "4755",
+   "description": "有価証券報告書－第29期(2025/01/01－2025/12/31)",
+   "doc_id": "S100XTNW",
+   "doc_type": "120",
+   "edinet_code": "E05080",
+   "filer_name": "楽天グループ株式会社",
+   "filing_date": "2026-03-26",
+   "parent_doc_id": null,
+   "period_end": "2025-12-31",
+   "rows": 900,
+   "sha256": "e98e78fb322781fbb33df6286d6bef5ea03a82a5691d8b5ccfc4b5bea6937ce8",
+   "status": "held"
+  },
+  "S100XTVS": {
+   "code": "2503",
+   "description": "有価証券報告書－第187期(2025/01/01－2025/12/31)",
+   "doc_id": "S100XTVS",
+   "doc_type": "120",
+   "edinet_code": "E00395",
+   "filer_name": "キリンホールディングス株式会社",
+   "filing_date": "2026-03-27",
+   "parent_doc_id": null,
+   "period_end": "2025-12-31",
+   "rows": 807,
+   "sha256": "e359d25f3a21b8a9df569b5ea558245ba3fb81f44685f2d10c20b0d244e2f8cd",
+   "status": "held"
+  },
+  "S100XU1E": {
+   "code": "4912",
+   "description": "有価証券報告書－第165期(2025/01/01－2025/12/31)",
+   "doc_id": "S100XU1E",
+   "doc_type": "120",
+   "edinet_code": "E00991",
+   "filer_name": "ライオン株式会社",
+   "filing_date": "2026-03-26",
+   "parent_doc_id": null,
+   "period_end": "2025-12-31",
+   "rows": 780,
+   "sha256": "08c34c3188bb8603256730e3e6f693312b5dd7c279ec6e108e2316c7969d4c41",
+   "status": "held"
+  },
+  "S100XUA7": {
+   "code": "4578",
+   "description": "有価証券報告書－第18期(2025/01/01－2025/12/31)",
+   "doc_id": "S100XUA7",
+   "doc_type": "120",
+   "edinet_code": "E21183",
+   "filer_name": "大塚ホールディングス株式会社",
+   "filing_date": "2026-03-26",
+   "parent_doc_id": null,
+   "period_end": "2025-12-31",
+   "rows": 763,
+   "sha256": "407cdd803e1e775b0e453b1574d661e5196635463732085e388053dd5df353c4",
+   "status": "held"
+  },
+  "S100XUBI": {
+   "code": "3197",
+   "description": "有価証券報告書－第15期(2025/01/01－2025/12/31)",
+   "doc_id": "S100XUBI",
+   "doc_type": "120",
+   "edinet_code": "E03515",
+   "filer_name": "株式会社すかいらーくホールディングス",
+   "filing_date": "2026-03-26",
+   "parent_doc_id": null,
+   "period_end": "2025-12-31",
+   "rows": 752,
+   "sha256": "a058cdef5c97681242d96d5fc353cc2d1d71589ffcc2e54cc9a45616bf1db699",
+   "status": "held"
+  },
+  "S100XVW0": {
+   "code": "9433",
+   "description": "訂正有価証券報告書－第39期(2022/04/01－2023/03/31)",
+   "doc_id": "S100XVW0",
+   "doc_type": "130",
+   "edinet_code": "E04425",
+   "filer_name": "ＫＤＤＩ株式会社",
+   "filing_date": "2026-03-31",
+   "parent_doc_id": "S100R0PR",
+   "period_end": null,
+   "rows": 978,
+   "sha256": "a6ff76ce555794344355f91b714d6622e9d81ceb7b90caacf29a287af3a193ff",
+   "status": "held"
+  },
+  "S100XVW9": {
+   "code": "9433",
+   "description": "訂正有価証券報告書－第40期(2023/04/01－2024/03/31)",
+   "doc_id": "S100XVW9",
+   "doc_type": "130",
+   "edinet_code": "E04425",
+   "filer_name": "ＫＤＤＩ株式会社",
+   "filing_date": "2026-03-31",
+   "parent_doc_id": "S100TN7R",
+   "period_end": null,
+   "rows": 988,
+   "sha256": "426b9353dea1829d11ae9e2594bdf74db3d7954e4327aa072f9bb89c43945f26",
+   "status": "held"
+  },
+  "S100XVWE": {
+   "code": "9433",
+   "description": "訂正有価証券報告書－第41期(2024/04/01－2025/03/31)",
+   "doc_id": "S100XVWE",
+   "doc_type": "130",
+   "edinet_code": "E04425",
+   "filer_name": "ＫＤＤＩ株式会社",
+   "filing_date": "2026-03-31",
+   "parent_doc_id": "S100VXGZ",
+   "period_end": null,
+   "rows": 983,
+   "sha256": "6e0b1206d40adff3baf3ce26ca52f70a2102c32bbe007053bf231eb9a9ebbd3c",
+   "status": "held"
+  },
+  "S100XWXF": {
+   "code": "7272",
+   "description": "訂正有価証券報告書－第91期(2025/01/01－2025/12/31)",
+   "doc_id": "S100XWXF",
+   "doc_type": "130",
+   "edinet_code": "E02168",
+   "filer_name": "ヤマハ発動機株式会社",
+   "filing_date": "2026-04-08",
+   "parent_doc_id": "S100XRTH",
+   "period_end": null,
+   "rows": 882,
+   "sha256": "36ccd4483489981975cfa4903bce0d9b430f27cb7743881eea061611b4e9746b",
    "status": "held"
   },
   "S100XZ2X": {
@@ -16744,52 +18856,422 @@
    "rows": 820,
    "sha256": "9a8ee2d18df8b6231f0efd85927a02e3f0f1be9e0de9ac8bfc169e0840a39cbf",
    "status": "held"
+  },
+  "S100YYB1": {
+   "code": "7269",
+   "description": "訂正有価証券報告書－第160期(2025/04/01－2026/03/31)",
+   "doc_id": "S100YYB1",
+   "doc_type": "130",
+   "edinet_code": "E02167",
+   "filer_name": "スズキ株式会社",
+   "filing_date": "2026-08-25",
+   "parent_doc_id": "S100YFG2",
+   "period_end": null,
+   "rows": 826,
+   "sha256": "605765215d399c006d139aa371b1ceb0fb8d01d437fa7d4f7894a945bf918bb5",
+   "status": "held"
+  },
+  "S100YYDI": {
+   "code": "3349",
+   "description": "有価証券報告書－第44期(2025/06/01－2026/05/31)",
+   "doc_id": "S100YYDI",
+   "doc_type": "120",
+   "edinet_code": "E03446",
+   "filer_name": "株式会社コスモス薬品",
+   "filing_date": "2026-08-26",
+   "parent_doc_id": null,
+   "period_end": "2026-05-31",
+   "rows": 710,
+   "sha256": "5171489d2a84df96a80a3b434e746e846db0cd20c5ec75d417fccb3d002b49ea",
+   "status": "held"
+  },
+  "S100YZAA": {
+   "code": "9023",
+   "description": "訂正有価証券報告書－第22期(2025/04/01－2026/03/31)",
+   "doc_id": "S100YZAA",
+   "doc_type": "130",
+   "edinet_code": "E04153",
+   "filer_name": "東京地下鉄株式会社",
+   "filing_date": "2026-08-28",
+   "parent_doc_id": "S100YHLQ",
+   "period_end": null,
+   "rows": 784,
+   "sha256": "f6fc580646fab06c06785a1ac8a6780c718bb7d0e64cc11b1ef128276b28d8a9",
+   "status": "held"
+  },
+  "S100YZB3": {
+   "code": "4568",
+   "description": "訂正有価証券報告書－第21期(2025/04/01－2026/03/31)",
+   "doc_id": "S100YZB3",
+   "doc_type": "130",
+   "edinet_code": "E00984",
+   "filer_name": "第一三共株式会社",
+   "filing_date": "2026-08-28",
+   "parent_doc_id": "S100YEY0",
+   "period_end": null,
+   "rows": 840,
+   "sha256": "b9ef0ee21fbb2bdd0d878fce6724d1986f30a30f8172e4940352d7f34a89a5e8",
+   "status": "held"
+  },
+  "S100Z2BE": {
+   "code": "4385",
+   "description": "有価証券報告書－第14期(2025/07/01－2026/06/30)",
+   "doc_id": "S100Z2BE",
+   "doc_type": "120",
+   "edinet_code": "E34064",
+   "filer_name": "株式会社メルカリ",
+   "filing_date": "2026-09-17",
+   "parent_doc_id": null,
+   "period_end": "2026-06-30",
+   "rows": 710,
+   "sha256": "847dd8b84122419a1181f537424e7511b9ae0d1ef5cda9a1e259eb23a8cc14f8",
+   "status": "held"
+  },
+  "S100Z32V": {
+   "code": "6920",
+   "description": "有価証券報告書－第64期(2025/07/01－2026/06/30)",
+   "doc_id": "S100Z32V",
+   "doc_type": "120",
+   "edinet_code": "E01991",
+   "filer_name": "レーザーテック株式会社",
+   "filing_date": "2026-09-24",
+   "parent_doc_id": null,
+   "period_end": "2026-06-30",
+   "rows": 638,
+   "sha256": "c296fcc87c79e2936a8bf296616ff796106fd69cd6d316216d18b7fd5215dff6",
+   "status": "held"
+  },
+  "S100Z42G": {
+   "code": "7532",
+   "description": "有価証券報告書－第46期(2025/07/01－2026/06/30)",
+   "doc_id": "S100Z42G",
+   "doc_type": "120",
+   "edinet_code": "E03280",
+   "filer_name": "株式会社パン・パシフィック・インターナショナルホールディングス",
+   "filing_date": "2026-09-25",
+   "parent_doc_id": null,
+   "period_end": "2026-06-30",
+   "rows": 746,
+   "sha256": "31edbf13407b301619bdddd0d1ccb6cbbb8b670b199af8dacc8103b92131e888",
+   "status": "held"
+  },
+  "S100Z43Z": {
+   "code": "4507",
+   "description": "訂正有価証券報告書－第161期(2025/04/01－2026/03/31)",
+   "doc_id": "S100Z43Z",
+   "doc_type": "130",
+   "edinet_code": "E00923",
+   "filer_name": "塩野義製薬株式会社",
+   "filing_date": "2026-09-25",
+   "parent_doc_id": "S100YF57",
+   "period_end": null,
+   "rows": 775,
+   "sha256": "836fa02d0196fc06de6bd21eec184a53eaca23777b5601fe340cb335f7d52bf4",
+   "status": "held"
+  },
+  "S100Z8J8": {
+   "code": "8282",
+   "description": "訂正有価証券報告書－第46期(2025/04/01－2026/03/31)",
+   "doc_id": "S100Z8J8",
+   "doc_type": "130",
+   "edinet_code": "E03128",
+   "filer_name": "株式会社ケーズホールディングス",
+   "filing_date": "2026-10-16",
+   "parent_doc_id": "S100YFQY",
+   "period_end": null,
+   "rows": 750,
+   "sha256": "2292284f7502bcee0d8547bed39b3c3b91949b29ff479ac2e0529db35080f005",
+   "status": "held"
+  },
+  "S100ZE0K": {
+   "code": "4385",
+   "description": "訂正有価証券報告書－第11期(2022/07/01－2023/06/30)",
+   "doc_id": "S100ZE0K",
+   "doc_type": "130",
+   "edinet_code": "E34064",
+   "filer_name": "株式会社メルカリ",
+   "filing_date": "2026-11-10",
+   "parent_doc_id": "S100RX8V",
+   "period_end": null,
+   "rows": 673,
+   "sha256": "c5b195e534169af07f6c5025cf668e93354c013bfd8a72681f5fd9c8ffaf9675",
+   "status": "held"
+  },
+  "S100ZE0O": {
+   "code": "4385",
+   "description": "訂正有価証券報告書－第12期(2023/07/01－2024/06/30)",
+   "doc_id": "S100ZE0O",
+   "doc_type": "130",
+   "edinet_code": "E34064",
+   "filer_name": "株式会社メルカリ",
+   "filing_date": "2026-11-10",
+   "parent_doc_id": "S100UEYZ",
+   "period_end": null,
+   "rows": 687,
+   "sha256": "d8b6a8f718c9371dd20af5a5453e0a625d90d29038e9b368bfc48c3a5babf7d6",
+   "status": "held"
+  },
+  "S100ZE0P": {
+   "code": "4385",
+   "description": "訂正有価証券報告書－第13期(2024/07/01－2025/06/30)",
+   "doc_id": "S100ZE0P",
+   "doc_type": "130",
+   "edinet_code": "E34064",
+   "filer_name": "株式会社メルカリ",
+   "filing_date": "2026-11-10",
+   "parent_doc_id": "S100WQDW",
+   "period_end": null,
+   "rows": 705,
+   "sha256": "3634f1cc1b9b64eec3fa05d22e0f6abc329348d39f989453e968bacb8df2ccdf",
+   "status": "held"
+  },
+  "S100ZE0Q": {
+   "code": "4385",
+   "description": "訂正有価証券報告書－第14期(2025/07/01－2026/06/30)",
+   "doc_id": "S100ZE0Q",
+   "doc_type": "130",
+   "edinet_code": "E34064",
+   "filer_name": "株式会社メルカリ",
+   "filing_date": "2026-11-10",
+   "parent_doc_id": "S100Z2BE",
+   "period_end": null,
+   "rows": 710,
+   "sha256": "827fb66166b3e71a219b6fa927e4c285fb6edc5eecdd7143e11f94808393ae8f",
+   "status": "held"
+  },
+  "S100ZI7X": {
+   "code": "3048",
+   "description": "有価証券報告書－第46期(2025/09/01－2026/08/31)",
+   "doc_id": "S100ZI7X",
+   "doc_type": "120",
+   "edinet_code": "E03481",
+   "filer_name": "株式会社ビックカメラ",
+   "filing_date": "2026-11-17",
+   "parent_doc_id": null,
+   "period_end": "2026-08-31",
+   "rows": 780,
+   "sha256": "ab18765e16d02c02d163c6a29e568c4c66aab327e56dbe95c4f7a9f95d849775",
+   "status": "held"
+  },
+  "S100ZIED": {
+   "code": "7261",
+   "description": "訂正有価証券報告書－第158期(2023/04/01－2024/03/31)",
+   "doc_id": "S100ZIED",
+   "doc_type": "130",
+   "edinet_code": "E02163",
+   "filer_name": "マツダ株式会社",
+   "filing_date": "2026-12-04",
+   "parent_doc_id": "S100TN27",
+   "period_end": null,
+   "rows": 781,
+   "sha256": "ea9b0260f44b389397efcc639c0d66134b031c16a84f762e91c98ca4f459f042",
+   "status": "held"
+  },
+  "S100ZIEH": {
+   "code": "7261",
+   "description": "訂正有価証券報告書－第159期(2024/04/01－2025/03/31)",
+   "doc_id": "S100ZIEH",
+   "doc_type": "130",
+   "edinet_code": "E02163",
+   "filer_name": "マツダ株式会社",
+   "filing_date": "2026-12-04",
+   "parent_doc_id": "S100VZ6C",
+   "period_end": null,
+   "rows": 787,
+   "sha256": "63b05731e37e19f50621848566637c1ce3f8ee888746f40daccb60023b9ba33f",
+   "status": "held"
+  },
+  "S100ZIEK": {
+   "code": "7261",
+   "description": "訂正有価証券報告書－第160期(2025/04/01－2026/03/31)",
+   "doc_id": "S100ZIEK",
+   "doc_type": "130",
+   "edinet_code": "E02163",
+   "filer_name": "マツダ株式会社",
+   "filing_date": "2026-12-04",
+   "parent_doc_id": "S100YDZ1",
+   "period_end": null,
+   "rows": 816,
+   "sha256": "a0bdd7a66f2d578fb25a7b15992b1b82c827e95234b62bd82c2676a9582a48b7",
+   "status": "held"
+  },
+  "S100ZIZT": {
+   "code": "7453",
+   "description": "有価証券報告書－第48期(2025/09/01－2026/08/31)",
+   "doc_id": "S100ZIZT",
+   "doc_type": "120",
+   "edinet_code": "E03248",
+   "filer_name": "株式会社　良品計画",
+   "filing_date": "2026-11-20",
+   "parent_doc_id": null,
+   "period_end": "2026-08-31",
+   "rows": 805,
+   "sha256": "c99eb572e7bd5e64409958e29725e954787aaf1fdfa0bd99ecdf055d5fe6048b",
+   "status": "held"
+  },
+  "S100ZK73": {
+   "code": "7581",
+   "description": "有価証券報告書－第54期(2025/09/01－2026/08/31)",
+   "doc_id": "S100ZK73",
+   "doc_type": "120",
+   "edinet_code": "E03305",
+   "filer_name": "株式会社サイゼリヤ",
+   "filing_date": "2026-11-26",
+   "parent_doc_id": null,
+   "period_end": "2026-08-31",
+   "rows": 726,
+   "sha256": "20d08b61c659dda0a2a0e8b3475f13dafe6064802efa43e48a6c51c37d566f48",
+   "status": "held"
+  },
+  "S100ZKET": {
+   "code": "9983",
+   "description": "有価証券報告書－第65期(2025/09/01－2026/08/31)",
+   "doc_id": "S100ZKET",
+   "doc_type": "120",
+   "edinet_code": "E03217",
+   "filer_name": "株式会社ファーストリテイリング",
+   "filing_date": "2026-11-27",
+   "parent_doc_id": null,
+   "period_end": "2026-08-31",
+   "rows": 770,
+   "sha256": "37968fb8c52805b299debaebb40106c04e122c33db2fe7ad3893c3a46b1b72eb",
+   "status": "held"
+  },
+  "S100ZLUK": {
+   "code": "3048",
+   "description": "訂正有価証券報告書－第46期(2025/09/01－2026/08/31)",
+   "doc_id": "S100ZLUK",
+   "doc_type": "130",
+   "edinet_code": "E03481",
+   "filer_name": "株式会社ビックカメラ",
+   "filing_date": "2026-12-04",
+   "parent_doc_id": "S100ZI7X",
+   "period_end": null,
+   "rows": 780,
+   "sha256": "d52374b219db1ecd143efef39dacd037740d427442147bb510a07192f5357cba",
+   "status": "held"
   }
  },
  "scanned": [
   [
-   "2017-04-14",
+   "2017-04-11",
    "2017-07-09"
   ],
   [
-   "2018-04-14",
+   "2017-09-08",
+   "2017-10-01"
+  ],
+  [
+   "2017-11-09",
+   "2017-12-02"
+  ],
+  [
+   "2018-04-11",
    "2018-07-09"
   ],
   [
-   "2019-04-14",
+   "2018-09-08",
+   "2018-10-01"
+  ],
+  [
+   "2018-11-09",
+   "2018-12-02"
+  ],
+  [
+   "2019-04-11",
    "2019-07-09"
   ],
   [
-   "2020-04-14",
+   "2019-09-08",
+   "2019-10-01"
+  ],
+  [
+   "2019-11-09",
+   "2019-12-02"
+  ],
+  [
+   "2020-04-10",
    "2020-07-09"
   ],
   [
-   "2021-04-14",
+   "2020-09-08",
+   "2020-10-01"
+  ],
+  [
+   "2020-11-09",
+   "2020-12-02"
+  ],
+  [
+   "2021-04-11",
    "2021-07-09"
   ],
   [
-   "2022-04-14",
+   "2021-09-08",
+   "2021-10-01"
+  ],
+  [
+   "2021-11-09",
+   "2021-12-02"
+  ],
+  [
+   "2022-04-11",
    "2022-07-09"
   ],
   [
-   "2023-04-14",
+   "2022-09-08",
+   "2022-10-01"
+  ],
+  [
+   "2022-11-09",
+   "2022-12-02"
+  ],
+  [
+   "2023-04-11",
    "2023-07-09"
   ],
   [
-   "2024-04-14",
+   "2023-09-08",
+   "2023-10-01"
+  ],
+  [
+   "2023-11-09",
+   "2023-12-02"
+  ],
+  [
+   "2024-03-22",
    "2024-07-09"
   ],
   [
-   "2025-04-14",
+   "2024-08-14",
+   "2024-10-08"
+  ],
+  [
+   "2024-10-15",
+   "2024-12-09"
+  ],
+  [
+   "2025-03-17",
    "2025-07-09"
   ],
   [
-   "2026-04-14",
+   "2025-08-14",
+   "2025-10-08"
+  ],
+  [
+   "2025-10-15",
+   "2025-12-09"
+  ],
+  [
+   "2026-03-17",
    "2026-07-09"
   ],
   [
-   "2026-12-02",
-   "2026-12-02"
+   "2026-08-14",
+   "2026-10-08"
+  ],
+  [
+   "2026-10-15",
+   "2026-12-09"
   ]
  ],
  "schema": 1,
