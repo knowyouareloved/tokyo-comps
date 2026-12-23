@@ -1,4 +1,491 @@
 {
+ "filers": {
+  "2229": {
+   "edinet_code": "E25303",
+   "filer_names": [
+    "カルビー株式会社"
+   ],
+   "from_memory": true,
+   "name_ok": true
+  },
+  "2269": {
+   "edinet_code": "E21902",
+   "filer_names": [
+    "明治ホールディングス株式会社"
+   ],
+   "from_memory": true,
+   "name_ok": true
+  },
+  "2587": {
+   "edinet_code": "E27622",
+   "filer_names": [
+    "サントリー食品インターナショナル株式会社"
+   ],
+   "from_memory": true,
+   "name_ok": true
+  },
+  "2768": {
+   "edinet_code": "E02958",
+   "filer_names": [
+    "双日株式会社"
+   ],
+   "from_memory": false,
+   "name_ok": true
+  },
+  "3086": {
+   "edinet_code": "E03516",
+   "filer_names": [
+    "Ｊ．フロント　リテイリング株式会社"
+   ],
+   "from_memory": false,
+   "name_ok": true
+  },
+  "3099": {
+   "edinet_code": "E03521",
+   "filer_names": [
+    "株式会社三越伊勢丹ホールディングス"
+   ],
+   "from_memory": false,
+   "name_ok": true
+  },
+  "3382": {
+   "edinet_code": "E03462",
+   "filer_names": [
+    "株式会社セブン＆アイ・ホールディングス"
+   ],
+   "from_memory": false,
+   "name_ok": true
+  },
+  "3774": {
+   "edinet_code": "E05480",
+   "filer_names": [
+    "株式会社インターネットイニシアティブ"
+   ],
+   "from_memory": false,
+   "name_ok": true
+  },
+  "4502": {
+   "edinet_code": "E00919",
+   "filer_names": [
+    "武田薬品工業株式会社"
+   ],
+   "from_memory": false,
+   "name_ok": true
+  },
+  "4503": {
+   "edinet_code": "E00920",
+   "filer_names": [
+    "アステラス製薬株式会社"
+   ],
+   "from_memory": false,
+   "name_ok": true
+  },
+  "4507": {
+   "edinet_code": "E00923",
+   "filer_names": [
+    "塩野義製薬株式会社"
+   ],
+   "from_memory": false,
+   "name_ok": true
+  },
+  "4523": {
+   "edinet_code": "E00939",
+   "filer_names": [
+    "エーザイ株式会社"
+   ],
+   "from_memory": false,
+   "name_ok": true
+  },
+  "4568": {
+   "edinet_code": "E00984",
+   "filer_names": [
+    "第一三共株式会社"
+   ],
+   "from_memory": false,
+   "name_ok": true
+  },
+  "4751": {
+   "edinet_code": "E05072",
+   "filer_names": [
+    "株式会社サイバーエージェント"
+   ],
+   "from_memory": true,
+   "name_ok": true
+  },
+  "4755": {
+   "edinet_code": "E05080",
+   "filer_names": [
+    "楽天グループ株式会社",
+    "楽天株式会社"
+   ],
+   "from_memory": true,
+   "name_ok": true
+  },
+  "6146": {
+   "edinet_code": "E01506",
+   "filer_names": [
+    "株式会社ディスコ"
+   ],
+   "from_memory": false,
+   "name_ok": true
+  },
+  "6501": {
+   "edinet_code": "E01737",
+   "filer_names": [
+    "株式会社日立製作所"
+   ],
+   "from_memory": false,
+   "name_ok": true
+  },
+  "6503": {
+   "edinet_code": "E01739",
+   "filer_names": [
+    "三菱電機株式会社"
+   ],
+   "from_memory": false,
+   "name_ok": true
+  },
+  "6504": {
+   "edinet_code": "E01740",
+   "filer_names": [
+    "富士電機株式会社"
+   ],
+   "from_memory": false,
+   "name_ok": true
+  },
+  "6525": {
+   "edinet_code": "E37488",
+   "filer_names": [
+    "株式会社ＫＯＫＵＳＡＩ　ＥＬＥＣＴＲＩＣ"
+   ],
+   "from_memory": false,
+   "name_ok": true
+  },
+  "6701": {
+   "edinet_code": "E01765",
+   "filer_names": [
+    "日本電気株式会社"
+   ],
+   "from_memory": false,
+   "name_ok": true
+  },
+  "6702": {
+   "edinet_code": "E01766",
+   "filer_names": [
+    "富士通株式会社"
+   ],
+   "from_memory": false,
+   "name_ok": true
+  },
+  "6752": {
+   "edinet_code": "E01772",
+   "filer_names": [
+    "パナソニックホールディングス株式会社",
+    "パナソニック株式会社"
+   ],
+   "from_memory": false,
+   "name_ok": true
+  },
+  "6753": {
+   "edinet_code": "E01773",
+   "filer_names": [
+    "シャープ株式会社"
+   ],
+   "from_memory": false,
+   "name_ok": true
+  },
+  "6758": {
+   "edinet_code": "E01777",
+   "filer_names": [
+    "ソニーグループ株式会社",
+    "ソニー株式会社"
+   ],
+   "from_memory": false,
+   "name_ok": true
+  },
+  "6857": {
+   "edinet_code": "E01950",
+   "filer_names": [
+    "株式会社アドバンテスト"
+   ],
+   "from_memory": false,
+   "name_ok": true
+  },
+  "7201": {
+   "edinet_code": "E02142",
+   "filer_names": [
+    "日産自動車株式会社"
+   ],
+   "from_memory": false,
+   "name_ok": true
+  },
+  "7202": {
+   "edinet_code": "E02143",
+   "filer_names": [
+    "いすゞ自動車株式会社"
+   ],
+   "from_memory": false,
+   "name_ok": true
+  },
+  "7203": {
+   "edinet_code": "E02144",
+   "filer_names": [
+    "トヨタ自動車株式会社"
+   ],
+   "from_memory": false,
+   "name_ok": true
+  },
+  "7211": {
+   "edinet_code": "E02213",
+   "filer_names": [
+    "三菱自動車工業株式会社"
+   ],
+   "from_memory": false,
+   "name_ok": true
+  },
+  "7261": {
+   "edinet_code": "E02163",
+   "filer_names": [
+    "マツダ株式会社"
+   ],
+   "from_memory": false,
+   "name_ok": true
+  },
+  "7267": {
+   "edinet_code": "E02166",
+   "filer_names": [
+    "本田技研工業株式会社"
+   ],
+   "from_memory": false,
+   "name_ok": true
+  },
+  "7269": {
+   "edinet_code": "E02167",
+   "filer_names": [
+    "スズキ株式会社"
+   ],
+   "from_memory": false,
+   "name_ok": true
+  },
+  "7270": {
+   "edinet_code": "E02152",
+   "filer_names": [
+    "株式会社ＳＵＢＡＲＵ"
+   ],
+   "from_memory": false,
+   "name_ok": true
+  },
+  "7272": {
+   "edinet_code": "E02168",
+   "filer_names": [
+    "ヤマハ発動機株式会社"
+   ],
+   "from_memory": false,
+   "name_ok": true
+  },
+  "7453": {
+   "edinet_code": "E03248",
+   "filer_names": [
+    "株式会社　良品計画"
+   ],
+   "from_memory": false,
+   "name_ok": true
+  },
+  "7729": {
+   "edinet_code": "E02289",
+   "filer_names": [
+    "株式会社東京精密"
+   ],
+   "from_memory": false,
+   "name_ok": true
+  },
+  "7735": {
+   "edinet_code": "E02288",
+   "filer_names": [
+    "株式会社ＳＣＲＥＥＮホールディングス"
+   ],
+   "from_memory": false,
+   "name_ok": true
+  },
+  "8001": {
+   "edinet_code": "E02497",
+   "filer_names": [
+    "伊藤忠商事株式会社"
+   ],
+   "from_memory": false,
+   "name_ok": true
+  },
+  "8002": {
+   "edinet_code": "E02498",
+   "filer_names": [
+    "丸紅株式会社"
+   ],
+   "from_memory": false,
+   "name_ok": true
+  },
+  "8015": {
+   "edinet_code": "E02505",
+   "filer_names": [
+    "豊田通商株式会社"
+   ],
+   "from_memory": false,
+   "name_ok": true
+  },
+  "8031": {
+   "edinet_code": "E02513",
+   "filer_names": [
+    "三井物産株式会社"
+   ],
+   "from_memory": false,
+   "name_ok": true
+  },
+  "8035": {
+   "edinet_code": "E02652",
+   "filer_names": [
+    "東京エレクトロン株式会社"
+   ],
+   "from_memory": false,
+   "name_ok": true
+  },
+  "8053": {
+   "edinet_code": "E02528",
+   "filer_names": [
+    "住友商事株式会社"
+   ],
+   "from_memory": false,
+   "name_ok": true
+  },
+  "8058": {
+   "edinet_code": "E02529",
+   "filer_names": [
+    "三菱商事株式会社"
+   ],
+   "from_memory": false,
+   "name_ok": true
+  },
+  "8227": {
+   "edinet_code": "E03137",
+   "filer_names": [
+    "株式会社しまむら"
+   ],
+   "from_memory": true,
+   "name_ok": true
+  },
+  "8233": {
+   "edinet_code": "E03013",
+   "filer_names": [
+    "株式会社髙島屋"
+   ],
+   "from_memory": false,
+   "name_ok": false
+  },
+  "8267": {
+   "edinet_code": "E03061",
+   "filer_names": [
+    "イオン株式会社"
+   ],
+   "from_memory": false,
+   "name_ok": true
+  },
+  "9005": {
+   "edinet_code": "E04090",
+   "filer_names": [
+    "東京急行電鉄株式会社",
+    "東急株式会社"
+   ],
+   "from_memory": false,
+   "name_ok": true
+  },
+  "9009": {
+   "edinet_code": "E04091",
+   "filer_names": [
+    "京成電鉄株式会社"
+   ],
+   "from_memory": true,
+   "name_ok": true
+  },
+  "9020": {
+   "edinet_code": "E04147",
+   "filer_names": [
+    "東日本旅客鉄道株式会社"
+   ],
+   "from_memory": false,
+   "name_ok": true
+  },
+  "9021": {
+   "edinet_code": "E04148",
+   "filer_names": [
+    "西日本旅客鉄道株式会社"
+   ],
+   "from_memory": false,
+   "name_ok": true
+  },
+  "9022": {
+   "edinet_code": "E04149",
+   "filer_names": [
+    "東海旅客鉄道株式会社"
+   ],
+   "from_memory": false,
+   "name_ok": true
+  },
+  "9042": {
+   "edinet_code": "E04103",
+   "filer_names": [
+    "阪急阪神ホールディングス株式会社"
+   ],
+   "from_memory": false,
+   "name_ok": true
+  },
+  "9142": {
+   "edinet_code": "E32679",
+   "filer_names": [
+    "九州旅客鉄道株式会社"
+   ],
+   "from_memory": false,
+   "name_ok": true
+  },
+  "9432": {
+   "edinet_code": "E04430",
+   "filer_names": [
+    "日本電信電話株式会社",
+    "ＮＴＴ株式会社"
+   ],
+   "from_memory": false,
+   "name_ok": true
+  },
+  "9433": {
+   "edinet_code": "E04425",
+   "filer_names": [
+    "ＫＤＤＩ株式会社"
+   ],
+   "from_memory": false,
+   "name_ok": true
+  },
+  "9434": {
+   "edinet_code": "E04426",
+   "filer_names": [
+    "ソフトバンク株式会社"
+   ],
+   "from_memory": false,
+   "name_ok": true
+  },
+  "9436": {
+   "edinet_code": "E04460",
+   "filer_names": [
+    "沖縄セルラー電話株式会社"
+   ],
+   "from_memory": false,
+   "name_ok": true
+  },
+  "9843": {
+   "edinet_code": "E03144",
+   "filer_names": [
+    "株式会社ニトリホールディングス"
+   ],
+   "from_memory": false,
+   "name_ok": true
+  }
+ },
  "filings": {
   "S100A8US": {
    "code": "9843",
@@ -624,6 +1111,18 @@
    "period_end": "2017-03-31",
    "status": "wanted"
   },
+  "S100CXXY": {
+   "code": "8227",
+   "description": "有価証券報告書－第65期(平成29年2月21日－平成30年2月20日)",
+   "doc_id": "S100CXXY",
+   "doc_type": "120",
+   "edinet_code": "E03137",
+   "filer_name": "株式会社しまむら",
+   "filing_date": "2018-05-14",
+   "parent_doc_id": null,
+   "period_end": "2018-02-20",
+   "status": "wanted"
+  },
   "S100CZ4Y": {
    "code": "9843",
    "description": "有価証券報告書－第46期(平成29年2月21日－平成30年2月20日)",
@@ -994,7 +1493,9 @@
    "filing_date": "2018-06-28",
    "parent_doc_id": null,
    "period_end": "2018-03-31",
-   "status": "wanted"
+   "rows": 416,
+   "sha256": "d94aa25ce877cf2c05c2e0a8b5aa0f89a9147c0008adc3e44e4a188535f32a50",
+   "status": "held"
   },
   "S100D9SC": {
    "code": "6503",
@@ -1006,7 +1507,9 @@
    "filing_date": "2018-06-28",
    "parent_doc_id": null,
    "period_end": "2018-03-31",
-   "status": "wanted"
+   "rows": 404,
+   "sha256": "c95808b20c3da2c9cd6e4af16d0a19ef7745dcbdc371e17049343a37b20d8977",
+   "status": "held"
   },
   "S100DA0S": {
    "code": "7211",
@@ -1066,7 +1569,9 @@
    "filing_date": "2018-06-25",
    "parent_doc_id": null,
    "period_end": "2018-03-31",
-   "status": "wanted"
+   "rows": 494,
+   "sha256": "a7e33f5b0d794bb6402e1fbdf6c2cfc9b6a21a00a70bec0043efe48a072a0ab7",
+   "status": "held"
   },
   "S100DBN2": {
    "code": "7270",
@@ -1078,7 +1583,9 @@
    "filing_date": "2018-06-25",
    "parent_doc_id": null,
    "period_end": "2018-03-31",
-   "status": "wanted"
+   "rows": 807,
+   "sha256": "7e1b601286693122ec0b4647f9e20f4080e4bde02e359943d3ec227167882ac0",
+   "status": "held"
   },
   "S100DCFO": {
    "code": "6504",
@@ -1090,7 +1597,9 @@
    "filing_date": "2018-06-26",
    "parent_doc_id": null,
    "period_end": "2018-03-31",
-   "status": "wanted"
+   "rows": 727,
+   "sha256": "597957b95601ac62a6c61a6f6a956ae85a5a5ac09ed6b76d1fe8444c41d0ea53",
+   "status": "held"
   },
   "S100DCGT": {
    "code": "7261",
@@ -1102,7 +1611,9 @@
    "filing_date": "2018-06-27",
    "parent_doc_id": null,
    "period_end": "2018-03-31",
-   "status": "wanted"
+   "rows": 805,
+   "sha256": "00fd6723d87bf10186e35752853f95d32c4557d9770727ab71e26ebfdf432af7",
+   "status": "held"
   },
   "S100DCSS": {
    "code": "6702",
@@ -1114,7 +1625,9 @@
    "filing_date": "2018-06-25",
    "parent_doc_id": null,
    "period_end": "2018-03-31",
-   "status": "wanted"
+   "rows": 481,
+   "sha256": "8cb7d92bab6447fc0e808e3c426a576f443bad9f921024f7fb4cfce77e677483",
+   "status": "held"
   },
   "S100DCUG": {
    "code": "6146",
@@ -1126,7 +1639,9 @@
    "filing_date": "2018-06-27",
    "parent_doc_id": null,
    "period_end": "2018-03-31",
-   "status": "wanted"
+   "rows": 739,
+   "sha256": "d6ee24c6b0d361961ff93c50573a61f3d0050acbbd62381455132094569a2f93",
+   "status": "held"
   },
   "S100DDYT": {
    "code": "7729",
@@ -1138,7 +1653,9 @@
    "filing_date": "2018-06-27",
    "parent_doc_id": null,
    "period_end": "2018-03-31",
-   "status": "wanted"
+   "rows": 714,
+   "sha256": "109b882aee849a342e660270b7da063012f9311c09c39e204d0b4291fc2d5697",
+   "status": "held"
   },
   "S100DEZO": {
    "code": "7735",
@@ -1150,7 +1667,9 @@
    "filing_date": "2018-06-27",
    "parent_doc_id": null,
    "period_end": "2018-03-31",
-   "status": "wanted"
+   "rows": 783,
+   "sha256": "4ad35812058e29eb4b238d30b7141b29db6f02898fd2f4c92fae8358faf5a6e5",
+   "status": "held"
   },
   "S100DG7F": {
    "code": "4502",
@@ -1162,7 +1681,9 @@
    "filing_date": "2018-06-28",
    "parent_doc_id": null,
    "period_end": "2018-03-31",
-   "status": "wanted"
+   "rows": 468,
+   "sha256": "f7cf42256bf93fd8182854e5cbedcd27c3594a3b155032e5aec3dc54014d2bd2",
+   "status": "held"
   },
   "S100DG89": {
    "code": "9432",
@@ -1174,7 +1695,9 @@
    "filing_date": "2018-06-27",
    "parent_doc_id": null,
    "period_end": "2018-03-31",
-   "status": "wanted"
+   "rows": 427,
+   "sha256": "0f7823a60a11f9a2291b7631214f172d8886cac6781e8e0e9b54ccaf17688638",
+   "status": "held"
   },
   "S100DG8K": {
    "code": "9005",
@@ -1186,7 +1709,9 @@
    "filing_date": "2018-06-28",
    "parent_doc_id": null,
    "period_end": "2018-03-31",
-   "status": "wanted"
+   "rows": 843,
+   "sha256": "30278e22c662c51bfa42bef9402569cb64c07e6f09a1c26320ddea2a8f409bd4",
+   "status": "held"
   },
   "S100DGFT": {
    "code": "7202",
@@ -1198,7 +1723,9 @@
    "filing_date": "2018-06-28",
    "parent_doc_id": null,
    "period_end": "2018-03-31",
-   "status": "wanted"
+   "rows": 831,
+   "sha256": "503da5706a0378f8213a678cddc08fd285cdff3babdc8bcd89d4cf49357cd0d5",
+   "status": "held"
   },
   "S100DGY8": {
    "code": "7269",
@@ -1210,7 +1737,9 @@
    "filing_date": "2018-06-28",
    "parent_doc_id": null,
    "period_end": "2018-03-31",
-   "status": "wanted"
+   "rows": 814,
+   "sha256": "fc43cf1273d89021a02c72418bff5f2ae0d62497cdb4df659a265a6d3446886c",
+   "status": "held"
   },
   "S100DHAZ": {
    "code": "7201",
@@ -1222,7 +1751,9 @@
    "filing_date": "2018-06-28",
    "parent_doc_id": null,
    "period_end": "2018-03-31",
-   "status": "wanted"
+   "rows": 824,
+   "sha256": "2c561d1298b6494442395f3a693452ff55eb590c8d2663ff2d55c366897ccd96",
+   "status": "held"
   },
   "S100DI5Q": {
    "code": "6752",
@@ -1234,7 +1765,9 @@
    "filing_date": "2018-06-29",
    "parent_doc_id": null,
    "period_end": "2018-03-31",
-   "status": "wanted"
+   "rows": 447,
+   "sha256": "45a64e6bc6378aa65123c80a82d10275dc5d27e0e3ffaa16c4414bc0c6025d15",
+   "status": "held"
   },
   "S100DICX": {
    "code": "3774",
@@ -1246,7 +1779,9 @@
    "filing_date": "2018-06-29",
    "parent_doc_id": null,
    "period_end": "2018-03-31",
-   "status": "wanted"
+   "rows": 494,
+   "sha256": "8331d4c54cf48a9393f3d552867316c767bb07932ad89debf7480620a6e3ef68",
+   "status": "held"
   },
   "S100DJ2G": {
    "code": "6501",
@@ -1258,7 +1793,51 @@
    "filing_date": "2018-06-29",
    "parent_doc_id": null,
    "period_end": "2018-03-31",
-   "status": "wanted"
+   "rows": 475,
+   "sha256": "f5e4afb7f140dd7f3f49e9be013146e57e1e0696c230b49988dc54a086d0833c",
+   "status": "held"
+  },
+  "S100DLI7": {
+   "code": "4503",
+   "description": "訂正有価証券報告書－第13期(平成29年4月1日－平成30年3月31日)",
+   "doc_id": "S100DLI7",
+   "doc_type": "130",
+   "edinet_code": "E00920",
+   "filer_name": "アステラス製薬株式会社",
+   "filing_date": "2018-07-06",
+   "parent_doc_id": "S100D672",
+   "period_end": null,
+   "rows": 396,
+   "sha256": "f75ee9ff034efba8475e357499c966f50a4b8b88ee406895c426d13d079229fa",
+   "status": "held"
+  },
+  "S100FRS0": {
+   "code": "7201",
+   "description": "訂正有価証券報告書－第119期(平成29年4月1日－平成30年3月31日)",
+   "doc_id": "S100FRS0",
+   "doc_type": "130",
+   "edinet_code": "E02142",
+   "filer_name": "日産自動車株式会社",
+   "filing_date": "2019-05-14",
+   "parent_doc_id": "S100DHAZ",
+   "period_end": null,
+   "rows": 824,
+   "sha256": "db8c262d09a7f10fc502119f418166f384737d45f77ad2b54df4339b3567e561",
+   "status": "held"
+  },
+  "S100FRS1": {
+   "code": "7201",
+   "description": "訂正有価証券報告書－第118期(2016/04/01－2017/03/31)",
+   "doc_id": "S100FRS1",
+   "doc_type": "130",
+   "edinet_code": "E02142",
+   "filer_name": "日産自動車株式会社",
+   "filing_date": "2019-05-14",
+   "parent_doc_id": "S100AQTH",
+   "period_end": null,
+   "rows": 823,
+   "sha256": "db324d842ee1a4b2994268621f9275648bba2b12ed950c73b18f95920b06bff3",
+   "status": "held"
   },
   "S100FSYO": {
    "code": "9843",
@@ -1270,7 +1849,9 @@
    "filing_date": "2019-05-17",
    "parent_doc_id": null,
    "period_end": "2019-02-20",
-   "status": "wanted"
+   "rows": 797,
+   "sha256": "f7e2eac01745071e2f3d93ede2622622706b92fce46e2dd2af1f262247869447",
+   "status": "held"
   },
   "S100FTRN": {
    "code": "7453",
@@ -1282,7 +1863,9 @@
    "filing_date": "2019-05-23",
    "parent_doc_id": null,
    "period_end": "2019-02-28",
-   "status": "wanted"
+   "rows": 825,
+   "sha256": "391f0b94180c0189f7fbf6675dd215ca9052d7e31ef59857fa99d2cd532f236a",
+   "status": "held"
   },
   "S100FU34": {
    "code": "8233",
@@ -1294,7 +1877,9 @@
    "filing_date": "2019-05-23",
    "parent_doc_id": null,
    "period_end": "2019-02-28",
-   "status": "wanted"
+   "rows": 829,
+   "sha256": "3a62d76d28a80fc82559e4684cfd12424bf97707a82e4c6ec2f31f46bac78cb9",
+   "status": "held"
   },
   "S100FU78": {
    "code": "8053",
@@ -1306,7 +1891,9 @@
    "filing_date": "2019-05-23",
    "parent_doc_id": "S100D9AW",
    "period_end": null,
-   "status": "wanted"
+   "rows": 441,
+   "sha256": "980b37d3961181ca8d0ed838c602356e68a37366af4fdcb9e25704649ef1e147",
+   "status": "held"
   },
   "S100FUCN": {
    "code": "8267",
@@ -1318,7 +1905,9 @@
    "filing_date": "2019-05-30",
    "parent_doc_id": null,
    "period_end": "2019-02-28",
-   "status": "wanted"
+   "rows": 823,
+   "sha256": "dd4451ffb20ccd2cfba109b44030ded7c8ce7f12d06ae56d0e8cb6b9b6580aac",
+   "status": "held"
   },
   "S100FUF9": {
    "code": "3382",
@@ -1330,7 +1919,9 @@
    "filing_date": "2019-05-24",
    "parent_doc_id": null,
    "period_end": "2019-02-28",
-   "status": "wanted"
+   "rows": 832,
+   "sha256": "7b67ea9b62949d810c8ac21cdd656556d0604dbdaadf4e868b02f654c44c8c54",
+   "status": "held"
   },
   "S100FUW2": {
    "code": "3086",
@@ -1342,7 +1933,9 @@
    "filing_date": "2019-05-27",
    "parent_doc_id": null,
    "period_end": "2019-02-28",
-   "status": "wanted"
+   "rows": 419,
+   "sha256": "2c197eb3d3542b5ed8722f82a22d7d41ed2521aa6e8ff46b8efce9740b3db405",
+   "status": "held"
   },
   "S100FXHA": {
    "code": "9142",
@@ -1354,7 +1947,9 @@
    "filing_date": "2019-06-24",
    "parent_doc_id": null,
    "period_end": "2019-03-31",
-   "status": "wanted"
+   "rows": 769,
+   "sha256": "d7365711254fab910516ec1b8efadc98c506f39c17c89da5c9ecfa4a351dc641",
+   "status": "held"
   },
   "S100FZ3C": {
    "code": "4568",
@@ -1366,7 +1961,9 @@
    "filing_date": "2019-06-17",
    "parent_doc_id": null,
    "period_end": "2019-03-31",
-   "status": "wanted"
+   "rows": 828,
+   "sha256": "eb0e8532a3ab52abcee45cac0801adbae602239c883594eeba93ae3368573227",
+   "status": "held"
   },
   "S100FZBW": {
    "code": "8035",
@@ -1378,7 +1975,9 @@
    "filing_date": "2019-06-18",
    "parent_doc_id": null,
    "period_end": "2019-03-31",
-   "status": "wanted"
+   "rows": 695,
+   "sha256": "03ea84d842727f0ff9b786af303127316b625de00ea6e09f0f4febf883f3cb76",
+   "status": "held"
   },
   "S100FZCP": {
    "code": "9436",
@@ -1390,7 +1989,9 @@
    "filing_date": "2019-06-13",
    "parent_doc_id": null,
    "period_end": "2019-03-31",
-   "status": "wanted"
+   "rows": 855,
+   "sha256": "1f7ba50344b4b2b0fff315c30c0eb208e5353cd926ca20b07890562f46199d8a",
+   "status": "held"
   },
   "S100FZSO": {
    "code": "9042",
@@ -1402,7 +2003,9 @@
    "filing_date": "2019-06-14",
    "parent_doc_id": null,
    "period_end": "2019-03-31",
-   "status": "wanted"
+   "rows": 711,
+   "sha256": "6448011cc5deb27fec2257746bd09438b3333586f9a9fdc336474ad87d2ac5e2",
+   "status": "held"
   },
   "S100G02G": {
    "code": "3099",
@@ -1414,7 +2017,9 @@
    "filing_date": "2019-06-17",
    "parent_doc_id": null,
    "period_end": "2019-03-31",
-   "status": "wanted"
+   "rows": 746,
+   "sha256": "dc904d643e8609ccb55c2eba14262e00e8a74e2e0dfa3847d2565362ac5cfb57",
+   "status": "held"
   },
   "S100G06K": {
    "code": "8001",
@@ -1426,7 +2031,9 @@
    "filing_date": "2019-06-21",
    "parent_doc_id": null,
    "period_end": "2019-03-31",
-   "status": "wanted"
+   "rows": 844,
+   "sha256": "cd5240d39a03bc81c8294d5b199ae879bc54a105853a6cb75971ad34cfbd0702",
+   "status": "held"
   },
   "S100G0JS": {
    "code": "4503",
@@ -1438,7 +2045,9 @@
    "filing_date": "2019-06-18",
    "parent_doc_id": null,
    "period_end": "2019-03-31",
-   "status": "wanted"
+   "rows": 709,
+   "sha256": "eff49c323c2866a24e9a7a9d6ab12cc3bc2db3fd0361e236915d45a5a1a4cd07",
+   "status": "held"
   },
   "S100G0M9": {
    "code": "7267",
@@ -1450,7 +2059,9 @@
    "filing_date": "2019-06-19",
    "parent_doc_id": null,
    "period_end": "2019-03-31",
-   "status": "wanted"
+   "rows": 828,
+   "sha256": "3d772ed7ae408d732be93f595c41aa5c52e516e27792879edfbab1154da25cd9",
+   "status": "held"
   },
   "S100G0MG": {
    "code": "6758",
@@ -1462,7 +2073,9 @@
    "filing_date": "2019-06-18",
    "parent_doc_id": null,
    "period_end": "2019-03-31",
-   "status": "wanted"
+   "rows": 477,
+   "sha256": "737ad9e56a30e22ffbf17a4550d0cf7155b1554e6a2b094342d3bdc1bd844e05",
+   "status": "held"
   },
   "S100G0TE": {
    "code": "4507",
@@ -1474,7 +2087,9 @@
    "filing_date": "2019-06-18",
    "parent_doc_id": null,
    "period_end": "2019-03-31",
-   "status": "wanted"
+   "rows": 752,
+   "sha256": "acc9032edff9d7e14db942b27e38a22ededa9b696705bffe1fcf77f6eff97bbb",
+   "status": "held"
   },
   "S100G11Y": {
    "code": "6501",
@@ -1486,7 +2101,9 @@
    "filing_date": "2019-06-19",
    "parent_doc_id": "S100DJ2G",
    "period_end": null,
-   "status": "wanted"
+   "rows": 475,
+   "sha256": "a2c1d5634f6ccda4a09a806aaebce868b3b898e0fabef1aa39902496f7b60f1c",
+   "status": "held"
   },
   "S100G11Z": {
    "code": "6501",
@@ -1498,7 +2115,9 @@
    "filing_date": "2019-06-19",
    "parent_doc_id": "S100AI0Y",
    "period_end": null,
-   "status": "wanted"
+   "rows": 481,
+   "sha256": "e5c392fada3da28546d72b80c91bb399519534cf7abce2b4e6f3594a79b627dd",
+   "status": "held"
   },
   "S100G1EC": {
    "code": "7270",
@@ -1510,7 +2129,9 @@
    "filing_date": "2019-06-24",
    "parent_doc_id": null,
    "period_end": "2019-03-31",
-   "status": "wanted"
+   "rows": 801,
+   "sha256": "890beb79f6e4d0b6da3d4d3579805b9a8427340bdd429c2df454e8cc198121ec",
+   "status": "held"
   },
   "S100G1Q4": {
    "code": "8031",
@@ -1522,7 +2143,9 @@
    "filing_date": "2019-06-20",
    "parent_doc_id": null,
    "period_end": "2019-03-31",
-   "status": "wanted"
+   "rows": 811,
+   "sha256": "7446f0daa60ae865fd9cba47553136493a75489b56db0d59b2192af251ed81a8",
+   "status": "held"
   },
   "S100G1VD": {
    "code": "9433",
@@ -1534,7 +2157,9 @@
    "filing_date": "2019-06-20",
    "parent_doc_id": null,
    "period_end": "2019-03-31",
-   "status": "wanted"
+   "rows": 976,
+   "sha256": "8e39002589b71a26d8285e701ec734172b2f7b3c6dd2cefc8811146d44e943e1",
+   "status": "held"
   },
   "S100G1ZO": {
    "code": "7203",
@@ -1546,7 +2171,9 @@
    "filing_date": "2019-06-21",
    "parent_doc_id": null,
    "period_end": "2019-03-31",
-   "status": "wanted"
+   "rows": 415,
+   "sha256": "e91409804a880c0fd84969ac4ce9467fd21b64e96020ecee6c108d8f088ad68f",
+   "status": "held"
   },
   "S100G21U": {
    "code": "6501",
@@ -1558,7 +2185,9 @@
    "filing_date": "2019-06-19",
    "parent_doc_id": null,
    "period_end": "2019-03-31",
-   "status": "wanted"
+   "rows": 794,
+   "sha256": "f8c5f96d1bd66b1e7389efe371fd573953e848cfafdee296f956b12f12d3069e",
+   "status": "held"
   },
   "S100G233": {
    "code": "9022",
@@ -1570,7 +2199,9 @@
    "filing_date": "2019-06-21",
    "parent_doc_id": null,
    "period_end": "2019-03-31",
-   "status": "wanted"
+   "rows": 798,
+   "sha256": "959e3a47626605600faa1555c679e70b4349a1ce8fe6b7e3bce08472ed033108",
+   "status": "held"
   },
   "S100G2DR": {
    "code": "4523",
@@ -1582,7 +2213,9 @@
    "filing_date": "2019-06-20",
    "parent_doc_id": null,
    "period_end": "2019-03-31",
-   "status": "wanted"
+   "rows": 785,
+   "sha256": "ebf9b0e3b4b7463543970ab437ba92564c4356b3cb66d33c6d87fc73339e4928",
+   "status": "held"
   },
   "S100G2FC": {
    "code": "2768",
@@ -1594,7 +2227,9 @@
    "filing_date": "2019-06-20",
    "parent_doc_id": null,
    "period_end": "2019-03-31",
-   "status": "wanted"
+   "rows": 843,
+   "sha256": "226ddbaaf2cc8d2e297fb27184d31dea6c4ee8df71b5820a6836933162ba07e8",
+   "status": "held"
   },
   "S100G2HN": {
    "code": "7261",
@@ -1606,7 +2241,9 @@
    "filing_date": "2019-06-27",
    "parent_doc_id": null,
    "period_end": "2019-03-31",
-   "status": "wanted"
+   "rows": 809,
+   "sha256": "33f2de3159693703b2d9fb9ebcac69e46a1bc127da761897e9d2a3298a148a11",
+   "status": "held"
   },
   "S100G2LA": {
    "code": "8053",
@@ -1618,7 +2255,9 @@
    "filing_date": "2019-06-21",
    "parent_doc_id": null,
    "period_end": "2019-03-31",
-   "status": "wanted"
+   "rows": 827,
+   "sha256": "43120018451caf5ad113f560851d7090abc0740654e78afa2a7b9a1dfa593548",
+   "status": "held"
   },
   "S100G3GY": {
    "code": "9020",
@@ -1630,7 +2269,9 @@
    "filing_date": "2019-06-21",
    "parent_doc_id": null,
    "period_end": "2019-03-31",
-   "status": "wanted"
+   "rows": 875,
+   "sha256": "0e74a5cc6fb492699ad8edca429bdd8f60a3dd49a30511601e84b9a6aa4e7dd6",
+   "status": "held"
   },
   "S100G3H5": {
    "code": "8058",
@@ -1642,7 +2283,9 @@
    "filing_date": "2019-06-21",
    "parent_doc_id": null,
    "period_end": "2019-03-31",
-   "status": "wanted"
+   "rows": 837,
+   "sha256": "3af7e3110e43718e1e6bf5eb9e8ccdcdcc901b042415e4ad0754b2aa3624073d",
+   "status": "held"
   },
   "S100G3K1": {
    "code": "9021",
@@ -1654,7 +2297,9 @@
    "filing_date": "2019-06-21",
    "parent_doc_id": null,
    "period_end": "2019-03-31",
-   "status": "wanted"
+   "rows": 859,
+   "sha256": "8a945c75945f4ff1cfb7517eddc1acfb47594dc9479a3dae4e143d7b71689314",
+   "status": "held"
   },
   "S100G3VA": {
    "code": "6701",
@@ -1666,7 +2311,9 @@
    "filing_date": "2019-06-24",
    "parent_doc_id": null,
    "period_end": "2019-03-31",
-   "status": "wanted"
+   "rows": 875,
+   "sha256": "31892a295a6013aadeb15131f1612a57884b56a3ad46646030f515b8881f8400",
+   "status": "held"
   },
   "S100G420": {
    "code": "8015",
@@ -1678,7 +2325,9 @@
    "filing_date": "2019-06-25",
    "parent_doc_id": null,
    "period_end": "2019-03-31",
-   "status": "wanted"
+   "rows": 873,
+   "sha256": "456178d6943b19f7ba9f335d07653ecf822cce0ce887e5aee204cc3f95041a9f",
+   "status": "held"
   },
   "S100G449": {
    "code": "6146",
@@ -1690,7 +2339,9 @@
    "filing_date": "2019-06-25",
    "parent_doc_id": null,
    "period_end": "2019-03-31",
-   "status": "wanted"
+   "rows": 753,
+   "sha256": "3ba51b5bea67737340d011705d44f5996e72980e3183a605f2e78b2f8e9e9aad",
+   "status": "held"
   },
   "S100G4HC": {
    "code": "7211",
@@ -1702,7 +2353,9 @@
    "filing_date": "2019-06-21",
    "parent_doc_id": null,
    "period_end": "2019-03-31",
-   "status": "wanted"
+   "rows": 763,
+   "sha256": "8738168a7d0423f440bf0a268a311e90ee2e3e86f72995ade41b5476ab17da49",
+   "status": "held"
   },
   "S100G4LQ": {
    "code": "8002",
@@ -1714,7 +2367,9 @@
    "filing_date": "2019-06-21",
    "parent_doc_id": null,
    "period_end": "2019-03-31",
-   "status": "wanted"
+   "rows": 777,
+   "sha256": "7ebc177e1db090ac4256e130cb67adbbab07dbe287637531fb8b91c58126bb44",
+   "status": "held"
   },
   "S100G50Y": {
    "code": "6753",
@@ -1726,7 +2381,9 @@
    "filing_date": "2019-06-26",
    "parent_doc_id": null,
    "period_end": "2019-03-31",
-   "status": "wanted"
+   "rows": 855,
+   "sha256": "ef2053ebd7422129e091db8dba47dcca90f2b82d4e45c555cdfeb9ae1553eddd",
+   "status": "held"
   },
   "S100G5D4": {
    "code": "6504",
@@ -1738,7 +2395,9 @@
    "filing_date": "2019-06-25",
    "parent_doc_id": null,
    "period_end": "2019-03-31",
-   "status": "wanted"
+   "rows": 746,
+   "sha256": "2b999c210fbc9e08cdc1466ea345ed14e2c69e542085445d428440235424209a",
+   "status": "held"
   },
   "S100G5W7": {
    "code": "6702",
@@ -1750,7 +2409,9 @@
    "filing_date": "2019-06-24",
    "parent_doc_id": null,
    "period_end": "2019-03-31",
-   "status": "wanted"
+   "rows": 804,
+   "sha256": "062a7e7cf00c05c4fbe06dab1310d44cc9559c9f8c640b4e87eee8579d0e491a",
+   "status": "held"
   },
   "S100G6EK": {
    "code": "9434",
@@ -1762,7 +2423,9 @@
    "filing_date": "2019-06-25",
    "parent_doc_id": null,
    "period_end": "2019-03-31",
-   "status": "wanted"
+   "rows": 869,
+   "sha256": "49efdc3b8853af9e9011983b828b133fd38af555aa505b55290b0236b55d1521",
+   "status": "held"
   },
   "S100G6IU": {
    "code": "6503",
@@ -1774,7 +2437,9 @@
    "filing_date": "2019-06-27",
    "parent_doc_id": null,
    "period_end": "2019-03-31",
-   "status": "wanted"
+   "rows": 739,
+   "sha256": "f71f5a0975856cd31ec9fdad133e4e5d58511f2ec4680991eeb4379d63781be4",
+   "status": "held"
   },
   "S100G7N6": {
    "code": "7202",
@@ -1786,7 +2451,9 @@
    "filing_date": "2019-06-26",
    "parent_doc_id": null,
    "period_end": "2019-03-31",
-   "status": "wanted"
+   "rows": 858,
+   "sha256": "c9c56f1b439994a87e1368d194b108c4e595ce66a85b1630cde07c512de274e7",
+   "status": "held"
   },
   "S100G7OM": {
    "code": "7729",
@@ -1798,7 +2465,9 @@
    "filing_date": "2019-06-26",
    "parent_doc_id": null,
    "period_end": "2019-03-31",
-   "status": "wanted"
+   "rows": 756,
+   "sha256": "baa24e3ea19b8488f8ee163368877de232ba2394c9741e84d6a6b66b2269e78e",
+   "status": "held"
   },
   "S100G7SD": {
    "code": "8002",
@@ -1810,7 +2479,9 @@
    "filing_date": "2019-06-25",
    "parent_doc_id": "S100G4LQ",
    "period_end": null,
-   "status": "wanted"
+   "rows": 777,
+   "sha256": "c51bcf6f1b2c463567d47ae455ea15decf4e0575b46800d3fdf2ebb9e085cf92",
+   "status": "held"
   },
   "S100G8E9": {
    "code": "7735",
@@ -1822,7 +2493,9 @@
    "filing_date": "2019-06-26",
    "parent_doc_id": null,
    "period_end": "2019-03-31",
-   "status": "wanted"
+   "rows": 815,
+   "sha256": "7ef4ab9f9357b8da7a2e0c5c4b96908c46dfa70f8b2280bbd31cfb5244f9e920",
+   "status": "held"
   },
   "S100G8OW": {
    "code": "6753",
@@ -1834,7 +2507,9 @@
    "filing_date": "2019-06-26",
    "parent_doc_id": "S100D8OO",
    "period_end": null,
-   "status": "wanted"
+   "rows": 834,
+   "sha256": "150810ca679e9c753c5d5a016b921e3f4680d6c6ee4d24fa3284f36478a9358b",
+   "status": "held"
   },
   "S100G8P1": {
    "code": "6753",
@@ -1846,7 +2521,9 @@
    "filing_date": "2019-06-26",
    "parent_doc_id": "S100AHRG",
    "period_end": null,
-   "status": "wanted"
+   "rows": 828,
+   "sha256": "edf72ddde9fefb566ff4121b15c79b3e26eb8af4be26c33d0b9c4260e515956c",
+   "status": "held"
   },
   "S100G9DS": {
    "code": "4502",
@@ -1858,7 +2535,9 @@
    "filing_date": "2019-06-27",
    "parent_doc_id": null,
    "period_end": "2019-03-31",
-   "status": "wanted"
+   "rows": 840,
+   "sha256": "6c461faff64b12cf2efb6eaa435c8b8bdb0c143ff93902495fec0745c7f17253",
+   "status": "held"
   },
   "S100GA5Q": {
    "code": "9432",
@@ -1870,7 +2549,9 @@
    "filing_date": "2019-06-26",
    "parent_doc_id": null,
    "period_end": "2019-03-31",
-   "status": "wanted"
+   "rows": 858,
+   "sha256": "37ba5b61a52b1518084900e7a9497fe25b973e6d8137af959ea6ada2ab8d29b3",
+   "status": "held"
   },
   "S100GAM1": {
    "code": "9005",
@@ -1882,7 +2563,9 @@
    "filing_date": "2019-06-27",
    "parent_doc_id": null,
    "period_end": "2019-03-31",
-   "status": "wanted"
+   "rows": 871,
+   "sha256": "79df1bb0b9183ab58b7bf32267d01e52829a214e25626b6c82a063c1a5b5cb2a",
+   "status": "held"
   },
   "S100GASS": {
    "code": "6857",
@@ -1894,7 +2577,9 @@
    "filing_date": "2019-06-27",
    "parent_doc_id": null,
    "period_end": "2019-03-31",
-   "status": "wanted"
+   "rows": 699,
+   "sha256": "755489a1fb894321786f549e9928920f0b60f2c5376ae8e1542a03a7e3877554",
+   "status": "held"
   },
   "S100GB62": {
    "code": "7201",
@@ -1906,7 +2591,9 @@
    "filing_date": "2019-06-27",
    "parent_doc_id": null,
    "period_end": "2019-03-31",
-   "status": "wanted"
+   "rows": 828,
+   "sha256": "36cc358b56fdbe37f84d9198da14ad7428b3cd5c91d728b31dc953006d720c12",
+   "status": "held"
   },
   "S100GCGZ": {
    "code": "3774",
@@ -1918,7 +2605,9 @@
    "filing_date": "2019-06-28",
    "parent_doc_id": null,
    "period_end": "2019-03-31",
-   "status": "wanted"
+   "rows": 954,
+   "sha256": "ed77846812e2b27357dd098de35a9ceccfa8267d61897e65e3df433e324b990d",
+   "status": "held"
   },
   "S100GCK6": {
    "code": "6752",
@@ -1930,7 +2619,9 @@
    "filing_date": "2019-06-28",
    "parent_doc_id": null,
    "period_end": "2019-03-31",
-   "status": "wanted"
+   "rows": 805,
+   "sha256": "35175a3a05007d7b91b2ff9843c3054ccb5dbd39ba86892dec67f590509a071d",
+   "status": "held"
   },
   "S100GDBK": {
    "code": "7269",
@@ -1942,7 +2633,37 @@
    "filing_date": "2019-06-28",
    "parent_doc_id": null,
    "period_end": "2019-03-31",
-   "status": "wanted"
+   "rows": 830,
+   "sha256": "2b9fe5525ab92187bee1bf5433e100992bc5cfe7ee68b6d6af6f3558b8a5fd16",
+   "status": "held"
+  },
+  "S100GFD0": {
+   "code": "8058",
+   "description": "訂正有価証券報告書",
+   "doc_id": "S100GFD0",
+   "doc_type": "130",
+   "edinet_code": "E02529",
+   "filer_name": "三菱商事株式会社",
+   "filing_date": "2019-07-05",
+   "parent_doc_id": "S100G3H5",
+   "period_end": null,
+   "rows": 837,
+   "sha256": "e3499c2fe186ed4797f8cddd8f79a678ceebaf138abb44a531949d6825fe760a",
+   "status": "held"
+  },
+  "S100IHJG": {
+   "code": "4755",
+   "description": "訂正有価証券報告書－第23期(平成31年1月1日－令和1年12月31日)",
+   "doc_id": "S100IHJG",
+   "doc_type": "130",
+   "edinet_code": "E05080",
+   "filer_name": "楽天株式会社",
+   "filing_date": "2020-05-13",
+   "parent_doc_id": "S100IAD1",
+   "period_end": null,
+   "rows": 855,
+   "sha256": "3b584f356918737fb9f6a17c307c3750071a5febead5a2e5ba5147c2efe90d07",
+   "status": "held"
   },
   "S100ILF5": {
    "code": "9843",
@@ -1954,7 +2675,9 @@
    "filing_date": "2020-05-15",
    "parent_doc_id": null,
    "period_end": "2020-02-20",
-   "status": "wanted"
+   "rows": 805,
+   "sha256": "b3fd6bf8960045cea3e46214cd92ed833e7392908e9ac5af49ad6e9013ae4fb1",
+   "status": "held"
   },
   "S100IMVM": {
    "code": "8233",
@@ -1966,7 +2689,9 @@
    "filing_date": "2020-05-21",
    "parent_doc_id": null,
    "period_end": "2020-02-29",
-   "status": "wanted"
+   "rows": 857,
+   "sha256": "68e280784a436d3064f09760f163e365b00b07e9aa639cea2da9e83a2d57be0c",
+   "status": "held"
   },
   "S100INDK": {
    "code": "8267",
@@ -1978,7 +2703,9 @@
    "filing_date": "2020-05-25",
    "parent_doc_id": null,
    "period_end": "2020-02-29",
-   "status": "wanted"
+   "rows": 832,
+   "sha256": "57898d16f60a2c4ba02b96485144cdbbcf55e86c4e76800b2150b06d54047df2",
+   "status": "held"
   },
   "S100INXY": {
    "code": "7453",
@@ -1990,7 +2717,9 @@
    "filing_date": "2020-05-28",
    "parent_doc_id": null,
    "period_end": "2020-02-29",
-   "status": "wanted"
+   "rows": 853,
+   "sha256": "c52e60e6709b2bff4f54991131f00a03ab308e5de96eda2406cd18c031bdf1a0",
+   "status": "held"
   },
   "S100IOC8": {
    "code": "3382",
@@ -2002,7 +2731,9 @@
    "filing_date": "2020-05-28",
    "parent_doc_id": null,
    "period_end": "2020-02-29",
-   "status": "wanted"
+   "rows": 878,
+   "sha256": "2dc9b310fd583e1c1e529880d18780866f5fa518e1a3e9be650d20544e77d46b",
+   "status": "held"
   },
   "S100IP1O": {
    "code": "3086",
@@ -2014,7 +2745,9 @@
    "filing_date": "2020-05-29",
    "parent_doc_id": null,
    "period_end": "2020-02-29",
-   "status": "wanted"
+   "rows": 798,
+   "sha256": "6f1f09e4611fcef3d6bc5282df96853ae06de53d1b7b563ae91ab5266441786b",
+   "status": "held"
   },
   "S100IQVA": {
    "code": "3099",
@@ -2026,7 +2759,9 @@
    "filing_date": "2020-06-15",
    "parent_doc_id": null,
    "period_end": "2020-03-31",
-   "status": "wanted"
+   "rows": 743,
+   "sha256": "09e6386750444327b2a1125fd2481e5ff04c5ff08d983c4b3f718bef1a6939c7",
+   "status": "held"
   },
   "S100IRFY": {
    "code": "9436",
@@ -2038,7 +2773,9 @@
    "filing_date": "2020-06-11",
    "parent_doc_id": null,
    "period_end": "2020-03-31",
-   "status": "wanted"
+   "rows": 847,
+   "sha256": "e36267cf275709f68b53962d16927d7dc0281994a6a7779ae726e7f63311635d",
+   "status": "held"
   },
   "S100IRKC": {
    "code": "4568",
@@ -2050,7 +2787,9 @@
    "filing_date": "2020-06-15",
    "parent_doc_id": null,
    "period_end": "2020-03-31",
-   "status": "wanted"
+   "rows": 798,
+   "sha256": "0c108d5f86180414541a518540a3d31f37043de0a2df69dc34a1d42544ccea75",
+   "status": "held"
   },
   "S100IS9D": {
    "code": "7261",
@@ -2062,7 +2801,9 @@
    "filing_date": "2020-06-25",
    "parent_doc_id": null,
    "period_end": "2020-03-31",
-   "status": "wanted"
+   "rows": 787,
+   "sha256": "18d0c22440ba8dd6f461d73e3841dca7ffbce5f5d469689ec4602b0bde2f26f3",
+   "status": "held"
   },
   "S100ISK7": {
    "code": "8058",
@@ -2074,7 +2815,9 @@
    "filing_date": "2020-06-19",
    "parent_doc_id": null,
    "period_end": "2020-03-31",
-   "status": "wanted"
+   "rows": 823,
+   "sha256": "3340415a3a964b616565c730b61dc4e6246c76fed83853684948011375b77d81",
+   "status": "held"
   },
   "S100ISNN": {
    "code": "2768",
@@ -2086,7 +2829,9 @@
    "filing_date": "2020-06-18",
    "parent_doc_id": null,
    "period_end": "2020-03-31",
-   "status": "wanted"
+   "rows": 840,
+   "sha256": "2f5f95d5ca3441157afa7f7fa2cfe29ffe3e17f1d5e036d990c6c0dbbe0bc6ac",
+   "status": "held"
   },
   "S100ISXY": {
    "code": "4503",
@@ -2098,7 +2843,9 @@
    "filing_date": "2020-06-18",
    "parent_doc_id": null,
    "period_end": "2020-03-31",
-   "status": "wanted"
+   "rows": 694,
+   "sha256": "3b9ab18408f71a0269cb1c2431b1437733d971d5760c4afeb09ba071da87fb93",
+   "status": "held"
   },
   "S100IT05": {
    "code": "6503",
@@ -2110,7 +2857,9 @@
    "filing_date": "2020-06-26",
    "parent_doc_id": null,
    "period_end": "2020-03-31",
-   "status": "wanted"
+   "rows": 723,
+   "sha256": "8c2ddbd118b0d6ad67804e965b5d0bb1b2c72a8860b501c2c020dbd96131da46",
+   "status": "held"
   },
   "S100IT4C": {
    "code": "9142",
@@ -2122,7 +2871,9 @@
    "filing_date": "2020-06-24",
    "parent_doc_id": null,
    "period_end": "2020-03-31",
-   "status": "wanted"
+   "rows": 760,
+   "sha256": "fcc65be25da75a2ad62574cc0523d85eaf3dcb782a67b243e7cad190d52637b0",
+   "status": "held"
   },
   "S100IT9V": {
    "code": "7267",
@@ -2134,7 +2885,9 @@
    "filing_date": "2020-06-19",
    "parent_doc_id": null,
    "period_end": "2020-03-31",
-   "status": "wanted"
+   "rows": 798,
+   "sha256": "bc065744d7b9c9e068905aaab7e0987598df10de5a97fb2bdb265a022bc2d3a5",
+   "status": "held"
   },
   "S100ITAR": {
    "code": "9433",
@@ -2146,7 +2899,9 @@
    "filing_date": "2020-06-18",
    "parent_doc_id": null,
    "period_end": "2020-03-31",
-   "status": "wanted"
+   "rows": 983,
+   "sha256": "011560896701fe308ebe57f768c80b4764d1d73e9cac739c4f04cc210058aa73",
+   "status": "held"
   },
   "S100ITHC": {
    "code": "8031",
@@ -2158,7 +2913,9 @@
    "filing_date": "2020-06-19",
    "parent_doc_id": null,
    "period_end": "2020-03-31",
-   "status": "wanted"
+   "rows": 773,
+   "sha256": "dfb3a7be87ce38fe4e757cea34ed518897c468415a2b4c8e5b62937a982e2549",
+   "status": "held"
   },
   "S100ITQK": {
    "code": "6857",
@@ -2170,7 +2927,9 @@
    "filing_date": "2020-06-26",
    "parent_doc_id": null,
    "period_end": "2020-03-31",
-   "status": "wanted"
+   "rows": 666,
+   "sha256": "cdcad7c0f850de71755888be4579457b1433eab84180fc73c093c9aa6d303382",
+   "status": "held"
   },
   "S100ITS8": {
    "code": "8001",
@@ -2182,7 +2941,9 @@
    "filing_date": "2020-06-19",
    "parent_doc_id": null,
    "period_end": "2020-03-31",
-   "status": "wanted"
+   "rows": 832,
+   "sha256": "f5e5a06fbdce1196b71e0a604ce2d10bd2f126c763b575ab7507ce22ec0e98a2",
+   "status": "held"
   },
   "S100ITSP": {
    "code": "4523",
@@ -2194,7 +2955,9 @@
    "filing_date": "2020-06-19",
    "parent_doc_id": null,
    "period_end": "2020-03-31",
-   "status": "wanted"
+   "rows": 772,
+   "sha256": "4200fc91066f32df4b65a5324f7e1010aa80111f56f921ea4dcf3d11f8f3d9b7",
+   "status": "held"
   },
   "S100ITTJ": {
    "code": "7202",
@@ -2206,7 +2969,9 @@
    "filing_date": "2020-06-19",
    "parent_doc_id": "S100G7N6",
    "period_end": null,
-   "status": "wanted"
+   "rows": 858,
+   "sha256": "dd7e5ab2d515e6831fe60645e1c80ead1bd0420808905bf7648ba5943f71b128",
+   "status": "held"
   },
   "S100ITU0": {
    "code": "7202",
@@ -2218,7 +2983,9 @@
    "filing_date": "2020-06-19",
    "parent_doc_id": "S100DGFT",
    "period_end": null,
-   "status": "wanted"
+   "rows": 831,
+   "sha256": "95a29246d86bd36ddaaf67feb143b80a086135dd60221ce1ad7b226ed41fb80f",
+   "status": "held"
   },
   "S100ITU7": {
    "code": "7202",
@@ -2230,7 +2997,9 @@
    "filing_date": "2020-06-19",
    "parent_doc_id": "S100AO6K",
    "period_end": null,
-   "status": "wanted"
+   "rows": 835,
+   "sha256": "c51a51a93327458de102e61a23050f5f518cdf7b540cf3a9ab08b17b08e2930d",
+   "status": "held"
   },
   "S100ITZM": {
    "code": "8053",
@@ -2242,7 +3011,9 @@
    "filing_date": "2020-06-19",
    "parent_doc_id": null,
    "period_end": "2020-03-31",
-   "status": "wanted"
+   "rows": 811,
+   "sha256": "73dc36613af560ef0697711d7e1837fb9cbcc3cb713d8f63e12ac7d52e426f8b",
+   "status": "held"
   },
   "S100IU0U": {
    "code": "8002",
@@ -2254,7 +3025,9 @@
    "filing_date": "2020-06-19",
    "parent_doc_id": null,
    "period_end": "2020-03-31",
-   "status": "wanted"
+   "rows": 755,
+   "sha256": "64e8396228996a10a1d5290bfbf0bcb53bf769d71648d92b53216edad274a65a",
+   "status": "held"
   },
   "S100IUNR": {
    "code": "7203",
@@ -2266,7 +3039,9 @@
    "filing_date": "2020-06-24",
    "parent_doc_id": null,
    "period_end": "2020-03-31",
-   "status": "wanted"
+   "rows": 396,
+   "sha256": "60df403fcd1ec8fda7e51b87fb5d4925dbfdff93aab223c66c64eedc76c75c78",
+   "status": "held"
   },
   "S100IUTK": {
    "code": "9021",
@@ -2278,7 +3053,9 @@
    "filing_date": "2020-06-24",
    "parent_doc_id": null,
    "period_end": "2020-03-31",
-   "status": "wanted"
+   "rows": 841,
+   "sha256": "f767e583019bed495b1dd6ee43b25a64e9b7e61804d11c9afd1c94558f36cf69",
+   "status": "held"
   },
   "S100IUW5": {
    "code": "4502",
@@ -2290,7 +3067,9 @@
    "filing_date": "2020-06-24",
    "parent_doc_id": null,
    "period_end": "2020-03-31",
-   "status": "wanted"
+   "rows": 834,
+   "sha256": "1e44113dd0ecc52f32b10b62bfcd8fd7e3e8b96322d9efd8bc651d29a36aea49",
+   "status": "held"
   },
   "S100IVAP": {
    "code": "8015",
@@ -2302,7 +3081,9 @@
    "filing_date": "2020-06-23",
    "parent_doc_id": null,
    "period_end": "2020-03-31",
-   "status": "wanted"
+   "rows": 852,
+   "sha256": "185c8431c536d3d0dedc17130c95d2ef38f911026842845ad13da3d1c9129879",
+   "status": "held"
   },
   "S100IVC3": {
    "code": "6702",
@@ -2314,7 +3095,9 @@
    "filing_date": "2020-06-22",
    "parent_doc_id": null,
    "period_end": "2020-03-31",
-   "status": "wanted"
+   "rows": 764,
+   "sha256": "6a1ceded521ec2f4fe0421cc368225c60ab68fbcad234d2644f3bdfcf7005d87",
+   "status": "held"
   },
   "S100IVX0": {
    "code": "8035",
@@ -2326,7 +3109,9 @@
    "filing_date": "2020-06-23",
    "parent_doc_id": null,
    "period_end": "2020-03-31",
-   "status": "wanted"
+   "rows": 680,
+   "sha256": "37eec7f35bd7b722bd8cd3de250a28e3f62045205261951346c19b1733da5455",
+   "status": "held"
   },
   "S100IW1D": {
    "code": "9022",
@@ -2338,7 +3123,9 @@
    "filing_date": "2020-06-23",
    "parent_doc_id": null,
    "period_end": "2020-03-31",
-   "status": "wanted"
+   "rows": 777,
+   "sha256": "47b7cc1b29c85233185e2cde6f815ac71c5072d23b01e59205a6d6778629b616",
+   "status": "held"
   },
   "S100IW9J": {
    "code": "6146",
@@ -2350,7 +3137,9 @@
    "filing_date": "2020-06-26",
    "parent_doc_id": null,
    "period_end": "2020-03-31",
-   "status": "wanted"
+   "rows": 719,
+   "sha256": "26347a9488e4a57b7de0675736384dd8b7311f362319aaa3399dc1847ff5f389",
+   "status": "held"
   },
   "S100IWBK": {
    "code": "7735",
@@ -2362,7 +3151,9 @@
    "filing_date": "2020-06-25",
    "parent_doc_id": null,
    "period_end": "2020-03-31",
-   "status": "wanted"
+   "rows": 781,
+   "sha256": "b97c09d381256d407772c74262f68fb6464b1d7375e774bd976198ecf8b10aa5",
+   "status": "held"
   },
   "S100IWJW": {
    "code": "9020",
@@ -2374,7 +3165,9 @@
    "filing_date": "2020-06-23",
    "parent_doc_id": null,
    "period_end": "2020-03-31",
-   "status": "wanted"
+   "rows": 861,
+   "sha256": "83fb9f5684ad6c59386e5fce126532242f072bd668df7c7c638e34c2ac7e329c",
+   "status": "held"
   },
   "S100IWST": {
    "code": "7270",
@@ -2386,7 +3179,9 @@
    "filing_date": "2020-06-24",
    "parent_doc_id": null,
    "period_end": "2020-03-31",
-   "status": "wanted"
+   "rows": 863,
+   "sha256": "ec03cd0c438cebe962d5c8703c50d209c708ee3ceb181ac34453a0db1675fba8",
+   "status": "held"
   },
   "S100IWZG": {
    "code": "9434",
@@ -2398,7 +3193,9 @@
    "filing_date": "2020-06-25",
    "parent_doc_id": null,
    "period_end": "2020-03-31",
-   "status": "wanted"
+   "rows": 929,
+   "sha256": "c6423615986bb9aeba452e3e6f1c619b9805de7421bbf70ce004f0a65f58356a",
+   "status": "held"
   },
   "S100IXSG": {
    "code": "9005",
@@ -2410,7 +3207,9 @@
    "filing_date": "2020-06-26",
    "parent_doc_id": null,
    "period_end": "2020-03-31",
-   "status": "wanted"
+   "rows": 842,
+   "sha256": "6a2192a53a5ed30122d84d609968d775a54f1c1ba0b1e52e90155f69d2d63f96",
+   "status": "held"
   },
   "S100IXT2": {
    "code": "6701",
@@ -2422,7 +3221,9 @@
    "filing_date": "2020-06-24",
    "parent_doc_id": null,
    "period_end": "2020-03-31",
-   "status": "wanted"
+   "rows": 890,
+   "sha256": "d8fd77c976d895c8e96339c2d4972404bdd5c199ec2d4c462328506cdc8b9031",
+   "status": "held"
   },
   "S100IXUZ": {
    "code": "4507",
@@ -2434,7 +3235,9 @@
    "filing_date": "2020-06-24",
    "parent_doc_id": null,
    "period_end": "2020-03-31",
-   "status": "wanted"
+   "rows": 802,
+   "sha256": "f5fd63548457009b34a9ff95e3237fb87a3b62d9c0548d7336b5a52a3b881d02",
+   "status": "held"
   },
   "S100IY94": {
    "code": "9432",
@@ -2446,7 +3249,9 @@
    "filing_date": "2020-06-24",
    "parent_doc_id": null,
    "period_end": "2020-03-31",
-   "status": "wanted"
+   "rows": 822,
+   "sha256": "fe921e5ae9cd934c277075349abe6fca46a415680925ea225617672a282d57d2",
+   "status": "held"
   },
   "S100IZ9B": {
    "code": "6752",
@@ -2458,7 +3263,9 @@
    "filing_date": "2020-06-26",
    "parent_doc_id": null,
    "period_end": "2020-03-31",
-   "status": "wanted"
+   "rows": 783,
+   "sha256": "2e1d440620ca6e99f3b5cfffd7b926549445c5f6f0933cfbceffb262974f2741",
+   "status": "held"
   },
   "S100J04Y": {
    "code": "7269",
@@ -2470,7 +3277,9 @@
    "filing_date": "2020-06-26",
    "parent_doc_id": null,
    "period_end": "2020-03-31",
-   "status": "wanted"
+   "rows": 807,
+   "sha256": "32feca5e13a9a5d43bcc2d07afb088f30f04768b835b262bca0fa6d7b47cbf8c",
+   "status": "held"
   },
   "S100J0NG": {
    "code": "7211",
@@ -2482,7 +3291,9 @@
    "filing_date": "2020-06-25",
    "parent_doc_id": null,
    "period_end": "2020-03-31",
-   "status": "wanted"
+   "rows": 763,
+   "sha256": "d47c192f1c0a5a85a9b20f841f311669cb0349ed39fbd1e05fd0cfe5ef99ef37",
+   "status": "held"
   },
   "S100J1ER": {
    "code": "6758",
@@ -2494,7 +3305,9 @@
    "filing_date": "2020-06-26",
    "parent_doc_id": null,
    "period_end": "2020-03-31",
-   "status": "wanted"
+   "rows": 460,
+   "sha256": "e2eb2bf59ab7375d6ac38307b0f0281218a7c83d9a5245c1dbcba190dbe36624",
+   "status": "held"
   },
   "S100J1TN": {
    "code": "4568",
@@ -2506,7 +3319,9 @@
    "filing_date": "2020-06-26",
    "parent_doc_id": "S100IRKC",
    "period_end": null,
-   "status": "wanted"
+   "rows": 798,
+   "sha256": "7d725e39deab44ebf964a36013e319c4ad51f0eb1d4b7e146a75a14ff1847210",
+   "status": "held"
   },
   "S100J250": {
    "code": "9042",
@@ -2518,7 +3333,9 @@
    "filing_date": "2020-06-30",
    "parent_doc_id": null,
    "period_end": "2020-03-31",
-   "status": "wanted"
+   "rows": 677,
+   "sha256": "04ec33b299a8501f0405a787bcd51b3980bc01a71f7bc56fc45bd2e3aa65470e",
+   "status": "held"
   },
   "S100J2IP": {
    "code": "7202",
@@ -2530,7 +3347,9 @@
    "filing_date": "2020-06-29",
    "parent_doc_id": null,
    "period_end": "2020-03-31",
-   "status": "wanted"
+   "rows": 849,
+   "sha256": "29190061724e55d8f4f7d73033b3658f9e3001bed1a7db528bfdcfaab7de3857",
+   "status": "held"
   },
   "S100J2RN": {
    "code": "7729",
@@ -2542,7 +3361,9 @@
    "filing_date": "2020-06-29",
    "parent_doc_id": null,
    "period_end": "2020-03-31",
-   "status": "wanted"
+   "rows": 748,
+   "sha256": "37b757113969d63385d183d98ca503a6a3e988cfcbab2af1a2aeb10980893e06",
+   "status": "held"
   },
   "S100J3U1": {
    "code": "3774",
@@ -2554,7 +3375,9 @@
    "filing_date": "2020-06-30",
    "parent_doc_id": null,
    "period_end": "2020-03-31",
-   "status": "wanted"
+   "rows": 937,
+   "sha256": "4f04cdc9b48b26e6881e7139108273147d4f1ceb41da1c018d7f98356cea9ef2",
+   "status": "held"
   },
   "S100J4CM": {
    "code": "6753",
@@ -2566,7 +3389,51 @@
    "filing_date": "2020-06-30",
    "parent_doc_id": null,
    "period_end": "2020-03-31",
-   "status": "wanted"
+   "rows": 835,
+   "sha256": "943a5bcf9e412e58b56fcf9e7ea316c6163aa68f7fd0d2a134dc7cb27cbddbaf",
+   "status": "held"
+  },
+  "S100J6CF": {
+   "code": "7201",
+   "description": "有価証券報告書－第121期(平成31年4月1日－令和2年3月31日)",
+   "doc_id": "S100J6CF",
+   "doc_type": "120",
+   "edinet_code": "E02142",
+   "filer_name": "日産自動車株式会社",
+   "filing_date": "2020-07-06",
+   "parent_doc_id": null,
+   "period_end": "2020-03-31",
+   "rows": 815,
+   "sha256": "6e29286ae06b3e04ef2fca8d8c61fae70efc1b0038b44b5c429b3782e4c77948",
+   "status": "held"
+  },
+  "S100LBVH": {
+   "code": "9843",
+   "description": "有価証券報告書－第49期(令和2年2月21日－令和3年2月20日)",
+   "doc_id": "S100LBVH",
+   "doc_type": "120",
+   "edinet_code": "E03144",
+   "filer_name": "株式会社ニトリホールディングス",
+   "filing_date": "2021-05-14",
+   "parent_doc_id": null,
+   "period_end": "2021-02-20",
+   "rows": 800,
+   "sha256": "374b9b5044d8db8b475095128776afe378ca84b6fc9fc06665235637004dafda",
+   "status": "held"
+  },
+  "S100LC7L": {
+   "code": "2587",
+   "description": "訂正有価証券報告書－第12期(令和2年1月1日－令和2年12月31日)",
+   "doc_id": "S100LC7L",
+   "doc_type": "130",
+   "edinet_code": "E27622",
+   "filer_name": "サントリー食品インターナショナル株式会社",
+   "filing_date": "2021-05-14",
+   "parent_doc_id": "S100L2ED",
+   "period_end": null,
+   "rows": 774,
+   "sha256": "93ba6ddfb7d826906515faec4f75c31aaffb67a2c0856ea1bb094d4d40695104",
+   "status": "held"
   },
   "S100LDRR": {
    "code": "8267",
@@ -2578,7 +3445,9 @@
    "filing_date": "2021-05-27",
    "parent_doc_id": null,
    "period_end": "2021-02-28",
-   "status": "wanted"
+   "rows": 816,
+   "sha256": "a6a3272d0d9d8e98f8f5f2cfa371c1ba6dc47a83509839790135d9f833d08c84",
+   "status": "held"
   },
   "S100LEJ4": {
    "code": "8233",
@@ -2590,7 +3459,9 @@
    "filing_date": "2021-05-27",
    "parent_doc_id": null,
    "period_end": "2021-02-28",
-   "status": "wanted"
+   "rows": 883,
+   "sha256": "c6bf4dd2ffe42a19afab75dc9d0dd6537c7db892c3600b8ad9517dff8a8947f1",
+   "status": "held"
   },
   "S100LFF7": {
    "code": "3086",
@@ -2602,7 +3473,9 @@
    "filing_date": "2021-05-28",
    "parent_doc_id": null,
    "period_end": "2021-02-28",
-   "status": "wanted"
+   "rows": 778,
+   "sha256": "e62228045fd557dd0a32d95428ed53a18e255978be5138b5648610dd10db8ad2",
+   "status": "held"
   },
   "S100LFJN": {
    "code": "3382",
@@ -2614,7 +3487,9 @@
    "filing_date": "2021-05-28",
    "parent_doc_id": null,
    "period_end": "2021-02-28",
-   "status": "wanted"
+   "rows": 854,
+   "sha256": "ff3b3c61557221c4890f8ec1ee1f73ac3f895cb149bc593b8ab31d5f6ebfb4ab",
+   "status": "held"
   },
   "S100LHA9": {
    "code": "8058",
@@ -2626,7 +3501,9 @@
    "filing_date": "2021-06-25",
    "parent_doc_id": null,
    "period_end": "2021-03-31",
-   "status": "wanted"
+   "rows": 825,
+   "sha256": "f8bf6a0b5695d83e932a0ab4e69246b5c245d0320e4967dc1864bf40076e077c",
+   "status": "held"
   },
   "S100LIQN": {
    "code": "4503",
@@ -2638,7 +3515,9 @@
    "filing_date": "2021-06-18",
    "parent_doc_id": null,
    "period_end": "2021-03-31",
-   "status": "wanted"
+   "rows": 680,
+   "sha256": "4155876629d06c2b8879c141c59bb42284f9379149701770330a731c459a4562",
+   "status": "held"
   },
   "S100LIXH": {
    "code": "9020",
@@ -2650,7 +3529,9 @@
    "filing_date": "2021-06-22",
    "parent_doc_id": null,
    "period_end": "2021-03-31",
-   "status": "wanted"
+   "rows": 859,
+   "sha256": "854830a91779d6462431d532b1c9047f318093842f06563d907ec3661d14e2f3",
+   "status": "held"
   },
   "S100LJ5R": {
    "code": "8035",
@@ -2662,7 +3543,9 @@
    "filing_date": "2021-06-17",
    "parent_doc_id": null,
    "period_end": "2021-03-31",
-   "status": "wanted"
+   "rows": 678,
+   "sha256": "78b6e85c5d5d469521f9606f6c9c381136e68831f0e493e9e2941b01c2de7e17",
+   "status": "held"
   },
   "S100LJ65": {
    "code": "8015",
@@ -2674,7 +3557,9 @@
    "filing_date": "2021-06-24",
    "parent_doc_id": null,
    "period_end": "2021-03-31",
-   "status": "wanted"
+   "rows": 837,
+   "sha256": "46092efc4ca5d71dc2617fb0c6d4ea6c19fca0b0812b5ba48fd5f88c1dd2c4c9",
+   "status": "held"
   },
   "S100LJ8C": {
    "code": "9142",
@@ -2686,7 +3571,9 @@
    "filing_date": "2021-06-23",
    "parent_doc_id": null,
    "period_end": "2021-03-31",
-   "status": "wanted"
+   "rows": 782,
+   "sha256": "e76ab89abdfb228505d9f0cf7618913d890dd8db22fbbb3dd1e633ae9e3c5e0c",
+   "status": "held"
   },
   "S100LJHO": {
    "code": "9042",
@@ -2698,7 +3585,9 @@
    "filing_date": "2021-06-17",
    "parent_doc_id": null,
    "period_end": "2021-03-31",
-   "status": "wanted"
+   "rows": 685,
+   "sha256": "6510f1c8afa0a5d592415a7700d7c068515383731d84c38dae0fafec36584f38",
+   "status": "held"
   },
   "S100LJM7": {
    "code": "9436",
@@ -2710,7 +3599,9 @@
    "filing_date": "2021-06-17",
    "parent_doc_id": null,
    "period_end": "2021-03-31",
-   "status": "wanted"
+   "rows": 861,
+   "sha256": "55ad8180de947f92764609b6bf343c08bc7b8053275303c0250dc0e5f425786b",
+   "status": "held"
   },
   "S100LJNH": {
    "code": "2768",
@@ -2722,7 +3613,9 @@
    "filing_date": "2021-06-18",
    "parent_doc_id": null,
    "period_end": "2021-03-31",
-   "status": "wanted"
+   "rows": 842,
+   "sha256": "b43bf45950d83e7e3e433b96117d5bbe150ac2dff98540cfc29c06bd9a3c2995",
+   "status": "held"
   },
   "S100LJUR": {
    "code": "8031",
@@ -2734,7 +3627,9 @@
    "filing_date": "2021-06-18",
    "parent_doc_id": null,
    "period_end": "2021-03-31",
-   "status": "wanted"
+   "rows": 767,
+   "sha256": "72dea01706272dbe3b045fa930dbbf76db09b7755163a11e7da94b24ce5025e3",
+   "status": "held"
   },
   "S100LJW1": {
    "code": "8053",
@@ -2746,7 +3641,9 @@
    "filing_date": "2021-06-18",
    "parent_doc_id": null,
    "period_end": "2021-03-31",
-   "status": "wanted"
+   "rows": 811,
+   "sha256": "e05e2c6b199026f9b790ef14c8f8ae40c1d01bd4b6b3062d08360ff6873e6904",
+   "status": "held"
   },
   "S100LJXI": {
    "code": "8001",
@@ -2758,7 +3655,9 @@
    "filing_date": "2021-06-18",
    "parent_doc_id": null,
    "period_end": "2021-03-31",
-   "status": "wanted"
+   "rows": 832,
+   "sha256": "e103c8148739bec98e03bb588d4f8194106f51b626af94a2171b110b9d15dc1a",
+   "status": "held"
   },
   "S100LJYJ": {
    "code": "8053",
@@ -2770,7 +3669,9 @@
    "filing_date": "2021-06-18",
    "parent_doc_id": "S100ITZM",
    "period_end": null,
-   "status": "wanted"
+   "rows": 811,
+   "sha256": "14bc9807a632dd0aaf83f5e4dbeb9ab042ef41243a535aa1c5cf5de8366e0424",
+   "status": "held"
   },
   "S100LJZA": {
    "code": "8053",
@@ -2782,7 +3683,9 @@
    "filing_date": "2021-06-18",
    "parent_doc_id": "S100G2LA",
    "period_end": null,
-   "status": "wanted"
+   "rows": 827,
+   "sha256": "311b44aeb3241cc85ac86dcb1dfb1b787c739a60522c63c045a67f3f5f16ad47",
+   "status": "held"
   },
   "S100LKNM": {
    "code": "4523",
@@ -2794,7 +3697,9 @@
    "filing_date": "2021-06-18",
    "parent_doc_id": null,
    "period_end": "2021-03-31",
-   "status": "wanted"
+   "rows": 746,
+   "sha256": "5d7146b79c903b4bf437e1a34e0c3dcd2d1ff46ebf7964c57611e5652ff581fd",
+   "status": "held"
   },
   "S100LKS9": {
    "code": "4568",
@@ -2806,7 +3711,9 @@
    "filing_date": "2021-06-21",
    "parent_doc_id": null,
    "period_end": "2021-03-31",
-   "status": "wanted"
+   "rows": 786,
+   "sha256": "7e912944f2c4422b0b449a30920a39cb6ccb1598d301fe6e81e8c949263000bb",
+   "status": "held"
   },
   "S100LLHV": {
    "code": "6701",
@@ -2818,7 +3725,9 @@
    "filing_date": "2021-06-22",
    "parent_doc_id": null,
    "period_end": "2021-03-31",
-   "status": "wanted"
+   "rows": 870,
+   "sha256": "d7d5b6c239117529a5180e53a0b5563d4927a9239f69a778bd25182aff92ba36",
+   "status": "held"
   },
   "S100LLKR": {
    "code": "7729",
@@ -2830,7 +3739,9 @@
    "filing_date": "2021-06-22",
    "parent_doc_id": null,
    "period_end": "2021-03-31",
-   "status": "wanted"
+   "rows": 757,
+   "sha256": "636dbcfb2f144f26eed007de4f932ae16559c089cb110d7f1867c955d88af633",
+   "status": "held"
   },
   "S100LLOH": {
    "code": "7735",
@@ -2842,7 +3753,9 @@
    "filing_date": "2021-06-25",
    "parent_doc_id": null,
    "period_end": "2021-03-31",
-   "status": "wanted"
+   "rows": 761,
+   "sha256": "810554d0afa88e2708fede8347e24f5ba69e06225f86700a3c9ab8a6d2500e90",
+   "status": "held"
   },
   "S100LLW5": {
    "code": "7267",
@@ -2854,7 +3767,9 @@
    "filing_date": "2021-06-23",
    "parent_doc_id": null,
    "period_end": "2021-03-31",
-   "status": "wanted"
+   "rows": 808,
+   "sha256": "f261a46e9e0b91076275d5346d3d88181e3b550e5b2de7ecaa664b7194771baa",
+   "status": "held"
   },
   "S100LM10": {
    "code": "7261",
@@ -2866,7 +3781,9 @@
    "filing_date": "2021-06-25",
    "parent_doc_id": null,
    "period_end": "2021-03-31",
-   "status": "wanted"
+   "rows": 787,
+   "sha256": "c3a38be78a1a0ce92d03b7605298373c1b30f7dcce731efd56ad7a864dd45d06",
+   "status": "held"
   },
   "S100LM4N": {
    "code": "6758",
@@ -2878,7 +3795,9 @@
    "filing_date": "2021-06-22",
    "parent_doc_id": null,
    "period_end": "2021-03-31",
-   "status": "wanted"
+   "rows": 456,
+   "sha256": "33e6d31846a28a5f5ce2270f6ad6e0defcd210c61c6b626a918c0169cef60817",
+   "status": "held"
   },
   "S100LMCH": {
    "code": "9022",
@@ -2890,7 +3809,9 @@
    "filing_date": "2021-06-23",
    "parent_doc_id": null,
    "period_end": "2021-03-31",
-   "status": "wanted"
+   "rows": 789,
+   "sha256": "332eae8fb0ed384c7332c42c3f8fb7939eaec0b272ea4f82a5c3e76667e08283",
+   "status": "held"
   },
   "S100LMHZ": {
    "code": "9434",
@@ -2902,7 +3823,9 @@
    "filing_date": "2021-06-23",
    "parent_doc_id": null,
    "period_end": "2021-03-31",
-   "status": "wanted"
+   "rows": 917,
+   "sha256": "93e6eadb14fdbf50d2b464d2e7c5d0f772f3cd3ed7950b3516992d5d5269c002",
+   "status": "held"
   },
   "S100LMPK": {
    "code": "7270",
@@ -2914,7 +3837,9 @@
    "filing_date": "2021-06-24",
    "parent_doc_id": null,
    "period_end": "2021-03-31",
-   "status": "wanted"
+   "rows": 851,
+   "sha256": "27ac22b74bbe58d84af0dfea90f27753cc05433181779e6db70180df938ef849",
+   "status": "held"
   },
   "S100LMYP": {
    "code": "4507",
@@ -2926,7 +3851,9 @@
    "filing_date": "2021-06-23",
    "parent_doc_id": null,
    "period_end": "2021-03-31",
-   "status": "wanted"
+   "rows": 787,
+   "sha256": "9b97b0138dbd7933ab89db3f8a682c85c631849dee1c1aa2a7bf26766190fec5",
+   "status": "held"
   },
   "S100LNII": {
    "code": "6501",
@@ -2938,7 +3865,9 @@
    "filing_date": "2021-06-23",
    "parent_doc_id": null,
    "period_end": "2021-03-31",
-   "status": "wanted"
+   "rows": 774,
+   "sha256": "aa1aad196d9517ec9c3b4aea9baf29500c03732a6c6ce3ecbe1afdc7a6cc142e",
+   "status": "held"
   },
   "S100LNJC": {
    "code": "9433",
@@ -2950,7 +3879,9 @@
    "filing_date": "2021-06-24",
    "parent_doc_id": null,
    "period_end": "2021-03-31",
-   "status": "wanted"
+   "rows": 984,
+   "sha256": "31cd5e5000e2625ea13b508a941bb9c76968688dac69b93b491e7591e07af113",
+   "status": "held"
   },
   "S100LO2J": {
    "code": "9021",
@@ -2962,7 +3893,9 @@
    "filing_date": "2021-06-24",
    "parent_doc_id": null,
    "period_end": "2021-03-31",
-   "status": "wanted"
+   "rows": 853,
+   "sha256": "30ac476949cdded6e4e08b7c4007aef774a86a9eafc8c206ca8570bedd7d8586",
+   "status": "held"
   },
   "S100LO6W": {
    "code": "7203",
@@ -2974,7 +3907,9 @@
    "filing_date": "2021-06-24",
    "parent_doc_id": null,
    "period_end": "2021-03-31",
-   "status": "wanted"
+   "rows": 729,
+   "sha256": "a6985917d1b30b8cb42129de2df989125dfa2b58386cd01302a9e54f4e3c9320",
+   "status": "held"
   },
   "S100LO78": {
    "code": "8002",
@@ -2986,7 +3921,9 @@
    "filing_date": "2021-06-24",
    "parent_doc_id": null,
    "period_end": "2021-03-31",
-   "status": "wanted"
+   "rows": 756,
+   "sha256": "127fee457875473635c02c94f318c962639e42bb2060791c00aa977192757231",
+   "status": "held"
   },
   "S100LOF7": {
    "code": "6857",
@@ -2998,7 +3935,9 @@
    "filing_date": "2021-06-24",
    "parent_doc_id": null,
    "period_end": "2021-03-31",
-   "status": "wanted"
+   "rows": 659,
+   "sha256": "f872fd3b329128dea3a57134d3252028a85b5d4a6b8a4953a6882845246e8196",
+   "status": "held"
   },
   "S100LP0P": {
    "code": "6504",
@@ -3010,7 +3949,9 @@
    "filing_date": "2021-06-25",
    "parent_doc_id": null,
    "period_end": "2021-03-31",
-   "status": "wanted"
+   "rows": 743,
+   "sha256": "c7d85be659b4d72b5af0a6ed2c41a51d14ac0ea994876ca367a7fd2e4779719f",
+   "status": "held"
   },
   "S100LP1N": {
    "code": "6752",
@@ -3022,7 +3963,9 @@
    "filing_date": "2021-06-25",
    "parent_doc_id": null,
    "period_end": "2021-03-31",
-   "status": "wanted"
+   "rows": 785,
+   "sha256": "017befc0ce7951237d252c5d84a30280deb7eebdffe1ea891b7cd46913df2731",
+   "status": "held"
   },
   "S100LPKQ": {
    "code": "7211",
@@ -3034,7 +3977,9 @@
    "filing_date": "2021-06-24",
    "parent_doc_id": "S100J0NG",
    "period_end": null,
-   "status": "wanted"
+   "rows": 763,
+   "sha256": "c653c8284ae30b65a95cdfd58ab1b94b85341da66b82fba5d3a9ad19b8b5563e",
+   "status": "held"
   },
   "S100LPLG": {
    "code": "6503",
@@ -3046,7 +3991,9 @@
    "filing_date": "2021-06-29",
    "parent_doc_id": null,
    "period_end": "2021-03-31",
-   "status": "wanted"
+   "rows": 727,
+   "sha256": "2a2cf853b71273c50e5370feefa5c3eac91406f6fbf423b831adfb5577d469e0",
+   "status": "held"
   },
   "S100LPLR": {
    "code": "7211",
@@ -3058,7 +4005,9 @@
    "filing_date": "2021-06-24",
    "parent_doc_id": null,
    "period_end": "2021-03-31",
-   "status": "wanted"
+   "rows": 781,
+   "sha256": "64d13a16e85bf8832281b48fd4b61808c09919c99e5287810c9ecb4932b46bd7",
+   "status": "held"
   },
   "S100LPRL": {
    "code": "7269",
@@ -3070,7 +4019,9 @@
    "filing_date": "2021-06-25",
    "parent_doc_id": null,
    "period_end": "2021-03-31",
-   "status": "wanted"
+   "rows": 794,
+   "sha256": "9687f976cbbe713857f29fce1beb0131b7326396cdcfd49fd2b9000bb38006cb",
+   "status": "held"
   },
   "S100LPZS": {
    "code": "7202",
@@ -3082,7 +4033,9 @@
    "filing_date": "2021-06-25",
    "parent_doc_id": null,
    "period_end": "2021-03-31",
-   "status": "wanted"
+   "rows": 834,
+   "sha256": "d0438d5ed2ee72e324bb36006255395a2baf5ddec3330507df31e20760ba3780",
+   "status": "held"
   },
   "S100LQ75": {
    "code": "9005",
@@ -3094,7 +4047,9 @@
    "filing_date": "2021-06-29",
    "parent_doc_id": null,
    "period_end": "2021-03-31",
-   "status": "wanted"
+   "rows": 821,
+   "sha256": "8cab2cfe36e5a64497c8c56891518968da42a5d76a0a5d0c9053063e5123c6c1",
+   "status": "held"
   },
   "S100LQKR": {
    "code": "6146",
@@ -3106,7 +4061,9 @@
    "filing_date": "2021-06-29",
    "parent_doc_id": null,
    "period_end": "2021-03-31",
-   "status": "wanted"
+   "rows": 703,
+   "sha256": "6636f0947bb092bc35fe084ad7516049b3b4ae4b91e71548b8ede0954f8df67d",
+   "status": "held"
   },
   "S100LQRQ": {
    "code": "3099",
@@ -3118,7 +4075,9 @@
    "filing_date": "2021-06-25",
    "parent_doc_id": null,
    "period_end": "2021-03-31",
-   "status": "wanted"
+   "rows": 757,
+   "sha256": "a7741e3c49ba166448398850f0c1d6d9c30ea1d819313d188f52941d239c9744",
+   "status": "held"
   },
   "S100LR0X": {
    "code": "2768",
@@ -3130,7 +4089,9 @@
    "filing_date": "2021-06-28",
    "parent_doc_id": "S100LJNH",
    "period_end": null,
-   "status": "wanted"
+   "rows": 842,
+   "sha256": "3d6d363db12aeef7c4a27996bd8e7bd2d9e2f0ece03a614c1473c33c6e716561",
+   "status": "held"
   },
   "S100LR7D": {
    "code": "4502",
@@ -3142,7 +4103,9 @@
    "filing_date": "2021-06-29",
    "parent_doc_id": null,
    "period_end": "2021-03-31",
-   "status": "wanted"
+   "rows": 824,
+   "sha256": "0de917265c7125f7f1719ac826dcf6a3b6f8256ed8c5b0e43b8938a8ad14d067",
+   "status": "held"
   },
   "S100LRAE": {
    "code": "9432",
@@ -3154,7 +4117,9 @@
    "filing_date": "2021-06-25",
    "parent_doc_id": null,
    "period_end": "2021-03-31",
-   "status": "wanted"
+   "rows": 820,
+   "sha256": "8fba2da42e840163f27b68057a041dd25be233acbabe0f7f97e16be15f8c8c51",
+   "status": "held"
   },
   "S100LT4R": {
    "code": "6702",
@@ -3166,7 +4131,9 @@
    "filing_date": "2021-06-28",
    "parent_doc_id": null,
    "period_end": "2021-03-31",
-   "status": "wanted"
+   "rows": 753,
+   "sha256": "458efed32d52b0285ddddd3d8ad59d6d00c8559eeb5cb08523e37931b7966aa4",
+   "status": "held"
   },
   "S100LU0G": {
    "code": "7201",
@@ -3178,7 +4145,9 @@
    "filing_date": "2021-06-29",
    "parent_doc_id": null,
    "period_end": "2021-03-31",
-   "status": "wanted"
+   "rows": 829,
+   "sha256": "19e2ba98465d7c44b2755017c77a136a3435d98041dea58ccf94b238ae8570ee",
+   "status": "held"
   },
   "S100LUYO": {
    "code": "3774",
@@ -3190,7 +4159,9 @@
    "filing_date": "2021-06-30",
    "parent_doc_id": null,
    "period_end": "2021-03-31",
-   "status": "wanted"
+   "rows": 920,
+   "sha256": "1039935ebafaf4f12b7ef27c76077bd501cc4b81cc52c5b42b5cd72ff4369ddb",
+   "status": "held"
   },
   "S100LV8Q": {
    "code": "6753",
@@ -3202,7 +4173,9 @@
    "filing_date": "2021-06-30",
    "parent_doc_id": null,
    "period_end": "2021-03-31",
-   "status": "wanted"
+   "rows": 806,
+   "sha256": "ae3e95c2690ce40ff4cb117dcb1f90c2653eacfad6823ad6fee65f380fb59aba",
+   "status": "held"
   },
   "S100LW1Z": {
    "code": "7270",
@@ -3214,7 +4187,65 @@
    "filing_date": "2021-07-02",
    "parent_doc_id": "S100LMPK",
    "period_end": null,
-   "status": "wanted"
+   "rows": 851,
+   "sha256": "f502d22d7f849b7b784b8db9c35e667ee8a36dea2736e3d85690fbf322be5baa",
+   "status": "held"
+  },
+  "S100LYKP": {
+   "code": "9434",
+   "description": "訂正有価証券報告書－第35期(令和2年4月1日－令和3年3月31日)",
+   "doc_id": "S100LYKP",
+   "doc_type": "130",
+   "edinet_code": "E04426",
+   "filer_name": "ソフトバンク株式会社",
+   "filing_date": "2021-07-09",
+   "parent_doc_id": "S100LMHZ",
+   "period_end": null,
+   "rows": 917,
+   "sha256": "785e0bba122a8894e583abc6027ec69ec3e67cbbc6d1691161979b451b09f6c9",
+   "status": "held"
+  },
+  "S100NZID": {
+   "code": "9142",
+   "description": "訂正有価証券報告書－第34期(令和2年4月1日－令和3年3月31日)",
+   "doc_id": "S100NZID",
+   "doc_type": "130",
+   "edinet_code": "E32679",
+   "filer_name": "九州旅客鉄道株式会社",
+   "filing_date": "2022-05-10",
+   "parent_doc_id": "S100LJ8C",
+   "period_end": null,
+   "rows": 782,
+   "sha256": "03472f8f428aeda97e26fb019b840356329d42102f90420e8eaa3addd4c9bae8",
+   "status": "held"
+  },
+  "S100NZWC": {
+   "code": "7272",
+   "description": "訂正有価証券報告書－第87期(令和3年1月1日－令和3年12月31日)",
+   "doc_id": "S100NZWC",
+   "doc_type": "130",
+   "edinet_code": "E02168",
+   "filer_name": "ヤマハ発動機株式会社",
+   "filing_date": "2022-05-13",
+   "parent_doc_id": "S100NPC9",
+   "period_end": null,
+   "rows": 773,
+   "sha256": "f7dd76177fa09b371be862a353890e4cb20a392c561c5aed46ad1e035ee34d03",
+   "status": "held"
+  },
+  "S100O061": {
+   "code": "4755",
+   "description": "訂正有価証券報告書－第25期(令和3年1月1日－令和3年12月31日)",
+   "doc_id": "S100O061",
+   "doc_type": "130",
+   "edinet_code": "E05080",
+   "filer_name": "楽天グループ株式会社",
+   "filing_date": "2022-05-13",
+   "parent_doc_id": "S100NQTZ",
+   "period_end": null,
+   "rows": 895,
+   "sha256": "2e2b1e88862d7ff8072e2aa9711e19d9760c90a79851567589f278b11f938842",
+   "status": "held"
   },
   "S100O35Q": {
    "code": "9843",
@@ -3226,7 +4257,9 @@
    "filing_date": "2022-05-20",
    "parent_doc_id": null,
    "period_end": "2022-02-20",
-   "status": "wanted"
+   "rows": 796,
+   "sha256": "eec79a2b09d32d1cbe89ded52f003b9161f32ac2dc4e4de735da325a947d699a",
+   "status": "held"
   },
   "S100O3HQ": {
    "code": "8267",
@@ -3238,7 +4271,9 @@
    "filing_date": "2022-05-26",
    "parent_doc_id": null,
    "period_end": "2022-02-28",
-   "status": "wanted"
+   "rows": 825,
+   "sha256": "843ef42515e50f336e00728fba95f4a3e58c39a4fbc52fc7cf663e4f41b18ff4",
+   "status": "held"
   },
   "S100O42J": {
    "code": "8233",
@@ -3250,7 +4285,9 @@
    "filing_date": "2022-05-26",
    "parent_doc_id": null,
    "period_end": "2022-02-28",
-   "status": "wanted"
+   "rows": 868,
+   "sha256": "6f69a549475e089a537a9f67b4a92d44d825e69fd950ee0b0758328901e647f0",
+   "status": "held"
   },
   "S100O4RC": {
    "code": "3382",
@@ -3262,7 +4299,9 @@
    "filing_date": "2022-05-27",
    "parent_doc_id": null,
    "period_end": "2022-02-28",
-   "status": "wanted"
+   "rows": 875,
+   "sha256": "f795b13d07fe5ffab6a367448c7eea5bd0d7c781ff23d8fbb05431fbeb0f6d8a",
+   "status": "held"
   },
   "S100O4WX": {
    "code": "3086",
@@ -3274,7 +4313,9 @@
    "filing_date": "2022-05-27",
    "parent_doc_id": null,
    "period_end": "2022-02-28",
-   "status": "wanted"
+   "rows": 775,
+   "sha256": "01f74b0a336e57479810b9162b605938950901c656d19abd3456e3701be77b8b",
+   "status": "held"
   },
   "S100O6U4": {
    "code": "2768",
@@ -3286,7 +4327,9 @@
    "filing_date": "2022-06-17",
    "parent_doc_id": null,
    "period_end": "2022-03-31",
-   "status": "wanted"
+   "rows": 840,
+   "sha256": "6cdf06ec64f70ff9dae1037dfeec7cbb3365d517726f8bf9daeb8b4525d25fa3",
+   "status": "held"
   },
   "S100O6ZR": {
    "code": "8058",
@@ -3298,7 +4341,9 @@
    "filing_date": "2022-06-24",
    "parent_doc_id": null,
    "period_end": "2022-03-31",
-   "status": "wanted"
+   "rows": 820,
+   "sha256": "b3323be9d3e31de6744b610bc74f8860f7b6e36a447e9db195eb08e0ef0ef40c",
+   "status": "held"
   },
   "S100O99F": {
    "code": "9042",
@@ -3310,7 +4355,9 @@
    "filing_date": "2022-06-16",
    "parent_doc_id": null,
    "period_end": "2022-03-31",
-   "status": "wanted"
+   "rows": 704,
+   "sha256": "f0dbb68fa64948fa2fd16e901b12cb7821bf95536982cec3c8773156aa5a235e",
+   "status": "held"
   },
   "S100O9AL": {
    "code": "9436",
@@ -3322,7 +4369,9 @@
    "filing_date": "2022-06-16",
    "parent_doc_id": null,
    "period_end": "2022-03-31",
-   "status": "wanted"
+   "rows": 880,
+   "sha256": "0fe42e4ce004adbb5bcb7665e3a2c03f7489ca5f1f80f96f339de3cb3a3fb263",
+   "status": "held"
   },
   "S100O9T7": {
    "code": "4503",
@@ -3334,7 +4383,9 @@
    "filing_date": "2022-06-20",
    "parent_doc_id": null,
    "period_end": "2022-03-31",
-   "status": "wanted"
+   "rows": 687,
+   "sha256": "0dc4e600185afbda26acaf1986498d757ce5283261938de4c9529947f1834892",
+   "status": "held"
   },
   "S100O9U7": {
    "code": "4523",
@@ -3346,7 +4397,9 @@
    "filing_date": "2022-06-17",
    "parent_doc_id": null,
    "period_end": "2022-03-31",
-   "status": "wanted"
+   "rows": 744,
+   "sha256": "2efbac7c283065fcc73bd1e743dda9ca19884aa5275d7de6c908e877757f5f03",
+   "status": "held"
   },
   "S100OA3X": {
    "code": "8035",
@@ -3358,7 +4411,9 @@
    "filing_date": "2022-06-21",
    "parent_doc_id": null,
    "period_end": "2022-03-31",
-   "status": "wanted"
+   "rows": 675,
+   "sha256": "e2d66b9a057b5d1c69a0659a77284aa2a1600e67de6d7ecf56f216264c09835b",
+   "status": "held"
   },
   "S100OA73": {
    "code": "7261",
@@ -3370,7 +4425,9 @@
    "filing_date": "2022-06-27",
    "parent_doc_id": null,
    "period_end": "2022-03-31",
-   "status": "wanted"
+   "rows": 785,
+   "sha256": "3d30527d9661ed68e6be120a21357ed753585ce9c1a2b7d8c4de2c8086ab0fcc",
+   "status": "held"
   },
   "S100OA8T": {
    "code": "9020",
@@ -3382,7 +4439,9 @@
    "filing_date": "2022-06-22",
    "parent_doc_id": null,
    "period_end": "2022-03-31",
-   "status": "wanted"
+   "rows": 885,
+   "sha256": "ffe92cea635a7416b731c26461cf0b18a914f19372f3443d9a2b0d2160731543",
+   "status": "held"
   },
   "S100OAPM": {
    "code": "6701",
@@ -3394,7 +4453,9 @@
    "filing_date": "2022-06-22",
    "parent_doc_id": null,
    "period_end": "2022-03-31",
-   "status": "wanted"
+   "rows": 845,
+   "sha256": "175b6dbbfa215b14db79278e0fdbfa1ab219d2489b2a80fe20d7edc4cb87a67d",
+   "status": "held"
   },
   "S100OB0T": {
    "code": "7729",
@@ -3406,7 +4467,9 @@
    "filing_date": "2022-06-21",
    "parent_doc_id": null,
    "period_end": "2022-03-31",
-   "status": "wanted"
+   "rows": 777,
+   "sha256": "828cd05035f2312a1a459b0a0c57586357206fa770b4def68e607489b9c4edfc",
+   "status": "held"
   },
   "S100OB34": {
    "code": "6501",
@@ -3418,7 +4481,9 @@
    "filing_date": "2022-06-22",
    "parent_doc_id": null,
    "period_end": "2022-03-31",
-   "status": "wanted"
+   "rows": 778,
+   "sha256": "7ea15879f9a8d2440c5abf4c230a0af4c999728cadcdb584110480aabd851694",
+   "status": "held"
   },
   "S100OB9K": {
    "code": "7270",
@@ -3430,7 +4495,9 @@
    "filing_date": "2022-06-23",
    "parent_doc_id": null,
    "period_end": "2022-03-31",
-   "status": "wanted"
+   "rows": 853,
+   "sha256": "0105059f39ee52ce53576178370bf2a8f7c111d0807b1d1c667801a9b02d3442",
+   "status": "held"
   },
   "S100OBDU": {
    "code": "8031",
@@ -3442,7 +4509,9 @@
    "filing_date": "2022-06-22",
    "parent_doc_id": null,
    "period_end": "2022-03-31",
-   "status": "wanted"
+   "rows": 776,
+   "sha256": "b15659c21bc7033076f74353fc5c89d4a8976e7a59e0ad090820b1bd8eb19396",
+   "status": "held"
   },
   "S100OBEJ": {
    "code": "7267",
@@ -3454,7 +4523,9 @@
    "filing_date": "2022-06-22",
    "parent_doc_id": null,
    "period_end": "2022-03-31",
-   "status": "wanted"
+   "rows": 807,
+   "sha256": "794e7d5e0305edcb482a297f39765319bc74c792d855ac6da8e30c181904ebef",
+   "status": "held"
   },
   "S100OBGP": {
    "code": "9142",
@@ -3466,7 +4537,9 @@
    "filing_date": "2022-06-23",
    "parent_doc_id": null,
    "period_end": "2022-03-31",
-   "status": "wanted"
+   "rows": 800,
+   "sha256": "c1629ee8c6739b338cf04962a28167ecda37eadfa60cfbeb5fe393c7ecb9b080",
+   "status": "held"
   },
   "S100OBQE": {
    "code": "4502",
@@ -3478,7 +4551,9 @@
    "filing_date": "2022-06-29",
    "parent_doc_id": null,
    "period_end": "2022-03-31",
-   "status": "wanted"
+   "rows": 814,
+   "sha256": "a3a013a76c0135303fac737d3f69f672000a7306ec74255845bfdb9dc0c0684e",
+   "status": "held"
   },
   "S100OC13": {
    "code": "7203",
@@ -3490,7 +4565,9 @@
    "filing_date": "2022-06-23",
    "parent_doc_id": null,
    "period_end": "2022-03-31",
-   "status": "wanted"
+   "rows": 731,
+   "sha256": "6b1b723ca48af70d40f43b0b8f2263b6b9341e45429c7400f4dcfdd33b2f5d83",
+   "status": "held"
   },
   "S100OC2F": {
    "code": "9022",
@@ -3502,7 +4579,9 @@
    "filing_date": "2022-06-23",
    "parent_doc_id": null,
    "period_end": "2022-03-31",
-   "status": "wanted"
+   "rows": 793,
+   "sha256": "bd56c1b675ecbbf8c66369582ac0730c4d05106acb54e3f5c03bfbd71c82bfc4",
+   "status": "held"
   },
   "S100OC94": {
    "code": "9433",
@@ -3514,7 +4593,9 @@
    "filing_date": "2022-06-23",
    "parent_doc_id": null,
    "period_end": "2022-03-31",
-   "status": "wanted"
+   "rows": 977,
+   "sha256": "4c82a0c4f17d92761947da812d15c0a3df75efc7e53efbf1b7706a93341da322",
+   "status": "held"
   },
   "S100OCWL": {
    "code": "7735",
@@ -3526,7 +4607,9 @@
    "filing_date": "2022-06-27",
    "parent_doc_id": null,
    "period_end": "2022-03-31",
-   "status": "wanted"
+   "rows": 774,
+   "sha256": "86510496d19b9de5a5d498662ef5da354c5bbdbd2b7c5ce35ed963a2498cfec6",
+   "status": "held"
   },
   "S100OCWZ": {
    "code": "6857",
@@ -3538,7 +4621,9 @@
    "filing_date": "2022-06-22",
    "parent_doc_id": null,
    "period_end": "2022-03-31",
-   "status": "wanted"
+   "rows": 687,
+   "sha256": "990945c6115634ba25977323219e080542cd26ef6f0b14636ad3a886e727000a",
+   "status": "held"
   },
   "S100OD03": {
    "code": "8001",
@@ -3550,7 +4635,9 @@
    "filing_date": "2022-06-24",
    "parent_doc_id": null,
    "period_end": "2022-03-31",
-   "status": "wanted"
+   "rows": 848,
+   "sha256": "0c0cc17f8b496321ff48ffa297a69d897389c69eee548b535652d05f97c2bf8e",
+   "status": "held"
   },
   "S100OD08": {
    "code": "8015",
@@ -3562,7 +4649,9 @@
    "filing_date": "2022-06-24",
    "parent_doc_id": null,
    "period_end": "2022-03-31",
-   "status": "wanted"
+   "rows": 819,
+   "sha256": "d1ba3b1efe64373ea6dd9457c8fd755b11a2341e26cf2278d2ef654c7c1962e7",
+   "status": "held"
   },
   "S100ODRB": {
    "code": "4568",
@@ -3574,7 +4663,9 @@
    "filing_date": "2022-06-27",
    "parent_doc_id": null,
    "period_end": "2022-03-31",
-   "status": "wanted"
+   "rows": 774,
+   "sha256": "a61ab8f25833c2d248f201f5a99f19a475886c1d8abe0ebb318bf77e50b6bf4b",
+   "status": "held"
   },
   "S100ODSS": {
    "code": "6752",
@@ -3586,7 +4677,9 @@
    "filing_date": "2022-06-24",
    "parent_doc_id": null,
    "period_end": "2022-03-31",
-   "status": "wanted"
+   "rows": 788,
+   "sha256": "638f53cc9f1031e411725fb78c248dcfae7268f16e8f4cd5ba1b0bc23ee919c3",
+   "status": "held"
   },
   "S100OE0D": {
    "code": "4507",
@@ -3598,7 +4691,9 @@
    "filing_date": "2022-06-24",
    "parent_doc_id": null,
    "period_end": "2022-03-31",
-   "status": "wanted"
+   "rows": 781,
+   "sha256": "52c13aad0689784801cd286b751e84e750d61b5c15d26b87f227d6826e612703",
+   "status": "held"
   },
   "S100OE28": {
    "code": "8053",
@@ -3610,7 +4705,9 @@
    "filing_date": "2022-06-24",
    "parent_doc_id": null,
    "period_end": "2022-03-31",
-   "status": "wanted"
+   "rows": 828,
+   "sha256": "24e868572ca33d7de00c15c77b972c08aa65cbc2458622a946fabb6f4dc282ad",
+   "status": "held"
   },
   "S100OE5O": {
    "code": "8002",
@@ -3622,7 +4719,9 @@
    "filing_date": "2022-06-24",
    "parent_doc_id": null,
    "period_end": "2022-03-31",
-   "status": "wanted"
+   "rows": 774,
+   "sha256": "b1e2e58c6f69ad235d357318a73c4e72904f9a6937b24b7208d3de725eeed49d",
+   "status": "held"
   },
   "S100OEL7": {
    "code": "9434",
@@ -3634,7 +4733,9 @@
    "filing_date": "2022-06-24",
    "parent_doc_id": null,
    "period_end": "2022-03-31",
-   "status": "wanted"
+   "rows": 912,
+   "sha256": "4b1171a1925d59f2536ae90f8929061e538a61e92cee0ddf42e7f57540a52c94",
+   "status": "held"
   },
   "S100OEWH": {
    "code": "6503",
@@ -3646,7 +4747,9 @@
    "filing_date": "2022-06-29",
    "parent_doc_id": null,
    "period_end": "2022-03-31",
-   "status": "wanted"
+   "rows": 723,
+   "sha256": "d97bb3f523f68aee270bb1c390a3300ae3fcf342763a416c26ace36bb026c945",
+   "status": "held"
   },
   "S100OEYJ": {
    "code": "6753",
@@ -3658,7 +4761,9 @@
    "filing_date": "2022-06-24",
    "parent_doc_id": null,
    "period_end": "2022-03-31",
-   "status": "wanted"
+   "rows": 818,
+   "sha256": "3332eccf2e900c4d091771625720fba2ce4365d3806bbe29eb096889854e18e4",
+   "status": "held"
   },
   "S100OFLP": {
    "code": "9021",
@@ -3670,7 +4775,9 @@
    "filing_date": "2022-06-24",
    "parent_doc_id": null,
    "period_end": "2022-03-31",
-   "status": "wanted"
+   "rows": 873,
+   "sha256": "abb28587a29b4bd187318cdf521a9720e5a366737b101dd240ea9d3cecbb4ca8",
+   "status": "held"
   },
   "S100OFU7": {
    "code": "3774",
@@ -3682,7 +4789,9 @@
    "filing_date": "2022-06-30",
    "parent_doc_id": null,
    "period_end": "2022-03-31",
-   "status": "wanted"
+   "rows": 905,
+   "sha256": "a6f628157137f6d626c9bc31dc3ba141b9eaa5c90af004f9bd9bc8c3fab9c9be",
+   "status": "held"
   },
   "S100OG4J": {
    "code": "7211",
@@ -3694,7 +4803,9 @@
    "filing_date": "2022-06-24",
    "parent_doc_id": null,
    "period_end": "2022-03-31",
-   "status": "wanted"
+   "rows": 768,
+   "sha256": "e3498db98b92b54989b31cd98a4cb0d24917f1464f9ccee388152a3297f8bc36",
+   "status": "held"
   },
   "S100OH0V": {
    "code": "3099",
@@ -3706,7 +4817,9 @@
    "filing_date": "2022-06-27",
    "parent_doc_id": null,
    "period_end": "2022-03-31",
-   "status": "wanted"
+   "rows": 761,
+   "sha256": "b8c72f8bcf7a03efd13e90391421173be12519e96d955bb2641ac5b01e5c4843",
+   "status": "held"
   },
   "S100OHKL": {
    "code": "6702",
@@ -3718,7 +4831,9 @@
    "filing_date": "2022-06-27",
    "parent_doc_id": null,
    "period_end": "2022-03-31",
-   "status": "wanted"
+   "rows": 767,
+   "sha256": "a47eb55ae9b27f1630ecbfbd2d2c845324b0f5a951fea090322e8a3398eb9f37",
+   "status": "held"
   },
   "S100OHL0": {
    "code": "9432",
@@ -3730,7 +4845,9 @@
    "filing_date": "2022-06-27",
    "parent_doc_id": null,
    "period_end": "2022-03-31",
-   "status": "wanted"
+   "rows": 815,
+   "sha256": "b51fc28ee22db9b11061659b3249a7725fe148a40262a7a4dbe08ea989556652",
+   "status": "held"
   },
   "S100OHML": {
    "code": "7202",
@@ -3742,7 +4859,9 @@
    "filing_date": "2022-06-28",
    "parent_doc_id": null,
    "period_end": "2022-03-31",
-   "status": "wanted"
+   "rows": 854,
+   "sha256": "13e7d23e3a5e0b4190de00180d5a7e8de97753ec038eb8c180e1ef32f1cb33b9",
+   "status": "held"
   },
   "S100OI7U": {
    "code": "6504",
@@ -3754,7 +4873,9 @@
    "filing_date": "2022-06-28",
    "parent_doc_id": null,
    "period_end": "2022-03-31",
-   "status": "wanted"
+   "rows": 759,
+   "sha256": "ac9313e03df79ce4e8fa6432048bb6edc697d563bf9509d3175e29266675edc5",
+   "status": "held"
   },
   "S100OIH8": {
    "code": "9005",
@@ -3766,7 +4887,9 @@
    "filing_date": "2022-06-29",
    "parent_doc_id": null,
    "period_end": "2022-03-31",
-   "status": "wanted"
+   "rows": 781,
+   "sha256": "6273d9fc0ddf2cc4be710462c5fa281d61663a43cec6226af169b3beb3412f2c",
+   "status": "held"
   },
   "S100OJ0K": {
    "code": "6758",
@@ -3778,7 +4901,9 @@
    "filing_date": "2022-06-28",
    "parent_doc_id": null,
    "period_end": "2022-03-31",
-   "status": "wanted"
+   "rows": 878,
+   "sha256": "ea559fca09f5d825d1f6747860ee8f1294f32322ef15347fe80bab659751b37e",
+   "status": "held"
   },
   "S100OJ7R": {
    "code": "6146",
@@ -3790,7 +4915,9 @@
    "filing_date": "2022-06-29",
    "parent_doc_id": null,
    "period_end": "2022-03-31",
-   "status": "wanted"
+   "rows": 689,
+   "sha256": "440c9570c0149c81878cd537b823a3a3ee5ef490eba6c981392b981fd981c72a",
+   "status": "held"
   },
   "S100OJSN": {
    "code": "7269",
@@ -3802,7 +4929,9 @@
    "filing_date": "2022-06-29",
    "parent_doc_id": null,
    "period_end": "2022-03-31",
-   "status": "wanted"
+   "rows": 801,
+   "sha256": "ebc4e624ee78c9665e36ab5846e00a969e14a846dcd5c5b99a56c6f91c3e1186",
+   "status": "held"
   },
   "S100OM2J": {
    "code": "7201",
@@ -3814,7 +4943,23 @@
    "filing_date": "2022-06-30",
    "parent_doc_id": null,
    "period_end": "2022-03-31",
-   "status": "wanted"
+   "rows": 836,
+   "sha256": "67f700fdf29f5d95d73fc02a9963319dbb920481c489f6102a9ab3d47ed63035",
+   "status": "held"
+  },
+  "S100OO6R": {
+   "code": "6857",
+   "description": "訂正有価証券報告書－第80期(令和3年4月1日－令和4年3月31日)",
+   "doc_id": "S100OO6R",
+   "doc_type": "130",
+   "edinet_code": "E01950",
+   "filer_name": "株式会社アドバンテスト",
+   "filing_date": "2022-07-07",
+   "parent_doc_id": "S100OCWZ",
+   "period_end": null,
+   "rows": 687,
+   "sha256": "db0f550cc2455147481231e987bc4200551f408699664be74d59b61818cc3f1c",
+   "status": "held"
   },
   "S100QT8M": {
    "code": "8233",
@@ -3826,7 +4971,9 @@
    "filing_date": "2023-05-25",
    "parent_doc_id": null,
    "period_end": "2023-02-28",
-   "status": "wanted"
+   "rows": 861,
+   "sha256": "9bf9544a3ff385e1cfb3f39339bd9398d1e10ee1f027abcfdbbd73c61faa9716",
+   "status": "held"
   },
   "S100QTV0": {
    "code": "3382",
@@ -3838,7 +4985,9 @@
    "filing_date": "2023-05-26",
    "parent_doc_id": null,
    "period_end": "2023-02-28",
-   "status": "wanted"
+   "rows": 883,
+   "sha256": "b9cd7077b4343f89c78294ad04f2b13b7e0bb0749e02753df2c296f8820dac50",
+   "status": "held"
   },
   "S100QU70": {
    "code": "3086",
@@ -3850,7 +4999,9 @@
    "filing_date": "2023-05-26",
    "parent_doc_id": null,
    "period_end": "2023-02-28",
-   "status": "wanted"
+   "rows": 752,
+   "sha256": "6ee298e4f00352cca48c20080f514f81db5fb54fbad098e8772f94565d0d665d",
+   "status": "held"
   },
   "S100QUGV": {
    "code": "8267",
@@ -3862,7 +5013,9 @@
    "filing_date": "2023-05-29",
    "parent_doc_id": null,
    "period_end": "2023-02-28",
-   "status": "wanted"
+   "rows": 829,
+   "sha256": "3ed83771c94195fd5b0b221ac29af9a8de05945f975558898f11d08428e3f7d9",
+   "status": "held"
   },
   "S100QVYU": {
    "code": "8058",
@@ -3874,7 +5027,9 @@
    "filing_date": "2023-06-23",
    "parent_doc_id": null,
    "period_end": "2023-03-31",
-   "status": "wanted"
+   "rows": 803,
+   "sha256": "606cd6eee4b81223f5ab3c9f4b3d9388116ebb2cd81d2ba8738a2b918c7771f6",
+   "status": "held"
   },
   "S100QY64": {
    "code": "9436",
@@ -3886,7 +5041,9 @@
    "filing_date": "2023-06-15",
    "parent_doc_id": null,
    "period_end": "2023-03-31",
-   "status": "wanted"
+   "rows": 858,
+   "sha256": "506754d149c132b7659c6bd8a6e362cbb2f2b49c7b3763424a515da5b3d2742a",
+   "status": "held"
   },
   "S100QYCY": {
    "code": "4568",
@@ -3898,7 +5055,9 @@
    "filing_date": "2023-06-19",
    "parent_doc_id": null,
    "period_end": "2023-03-31",
-   "status": "wanted"
+   "rows": 786,
+   "sha256": "193fa91788a85e28f0d5eec1e115d310f45238669bf0f7dbb2fe8cac177f0116",
+   "status": "held"
   },
   "S100QYMO": {
    "code": "2768",
@@ -3910,7 +5069,9 @@
    "filing_date": "2023-06-20",
    "parent_doc_id": null,
    "period_end": "2023-03-31",
-   "status": "wanted"
+   "rows": 838,
+   "sha256": "a300c405dd0d3f2ed8351a9ffbb54ab7d942f630e21bdba01f397289e2af7c71",
+   "status": "held"
   },
   "S100QYR0": {
    "code": "8035",
@@ -3922,7 +5083,9 @@
    "filing_date": "2023-06-20",
    "parent_doc_id": null,
    "period_end": "2023-03-31",
-   "status": "wanted"
+   "rows": 673,
+   "sha256": "7cb11bc8015fe0c5b9672c7c591f7c91d040625fb8b479d9a35fc7473114a628",
+   "status": "held"
   },
   "S100QYR4": {
    "code": "9042",
@@ -3934,7 +5097,9 @@
    "filing_date": "2023-06-19",
    "parent_doc_id": null,
    "period_end": "2023-03-31",
-   "status": "wanted"
+   "rows": 708,
+   "sha256": "7d046817ad9fefe879cefff159ab2ff06348c16f88bb1d594ab8cc7582d6d279",
+   "status": "held"
   },
   "S100QZ5D": {
    "code": "9142",
@@ -3946,7 +5111,9 @@
    "filing_date": "2023-06-23",
    "parent_doc_id": null,
    "period_end": "2023-03-31",
-   "status": "wanted"
+   "rows": 794,
+   "sha256": "5e80eb9bcbffb833bcdbea6d7f41e19e9074bcd0b31d83276d1725e7236ef3cb",
+   "status": "held"
   },
   "S100QZ74": {
    "code": "3099",
@@ -3958,7 +5125,9 @@
    "filing_date": "2023-06-20",
    "parent_doc_id": null,
    "period_end": "2023-03-31",
-   "status": "wanted"
+   "rows": 748,
+   "sha256": "641b2f86bdd4eacf0ffbe858ae5d847251aa98f874cdd982e20996d5ac4fc4ef",
+   "status": "held"
   },
   "S100QZG8": {
    "code": "3774",
@@ -3970,7 +5139,9 @@
    "filing_date": "2023-06-30",
    "parent_doc_id": null,
    "period_end": "2023-03-31",
-   "status": "wanted"
+   "rows": 892,
+   "sha256": "fc16a8cb23bce3298c622adc507514f8e079d9224922a19a4320c6d7834ed79f",
+   "status": "held"
   },
   "S100QZHY": {
    "code": "7203",
@@ -3982,7 +5153,9 @@
    "filing_date": "2023-06-30",
    "parent_doc_id": null,
    "period_end": "2023-03-31",
-   "status": "wanted"
+   "rows": 729,
+   "sha256": "899aeaf24227b59d236b879b2215975840b3ca5876c16442ceaaa63fc87f72a3",
+   "status": "held"
   },
   "S100QZT0": {
    "code": "6501",
@@ -3994,7 +5167,9 @@
    "filing_date": "2023-06-21",
    "parent_doc_id": null,
    "period_end": "2023-03-31",
-   "status": "wanted"
+   "rows": 773,
+   "sha256": "d30a35d221f10d2810e95c567edbec0983b9d33a138f868c21465801e5cf5af2",
+   "status": "held"
   },
   "S100QZT6": {
    "code": "6758",
@@ -4006,7 +5181,9 @@
    "filing_date": "2023-06-20",
    "parent_doc_id": null,
    "period_end": "2023-03-31",
-   "status": "wanted"
+   "rows": 864,
+   "sha256": "3fb10e394b9271ac35dd760d799bddc23260aee1184f3324ba78fbed7f8b9c74",
+   "status": "held"
   },
   "S100QZZ4": {
    "code": "8031",
@@ -4018,7 +5195,9 @@
    "filing_date": "2023-06-21",
    "parent_doc_id": null,
    "period_end": "2023-03-31",
-   "status": "wanted"
+   "rows": 778,
+   "sha256": "2cd01692a6cda2b4043cf83a8f24d096230fe372967155a18dd20f823d80cc75",
+   "status": "held"
   },
   "S100R04O": {
    "code": "9434",
@@ -4030,7 +5209,9 @@
    "filing_date": "2023-06-21",
    "parent_doc_id": null,
    "period_end": "2023-03-31",
-   "status": "wanted"
+   "rows": 923,
+   "sha256": "9fd9316332974b5ba0411cb5b8185e6e4defc2b8e451bb26c4aaabca4363fd69",
+   "status": "held"
   },
   "S100R09D": {
    "code": "9020",
@@ -4042,7 +5223,9 @@
    "filing_date": "2023-06-22",
    "parent_doc_id": null,
    "period_end": "2023-03-31",
-   "status": "wanted"
+   "rows": 873,
+   "sha256": "c67660d9453786bb7b8035b73bcefc6fa6baf8193229da0ff9c3e40b1a4ec022",
+   "status": "held"
   },
   "S100R09Z": {
    "code": "4523",
@@ -4054,7 +5237,9 @@
    "filing_date": "2023-06-21",
    "parent_doc_id": null,
    "period_end": "2023-03-31",
-   "status": "wanted"
+   "rows": 756,
+   "sha256": "558c568fd6b909b5ac6679d864678d2f7a67fd7b74e448e583313743994f20e9",
+   "status": "held"
   },
   "S100R0D0": {
    "code": "6701",
@@ -4066,7 +5251,9 @@
    "filing_date": "2023-06-22",
    "parent_doc_id": null,
    "period_end": "2023-03-31",
-   "status": "wanted"
+   "rows": 844,
+   "sha256": "f52049c23e3e9a0c52a50a59c62c2b81f853907d9b598064685397be31918335",
+   "status": "held"
   },
   "S100R0I6": {
    "code": "4503",
@@ -4078,7 +5265,9 @@
    "filing_date": "2023-06-22",
    "parent_doc_id": null,
    "period_end": "2023-03-31",
-   "status": "wanted"
+   "rows": 693,
+   "sha256": "a5facc0a826c989651b05a02669b8fc642c942231ab317e88e17a08103c50c26",
+   "status": "held"
   },
   "S100R0PR": {
    "code": "9433",
@@ -4090,7 +5279,9 @@
    "filing_date": "2023-06-22",
    "parent_doc_id": null,
    "period_end": "2023-03-31",
-   "status": "wanted"
+   "rows": 978,
+   "sha256": "91791197c9e09c4b93c0dfcf82d69a1adbccaec5b6c433f603d95a336af43e30",
+   "status": "held"
   },
   "S100R0WN": {
    "code": "9022",
@@ -4102,7 +5293,9 @@
    "filing_date": "2023-06-23",
    "parent_doc_id": null,
    "period_end": "2023-03-31",
-   "status": "wanted"
+   "rows": 792,
+   "sha256": "40baa1bc0ddec689bf245555f6538fed2481a98169bac361c7953b22040f306e",
+   "status": "held"
   },
   "S100R105": {
    "code": "4507",
@@ -4114,7 +5307,9 @@
    "filing_date": "2023-06-22",
    "parent_doc_id": null,
    "period_end": "2023-03-31",
-   "status": "wanted"
+   "rows": 768,
+   "sha256": "d57389b18e3881b9c83ac8bcb10bf062161ed723f8ff649016b4088766b907af",
+   "status": "held"
   },
   "S100R12Y": {
    "code": "4507",
@@ -4126,7 +5321,9 @@
    "filing_date": "2023-06-22",
    "parent_doc_id": "S100LMYP",
    "period_end": null,
-   "status": "wanted"
+   "rows": 787,
+   "sha256": "e45dccc8db827eb2a0cd942550f6e19d56ff21b9746818d6161d423eba7211d4",
+   "status": "held"
   },
   "S100R15B": {
    "code": "7270",
@@ -4138,7 +5335,9 @@
    "filing_date": "2023-06-22",
    "parent_doc_id": null,
    "period_end": "2023-03-31",
-   "status": "wanted"
+   "rows": 849,
+   "sha256": "af0cd2a04c70abfa7882d4eb047617d9fbbb44ad1ae290a481f1691a47bb2a79",
+   "status": "held"
   },
   "S100R19K": {
    "code": "8001",
@@ -4150,7 +5349,9 @@
    "filing_date": "2023-06-23",
    "parent_doc_id": null,
    "period_end": "2023-03-31",
-   "status": "wanted"
+   "rows": 841,
+   "sha256": "ec7eea8334bb4d63e3d35e89b6b31776e663b0ab2f6aff09a01a55ff126da239",
+   "status": "held"
   },
   "S100R1J4": {
    "code": "8015",
@@ -4162,7 +5363,9 @@
    "filing_date": "2023-06-23",
    "parent_doc_id": null,
    "period_end": "2023-03-31",
-   "status": "wanted"
+   "rows": 817,
+   "sha256": "42266e6b55ba4e33c342e1d4b9adca3505e3f9283376468ccf4900482a1954b1",
+   "status": "held"
   },
   "S100R1N2": {
    "code": "9843",
@@ -4174,7 +5377,9 @@
    "filing_date": "2023-06-23",
    "parent_doc_id": null,
    "period_end": "2023-03-31",
-   "status": "wanted"
+   "rows": 782,
+   "sha256": "5fe547a67f30475278ac5b2b302bbf86ef0930a4bc5c6f44f102d5921e1ba777",
+   "status": "held"
   },
   "S100R1TH": {
    "code": "8053",
@@ -4186,7 +5391,9 @@
    "filing_date": "2023-06-23",
    "parent_doc_id": null,
    "period_end": "2023-03-31",
-   "status": "wanted"
+   "rows": 820,
+   "sha256": "8ffbfc04f58cef42ae02eaac0705028f21986bcaed64de1715babfc484b3dda1",
+   "status": "held"
   },
   "S100R1U9": {
    "code": "7267",
@@ -4198,7 +5405,9 @@
    "filing_date": "2023-06-23",
    "parent_doc_id": null,
    "period_end": "2023-03-31",
-   "status": "wanted"
+   "rows": 801,
+   "sha256": "0f2d561a994de570fef832f17c2748556758cbc5c56fea9a9e96cbd061c58606",
+   "status": "held"
   },
   "S100R218": {
    "code": "6857",
@@ -4210,7 +5419,9 @@
    "filing_date": "2023-06-23",
    "parent_doc_id": null,
    "period_end": "2023-03-31",
-   "status": "wanted"
+   "rows": 687,
+   "sha256": "ffe9029028d29536990eaeedd923a546f39fd25c0a148c17bb8544b6509698f9",
+   "status": "held"
   },
   "S100R2ES": {
    "code": "8002",
@@ -4222,7 +5433,9 @@
    "filing_date": "2023-06-23",
    "parent_doc_id": null,
    "period_end": "2023-03-31",
-   "status": "wanted"
+   "rows": 769,
+   "sha256": "4462b027d12cf7d57353efb3069737295dabdf521840d1ce4d63550a41e47570",
+   "status": "held"
   },
   "S100R2ZO": {
    "code": "9432",
@@ -4234,7 +5447,9 @@
    "filing_date": "2023-06-23",
    "parent_doc_id": null,
    "period_end": "2023-03-31",
-   "status": "wanted"
+   "rows": 801,
+   "sha256": "6b4ca3f0fda37618b2cbcd492700139a3c4e87b497eb8962c1e3ad41a9b1e389",
+   "status": "held"
   },
   "S100R389": {
    "code": "6146",
@@ -4246,7 +5461,9 @@
    "filing_date": "2023-06-29",
    "parent_doc_id": null,
    "period_end": "2023-03-31",
-   "status": "wanted"
+   "rows": 695,
+   "sha256": "560ae46d39e53f6a608f5101d2842d5219a9ebfa745dc962bc171cd0fb244f9c",
+   "status": "held"
   },
   "S100R38M": {
    "code": "7269",
@@ -4258,7 +5475,9 @@
    "filing_date": "2023-06-23",
    "parent_doc_id": null,
    "period_end": "2023-03-31",
-   "status": "wanted"
+   "rows": 801,
+   "sha256": "fd5da5554f1a1a4a48566902f5677e0af5a1b91b312d24a1fcee57c3dd2a3b29",
+   "status": "held"
   },
   "S100R3AQ": {
    "code": "7211",
@@ -4270,7 +5489,9 @@
    "filing_date": "2023-06-23",
    "parent_doc_id": null,
    "period_end": "2023-03-31",
-   "status": "wanted"
+   "rows": 741,
+   "sha256": "d2ba95b02d577e914017bf86681960ba4a18849969d5aab9e21f7b1041fc4e1d",
+   "status": "held"
   },
   "S100R3K7": {
    "code": "4502",
@@ -4282,7 +5503,9 @@
    "filing_date": "2023-06-28",
    "parent_doc_id": null,
    "period_end": "2023-03-31",
-   "status": "wanted"
+   "rows": 809,
+   "sha256": "0c88cbe317064002037172cf4de7728d2e8b4a5cc08c38628c6d625b360679b5",
+   "status": "held"
   },
   "S100R3O2": {
    "code": "7735",
@@ -4294,7 +5517,9 @@
    "filing_date": "2023-06-26",
    "parent_doc_id": null,
    "period_end": "2023-03-31",
-   "status": "wanted"
+   "rows": 799,
+   "sha256": "caf29bb3dbb9a2e9ce197fa461d3ba5fee757ec85ed92ece8bfbf8790f414fec",
+   "status": "held"
   },
   "S100R3OA": {
    "code": "6702",
@@ -4306,7 +5531,9 @@
    "filing_date": "2023-06-26",
    "parent_doc_id": null,
    "period_end": "2023-03-31",
-   "status": "wanted"
+   "rows": 754,
+   "sha256": "be01cc4f365408b9abe896a95c5504315537dc82769d66ef67bfb8c968585fa5",
+   "status": "held"
   },
   "S100R3VK": {
    "code": "7729",
@@ -4318,7 +5545,9 @@
    "filing_date": "2023-06-27",
    "parent_doc_id": null,
    "period_end": "2023-03-31",
-   "status": "wanted"
+   "rows": 777,
+   "sha256": "f4fc37e7272321c3c659063a13da825eb8ddc8caf694032faacdf8ae251f79a6",
+   "status": "held"
   },
   "S100R44M": {
    "code": "6752",
@@ -4330,7 +5559,9 @@
    "filing_date": "2023-06-27",
    "parent_doc_id": null,
    "period_end": "2023-03-31",
-   "status": "wanted"
+   "rows": 805,
+   "sha256": "cb2862355fd329f461c5fe96a3b4d2142d76254c35b1025abe08efce3fe7290f",
+   "status": "held"
   },
   "S100R4BH": {
    "code": "6504",
@@ -4342,7 +5573,9 @@
    "filing_date": "2023-06-27",
    "parent_doc_id": null,
    "period_end": "2023-03-31",
-   "status": "wanted"
+   "rows": 745,
+   "sha256": "a5bbc1e310347694d562ce162e7ce6d3baf14e82b0d0ccfc4d2d17d1e6bebfd5",
+   "status": "held"
   },
   "S100R4QG": {
    "code": "9021",
@@ -4354,7 +5587,9 @@
    "filing_date": "2023-06-26",
    "parent_doc_id": null,
    "period_end": "2023-03-31",
-   "status": "wanted"
+   "rows": 859,
+   "sha256": "2d6dbff462ef9de3bcb8c04d7cf3eefe99485aa9078a0d40483897967374706d",
+   "status": "held"
   },
   "S100R4YQ": {
    "code": "6503",
@@ -4366,7 +5601,9 @@
    "filing_date": "2023-06-29",
    "parent_doc_id": null,
    "period_end": "2023-03-31",
-   "status": "wanted"
+   "rows": 711,
+   "sha256": "34395f6f9336745ad704a070fb1bc60fb8341d713aa3476bf6989416c4ecf2eb",
+   "status": "held"
   },
   "S100R5CO": {
    "code": "6753",
@@ -4378,7 +5615,9 @@
    "filing_date": "2023-06-28",
    "parent_doc_id": null,
    "period_end": "2023-03-31",
-   "status": "wanted"
+   "rows": 837,
+   "sha256": "855b329cc4e5267492b3e0f166abd7b86bb98e72baa98b86b9e0faca855ca011",
+   "status": "held"
   },
   "S100R5G1": {
    "code": "7261",
@@ -4390,7 +5629,9 @@
    "filing_date": "2023-06-28",
    "parent_doc_id": null,
    "period_end": "2023-03-31",
-   "status": "wanted"
+   "rows": 799,
+   "sha256": "9ca8017f19165984694eb392873dfb389b5fac3a5965a9ce3a13962657ee5c40",
+   "status": "held"
   },
   "S100R6CY": {
    "code": "7202",
@@ -4402,7 +5643,9 @@
    "filing_date": "2023-06-28",
    "parent_doc_id": null,
    "period_end": "2023-03-31",
-   "status": "wanted"
+   "rows": 858,
+   "sha256": "5e77cf6def31ece3e7b97107fe2f713b76f08fa362a9aa0f0f73e67aee688c5c",
+   "status": "held"
   },
   "S100R7UU": {
    "code": "9005",
@@ -4414,7 +5657,9 @@
    "filing_date": "2023-06-29",
    "parent_doc_id": null,
    "period_end": "2023-03-31",
-   "status": "wanted"
+   "rows": 787,
+   "sha256": "2975a40e7bfb199da3f39a97691ba61201516cbb4919112531f493e137a85782",
+   "status": "held"
   },
   "S100RAD2": {
    "code": "7201",
@@ -4426,7 +5671,9 @@
    "filing_date": "2023-06-30",
    "parent_doc_id": null,
    "period_end": "2023-03-31",
-   "status": "wanted"
+   "rows": 838,
+   "sha256": "6e81d9b9eba8d352de74739e0f9a9bcab52de8ea72a10c493459be9e71f59d83",
+   "status": "held"
   },
   "S100RAR0": {
    "code": "7203",
@@ -4438,7 +5685,23 @@
    "filing_date": "2023-06-30",
    "parent_doc_id": "S100QZHY",
    "period_end": null,
-   "status": "wanted"
+   "rows": 729,
+   "sha256": "8b83bde176ceebb0ebb50a03174852a7ad3c12dbcd9315c318a540968842b366",
+   "status": "held"
+  },
+  "S100RC19": {
+   "code": "2229",
+   "description": "訂正有価証券報告書－第74期(2022/04/01－2023/03/31)",
+   "doc_id": "S100RC19",
+   "doc_type": "130",
+   "edinet_code": "E25303",
+   "filer_name": "カルビー株式会社",
+   "filing_date": "2023-07-05",
+   "parent_doc_id": "S100R1QJ",
+   "period_end": null,
+   "rows": 843,
+   "sha256": "c1dd5da7d14133d3dfc5c8b8a7e67bb6ed84bb179ede4e9889d00e477765bceb",
+   "status": "held"
   },
   "S100TG6G": {
    "code": "8267",
@@ -4450,7 +5713,9 @@
    "filing_date": "2024-05-30",
    "parent_doc_id": null,
    "period_end": "2024-02-29",
-   "status": "wanted"
+   "rows": 823,
+   "sha256": "8cf1b56e8da041bd4bd314e77cafa8c4cc6ae8cf40320432fe704ee12128d3f3",
+   "status": "held"
   },
   "S100TH34": {
    "code": "8233",
@@ -4462,7 +5727,9 @@
    "filing_date": "2024-05-23",
    "parent_doc_id": null,
    "period_end": "2024-02-29",
-   "status": "wanted"
+   "rows": 851,
+   "sha256": "f3dfd23c209d3bbd5b854a4fa0997270d28b4159b62e89480417bdbf6f5ca548",
+   "status": "held"
   },
   "S100TIIX": {
    "code": "3382",
@@ -4474,7 +5741,9 @@
    "filing_date": "2024-05-29",
    "parent_doc_id": null,
    "period_end": "2024-02-29",
-   "status": "wanted"
+   "rows": 861,
+   "sha256": "edf258e84f978170b801890d1189fc9e6f0de023862c0701920ce9811eeb1ff1",
+   "status": "held"
   },
   "S100TIM5": {
    "code": "3086",
@@ -4486,7 +5755,9 @@
    "filing_date": "2024-05-29",
    "parent_doc_id": null,
    "period_end": "2024-02-29",
-   "status": "wanted"
+   "rows": 754,
+   "sha256": "a70b11f8cbdd54333a184bd48c9ce46a83e3c1b6f1d3526dcecd9e5e6b0e6a85",
+   "status": "held"
   },
   "S100TL6G": {
    "code": "8058",
@@ -4498,7 +5769,9 @@
    "filing_date": "2024-06-21",
    "parent_doc_id": null,
    "period_end": "2024-03-31",
-   "status": "wanted"
+   "rows": 805,
+   "sha256": "feb16ec2ed7d2cf0bb329dff1738207282a8b8c435adb98152d64fd1a3d5600b",
+   "status": "held"
   },
   "S100TLJA": {
    "code": "9436",
@@ -4510,7 +5783,9 @@
    "filing_date": "2024-06-13",
    "parent_doc_id": null,
    "period_end": "2024-03-31",
-   "status": "wanted"
+   "rows": 867,
+   "sha256": "e99a6a38af9119015ce8f416b5975dfa559a24510bdaebc038ccd32c0c2de96c",
+   "status": "held"
   },
   "S100TLVV": {
    "code": "4568",
@@ -4522,7 +5797,9 @@
    "filing_date": "2024-06-17",
    "parent_doc_id": null,
    "period_end": "2024-03-31",
-   "status": "wanted"
+   "rows": 815,
+   "sha256": "9ee6616c2d37c1bf13977a6f9ad0d645845c5e9a471413fc834d094ead23a94c",
+   "status": "held"
   },
   "S100TM39": {
    "code": "8035",
@@ -4534,7 +5811,9 @@
    "filing_date": "2024-06-18",
    "parent_doc_id": null,
    "period_end": "2024-03-31",
-   "status": "wanted"
+   "rows": 667,
+   "sha256": "20b1483a66b8cde82cfa808092687bf99f86918206cfc2136afbbfda9f29e573",
+   "status": "held"
   },
   "S100TM93": {
    "code": "4523",
@@ -4546,7 +5825,9 @@
    "filing_date": "2024-06-14",
    "parent_doc_id": null,
    "period_end": "2024-03-31",
-   "status": "wanted"
+   "rows": 747,
+   "sha256": "fbb7bb9c5720469ae60e2b7b49e761265124c73e16eefa4d81d9f8ea7da2c5ae",
+   "status": "held"
   },
   "S100TMC4": {
    "code": "9042",
@@ -4558,7 +5839,9 @@
    "filing_date": "2024-06-17",
    "parent_doc_id": null,
    "period_end": "2024-03-31",
-   "status": "wanted"
+   "rows": 696,
+   "sha256": "9ea80d9d73c52d8b6d8b2b2ebd3ccfd0839fdfe17eaacbce3f0ca7f5bf3bdac0",
+   "status": "held"
   },
   "S100TMUB": {
    "code": "2768",
@@ -4570,7 +5853,9 @@
    "filing_date": "2024-06-18",
    "parent_doc_id": null,
    "period_end": "2024-03-31",
-   "status": "wanted"
+   "rows": 846,
+   "sha256": "0c14977ac305cf5bcbd77158a00b1a9942cd9eed2c4e2beab65458070b1f132b",
+   "status": "held"
   },
   "S100TN27": {
    "code": "7261",
@@ -4582,7 +5867,9 @@
    "filing_date": "2024-06-26",
    "parent_doc_id": null,
    "period_end": "2024-03-31",
-   "status": "wanted"
+   "rows": 781,
+   "sha256": "e4ab28ef8189b5fe2f21f6cd3cc69e03b5007a383b8a90cd59a2b2782e52824a",
+   "status": "held"
   },
   "S100TN5F": {
    "code": "9142",
@@ -4594,7 +5881,9 @@
    "filing_date": "2024-06-21",
    "parent_doc_id": null,
    "period_end": "2024-03-31",
-   "status": "wanted"
+   "rows": 816,
+   "sha256": "2629327cd53b9030367311abbfb71f211f5d6008fb6f0bba24ac442918774653",
+   "status": "held"
   },
   "S100TN7R": {
    "code": "9433",
@@ -4606,7 +5895,9 @@
    "filing_date": "2024-06-20",
    "parent_doc_id": null,
    "period_end": "2024-03-31",
-   "status": "wanted"
+   "rows": 988,
+   "sha256": "87c40b81376949a2229a2f4210783986cc4d573ca95d4359f3492186c97c27ec",
+   "status": "held"
   },
   "S100TND7": {
    "code": "8031",
@@ -4618,7 +5909,9 @@
    "filing_date": "2024-06-19",
    "parent_doc_id": null,
    "period_end": "2024-03-31",
-   "status": "wanted"
+   "rows": 788,
+   "sha256": "c8412fac99ea40881b876986be228084a1787a68ac37b3ddd5507c822e10678d",
+   "status": "held"
   },
   "S100TNE0": {
    "code": "7267",
@@ -4630,7 +5923,9 @@
    "filing_date": "2024-06-19",
    "parent_doc_id": null,
    "period_end": "2024-03-31",
-   "status": "wanted"
+   "rows": 775,
+   "sha256": "ade0470638b0f3a6f9b7f69a1e6ac936cda982eb5e54009642c3124c50ad31c4",
+   "status": "held"
   },
   "S100TNES": {
    "code": "6701",
@@ -4642,7 +5937,9 @@
    "filing_date": "2024-06-21",
    "parent_doc_id": "S100R0D0",
    "period_end": null,
-   "status": "wanted"
+   "rows": 844,
+   "sha256": "8526ea9d5b5b6ea64c8c891dd705b79c29cb11abca3463677562c4d88b0f19f2",
+   "status": "held"
   },
   "S100TNFD": {
    "code": "6701",
@@ -4654,7 +5951,9 @@
    "filing_date": "2024-06-21",
    "parent_doc_id": null,
    "period_end": "2024-03-31",
-   "status": "wanted"
+   "rows": 841,
+   "sha256": "cbbb705757aca69b8cdb857b77291757d2da9cdef8a0b34a6b0166ff365a358f",
+   "status": "held"
   },
   "S100TNI7": {
    "code": "9022",
@@ -4666,7 +5965,9 @@
    "filing_date": "2024-06-21",
    "parent_doc_id": null,
    "period_end": "2024-03-31",
-   "status": "wanted"
+   "rows": 784,
+   "sha256": "3e781c5962bb51b2ecec7be0389867d4e12fced15aaba0aae77de324bd62dfb7",
+   "status": "held"
   },
   "S100TNLG": {
    "code": "6146",
@@ -4678,7 +5979,9 @@
    "filing_date": "2024-06-21",
    "parent_doc_id": null,
    "period_end": "2024-03-31",
-   "status": "wanted"
+   "rows": 693,
+   "sha256": "8d2d4c4cc8c1ee39b6f950980f132a130998f923cc0f9de612b4cea5a8ddbafc",
+   "status": "held"
   },
   "S100TNNU": {
    "code": "9020",
@@ -4690,7 +5993,9 @@
    "filing_date": "2024-06-20",
    "parent_doc_id": null,
    "period_end": "2024-03-31",
-   "status": "wanted"
+   "rows": 863,
+   "sha256": "d1ba7d1ab76d8b831bf8f04403c63993caf57f6e5f366c67094be0054e6d09c5",
+   "status": "held"
   },
   "S100TNPZ": {
    "code": "4503",
@@ -4702,7 +6007,9 @@
    "filing_date": "2024-06-20",
    "parent_doc_id": null,
    "period_end": "2024-03-31",
-   "status": "wanted"
+   "rows": 692,
+   "sha256": "566a052719f2eb88d6eb6c084b05872aa669f46f28c85f88c8e8d2137ce864b9",
+   "status": "held"
   },
   "S100TNTP": {
    "code": "4502",
@@ -4714,7 +6021,9 @@
    "filing_date": "2024-06-26",
    "parent_doc_id": null,
    "period_end": "2024-03-31",
-   "status": "wanted"
+   "rows": 805,
+   "sha256": "bd4cc96514a3d1c5f37b470b57e98bbe1facb1a0b6708d40d7a68092522cd05e",
+   "status": "held"
   },
   "S100TO14": {
    "code": "8015",
@@ -4726,7 +6035,9 @@
    "filing_date": "2024-06-21",
    "parent_doc_id": null,
    "period_end": "2024-03-31",
-   "status": "wanted"
+   "rows": 817,
+   "sha256": "c2a4efd23883f910940d7f60c79d2ce8e325efe54ade0212b61044793f96561f",
+   "status": "held"
   },
   "S100TO9E": {
    "code": "7270",
@@ -4738,7 +6049,9 @@
    "filing_date": "2024-06-20",
    "parent_doc_id": null,
    "period_end": "2024-03-31",
-   "status": "wanted"
+   "rows": 843,
+   "sha256": "f25eb587e860a89f72116879e12607d52c996f77c96857062ce123d5039e47cc",
+   "status": "held"
   },
   "S100TOGW": {
    "code": "6503",
@@ -4750,7 +6063,9 @@
    "filing_date": "2024-06-25",
    "parent_doc_id": null,
    "period_end": "2024-03-31",
-   "status": "wanted"
+   "rows": 721,
+   "sha256": "e5b4b22f07ebc8a4699d8ca80d4542803cccdb6e7c7bf2517fc322e3064bf88e",
+   "status": "held"
   },
   "S100TOS4": {
    "code": "9021",
@@ -4762,7 +6077,9 @@
    "filing_date": "2024-06-20",
    "parent_doc_id": null,
    "period_end": "2024-03-31",
-   "status": "wanted"
+   "rows": 847,
+   "sha256": "d70a3cdaad53a75761cc0d1ffbe5554a237a2a79f83763a2c3a34c3b3c7fe541",
+   "status": "held"
   },
   "S100TOSN": {
    "code": "9843",
@@ -4774,7 +6091,9 @@
    "filing_date": "2024-06-21",
    "parent_doc_id": null,
    "period_end": "2024-03-31",
-   "status": "wanted"
+   "rows": 785,
+   "sha256": "eca75b0812bad7f020c38d43ceee5f2b706f9bc994f0b76b642bd6bfecf541b5",
+   "status": "held"
   },
   "S100TOTW": {
    "code": "8053",
@@ -4786,7 +6105,9 @@
    "filing_date": "2024-06-21",
    "parent_doc_id": null,
    "period_end": "2024-03-31",
-   "status": "wanted"
+   "rows": 825,
+   "sha256": "ec545b8b069c69c9b465d30052d2b29f9a29f2f7c80afaaaaf106ea325a9c24b",
+   "status": "held"
   },
   "S100TP14": {
    "code": "8001",
@@ -4798,7 +6119,9 @@
    "filing_date": "2024-06-21",
    "parent_doc_id": null,
    "period_end": "2024-03-31",
-   "status": "wanted"
+   "rows": 842,
+   "sha256": "ed818b509b20d98ec51deb741331f5c532418d775d080fcc7cd146408d99a0f0",
+   "status": "held"
   },
   "S100TP4K": {
    "code": "9434",
@@ -4810,7 +6133,9 @@
    "filing_date": "2024-06-21",
    "parent_doc_id": null,
    "period_end": "2024-03-31",
-   "status": "wanted"
+   "rows": 990,
+   "sha256": "b263da590daedb9dd91556da8cc6c00f71db89cb0d72984b968abdcc0b3d612f",
+   "status": "held"
   },
   "S100TP5S": {
    "code": "6501",
@@ -4822,7 +6147,9 @@
    "filing_date": "2024-06-21",
    "parent_doc_id": null,
    "period_end": "2024-03-31",
-   "status": "wanted"
+   "rows": 777,
+   "sha256": "d4ffa480d3aa83ade491171d51dc9c83b8e072f9f8d9b5c19edd56b29fb4c6f3",
+   "status": "held"
   },
   "S100TP60": {
    "code": "8002",
@@ -4834,7 +6161,9 @@
    "filing_date": "2024-06-21",
    "parent_doc_id": null,
    "period_end": "2024-03-31",
-   "status": "wanted"
+   "rows": 764,
+   "sha256": "485a405e5ce548cf415d4bb16cf5ab208c9a833299773ac71be0a3391e2e9d4b",
+   "status": "held"
   },
   "S100TPGD": {
    "code": "4507",
@@ -4846,7 +6175,9 @@
    "filing_date": "2024-06-21",
    "parent_doc_id": null,
    "period_end": "2024-03-31",
-   "status": "wanted"
+   "rows": 782,
+   "sha256": "e0d94d3cd6e200fe3f027531f300e22db09713f5c72d90b089590f4f4bc03e8d",
+   "status": "held"
   },
   "S100TPQI": {
    "code": "9432",
@@ -4858,7 +6189,9 @@
    "filing_date": "2024-06-21",
    "parent_doc_id": null,
    "period_end": "2024-03-31",
-   "status": "wanted"
+   "rows": 801,
+   "sha256": "b6a30ff31a9c3453d42160c10f1cffb0f99334c24537ffd6e6e81305f15b9d7b",
+   "status": "held"
   },
   "S100TPXR": {
    "code": "7211",
@@ -4870,7 +6203,9 @@
    "filing_date": "2024-06-21",
    "parent_doc_id": "S100R3AQ",
    "period_end": null,
-   "status": "wanted"
+   "rows": 741,
+   "sha256": "6740d99baead57f5de9f136b61bee42ec5ac4adfc98c7272d74f1f89490e4844",
+   "status": "held"
   },
   "S100TPY6": {
    "code": "7211",
@@ -4882,7 +6217,9 @@
    "filing_date": "2024-06-21",
    "parent_doc_id": null,
    "period_end": "2024-03-31",
-   "status": "wanted"
+   "rows": 735,
+   "sha256": "dfa0b43b05681fb1fdadf2918ed910afa11516172c96115c8c20cb5fc92d6cf8",
+   "status": "held"
   },
   "S100TQ5C": {
    "code": "6702",
@@ -4894,7 +6231,9 @@
    "filing_date": "2024-06-24",
    "parent_doc_id": null,
    "period_end": "2024-03-31",
-   "status": "wanted"
+   "rows": 763,
+   "sha256": "dbbf85597d22031eb0e191e9090fc73a5d90e6d2508e0b3d1dba386c4dbd6b21",
+   "status": "held"
   },
   "S100TQ72": {
    "code": "6504",
@@ -4906,7 +6245,9 @@
    "filing_date": "2024-06-25",
    "parent_doc_id": null,
    "period_end": "2024-03-31",
-   "status": "wanted"
+   "rows": 751,
+   "sha256": "a2f74868f5f35d9e94b3eade3446760e4fa08494125791815a2061abd4ceec9a",
+   "status": "held"
   },
   "S100TQ8N": {
    "code": "7735",
@@ -4918,7 +6259,9 @@
    "filing_date": "2024-06-24",
    "parent_doc_id": null,
    "period_end": "2024-03-31",
-   "status": "wanted"
+   "rows": 799,
+   "sha256": "3fe228d127d403cb89a42b4dc4a09418a47831c6c413fd331c28a910ab8ba1c3",
+   "status": "held"
   },
   "S100TQC3": {
    "code": "7729",
@@ -4930,7 +6273,9 @@
    "filing_date": "2024-06-24",
    "parent_doc_id": null,
    "period_end": "2024-03-31",
-   "status": "wanted"
+   "rows": 781,
+   "sha256": "be26283dc367e0b6645682db0d617f5f36dca5a9e2ef953a406e1631e913e5a8",
+   "status": "held"
   },
   "S100TQZC": {
    "code": "6752",
@@ -4942,7 +6287,9 @@
    "filing_date": "2024-06-25",
    "parent_doc_id": null,
    "period_end": "2024-03-31",
-   "status": "wanted"
+   "rows": 758,
+   "sha256": "b47c60c9bb16452fb2d135e54c12dabd6635ea5683e2572bd1781b42d0ef5da3",
+   "status": "held"
   },
   "S100TR7I": {
    "code": "7203",
@@ -4954,7 +6301,9 @@
    "filing_date": "2024-06-25",
    "parent_doc_id": null,
    "period_end": "2024-03-31",
-   "status": "wanted"
+   "rows": 705,
+   "sha256": "2d87d74b900932502c188b59fc5a38a51a68e44fbec5f94eb51d8b128be20850",
+   "status": "held"
   },
   "S100TRQC": {
    "code": "7269",
@@ -4966,7 +6315,9 @@
    "filing_date": "2024-06-27",
    "parent_doc_id": null,
    "period_end": "2024-03-31",
-   "status": "wanted"
+   "rows": 791,
+   "sha256": "365b6a5083ad4540779a7f9e201f91a4ac73fcfc067855c32e7439b979855fa9",
+   "status": "held"
   },
   "S100TS53": {
    "code": "9005",
@@ -4978,7 +6329,9 @@
    "filing_date": "2024-06-27",
    "parent_doc_id": null,
    "period_end": "2024-03-31",
-   "status": "wanted"
+   "rows": 771,
+   "sha256": "258b70827fa063246b09418db1339ca4b3e6e125f7ce3e061274a9ad9018c4bb",
+   "status": "held"
   },
   "S100TS7P": {
    "code": "6758",
@@ -4990,7 +6343,9 @@
    "filing_date": "2024-06-25",
    "parent_doc_id": null,
    "period_end": "2024-03-31",
-   "status": "wanted"
+   "rows": 868,
+   "sha256": "72d0769cc03cf8f277f6467a5ca9a1012aa5c5d42dff2d8009faca23022345b2",
+   "status": "held"
   },
   "S100TT4U": {
    "code": "3099",
@@ -5002,7 +6357,9 @@
    "filing_date": "2024-06-26",
    "parent_doc_id": null,
    "period_end": "2024-03-31",
-   "status": "wanted"
+   "rows": 725,
+   "sha256": "c9d4f20ed1b294ca7043f2199553cafaa0b0476412fae6fbd75fcf3137cf6d91",
+   "status": "held"
   },
   "S100TTHB": {
    "code": "3774",
@@ -5014,7 +6371,9 @@
    "filing_date": "2024-06-28",
    "parent_doc_id": null,
    "period_end": "2024-03-31",
-   "status": "wanted"
+   "rows": 882,
+   "sha256": "ec2969ee92b4ecb9ad6346447e9fcfb858033836ac9b0ab91dc325604b29d093",
+   "status": "held"
   },
   "S100TTJ3": {
    "code": "6857",
@@ -5026,7 +6385,9 @@
    "filing_date": "2024-06-26",
    "parent_doc_id": null,
    "period_end": "2024-03-31",
-   "status": "wanted"
+   "rows": 677,
+   "sha256": "f80f36f1814d12ab3188f6b0a2c0608a660e2a6316e09afd518e98ea9e3cf293",
+   "status": "held"
   },
   "S100TUA9": {
    "code": "7202",
@@ -5038,7 +6399,9 @@
    "filing_date": "2024-06-26",
    "parent_doc_id": null,
    "period_end": "2024-03-31",
-   "status": "wanted"
+   "rows": 855,
+   "sha256": "a6c9bdcac618dfcf983948b7c4bab4db6f7e522643bf1050e72f9ab31617d9ef",
+   "status": "held"
   },
   "S100TV4Y": {
    "code": "6525",
@@ -5050,7 +6413,9 @@
    "filing_date": "2024-06-27",
    "parent_doc_id": null,
    "period_end": "2024-03-31",
-   "status": "wanted"
+   "rows": 743,
+   "sha256": "5fadad92f6dea51dc867f1d89db10b646fb63bf7ccd77de0f6b28c37881d8549",
+   "status": "held"
   },
   "S100TWFF": {
    "code": "2768",
@@ -5062,7 +6427,9 @@
    "filing_date": "2024-07-01",
    "parent_doc_id": "S100TMUB",
    "period_end": null,
-   "status": "wanted"
+   "rows": 846,
+   "sha256": "07e08deea31b84fb8d9b60de03709237cc007c25c88a99b6c78ab39de7d98e59",
+   "status": "held"
   },
   "S100TWJR": {
    "code": "9021",
@@ -5074,7 +6441,9 @@
    "filing_date": "2024-06-27",
    "parent_doc_id": "S100TOS4",
    "period_end": null,
-   "status": "wanted"
+   "rows": 847,
+   "sha256": "b11ae45f43161baced2f14f418ed31f2892c1fb8685177907f34bbd4fbe48ad4",
+   "status": "held"
   },
   "S100TXFX": {
    "code": "7201",
@@ -5086,7 +6455,9 @@
    "filing_date": "2024-06-28",
    "parent_doc_id": null,
    "period_end": "2024-03-31",
-   "status": "wanted"
+   "rows": 825,
+   "sha256": "03e33957132962d243c477c0eb8d0960c5f287725a6f53b6aab43cc8c29cb76b",
+   "status": "held"
   },
   "S100TXZ3": {
    "code": "6753",
@@ -5098,7 +6469,65 @@
    "filing_date": "2024-06-28",
    "parent_doc_id": null,
    "period_end": "2024-03-31",
-   "status": "wanted"
+   "rows": 821,
+   "sha256": "c28927b991adaf980997e33930fa2387b530406c1a788c8ca3031298cb24334d",
+   "status": "held"
+  },
+  "S100TYYX": {
+   "code": "9009",
+   "description": "訂正有価証券報告書－第180期(2022/04/01－2023/03/31)",
+   "doc_id": "S100TYYX",
+   "doc_type": "130",
+   "edinet_code": "E04091",
+   "filer_name": "京成電鉄株式会社",
+   "filing_date": "2024-07-03",
+   "parent_doc_id": "S100R39F",
+   "period_end": null,
+   "rows": 817,
+   "sha256": "c691fc73602b854d01a1907b74442dd3384a4c72d93f3b32382c7807295cef69",
+   "status": "held"
+  },
+  "S100TZLX": {
+   "code": "2269",
+   "description": "訂正有価証券報告書－第15期(2023/04/01－2024/03/31)",
+   "doc_id": "S100TZLX",
+   "doc_type": "130",
+   "edinet_code": "E21902",
+   "filer_name": "明治ホールディングス株式会社",
+   "filing_date": "2024-07-04",
+   "parent_doc_id": "S100TW0N",
+   "period_end": null,
+   "rows": 702,
+   "sha256": "c6e750917baa92904da2a11b551a5cdee4fc1f5ecc49169da364e6450f6bad2d",
+   "status": "held"
+  },
+  "S100U0FD": {
+   "code": "8031",
+   "description": "訂正有価証券報告書－第105期(2023/04/01－2024/03/31)",
+   "doc_id": "S100U0FD",
+   "doc_type": "130",
+   "edinet_code": "E02513",
+   "filer_name": "三井物産株式会社",
+   "filing_date": "2024-07-08",
+   "parent_doc_id": "S100TND7",
+   "period_end": null,
+   "rows": 788,
+   "sha256": "6ee4c0b8c8bb9aca8a4e360209ee2d054d8ea7578356a2f2bfeaf977de7909af",
+   "status": "held"
+  },
+  "S100VPXE": {
+   "code": "7272",
+   "description": "訂正有価証券報告書－第89期(2023/01/01－2023/12/31)",
+   "doc_id": "S100VPXE",
+   "doc_type": "130",
+   "edinet_code": "E02168",
+   "filer_name": "ヤマハ発動機株式会社",
+   "filing_date": "2025-05-13",
+   "parent_doc_id": "S100T32B",
+   "period_end": null,
+   "rows": 787,
+   "sha256": "e6e59844160eb15c3c20d470f3dd6605042d03c3d76c962b310587ba3bf58ccc",
+   "status": "held"
   },
   "S100VSA5": {
    "code": "8233",
@@ -5110,7 +6539,9 @@
    "filing_date": "2025-05-22",
    "parent_doc_id": null,
    "period_end": "2025-02-28",
-   "status": "wanted"
+   "rows": 831,
+   "sha256": "13c245ee1f8a5dd64c6f721afeb9952d0d3f9d1b60b4372d7d8978c527b32059",
+   "status": "held"
   },
   "S100VT7P": {
    "code": "3382",
@@ -5122,7 +6553,9 @@
    "filing_date": "2025-05-23",
    "parent_doc_id": null,
    "period_end": "2025-02-28",
-   "status": "wanted"
+   "rows": 875,
+   "sha256": "5c2de0500463c3741e5d0d6c1f69079b79bb10ed7ac9064dda5af7ee8ff55b93",
+   "status": "held"
   },
   "S100VTF8": {
    "code": "8267",
@@ -5134,7 +6567,9 @@
    "filing_date": "2025-05-29",
    "parent_doc_id": null,
    "period_end": "2025-02-28",
-   "status": "wanted"
+   "rows": 828,
+   "sha256": "499f1536166c97b27f761d58dc87ff6c9e3de8b962b4f117449b73de859ad943",
+   "status": "held"
   },
   "S100VUGL": {
    "code": "9142",
@@ -5146,7 +6581,9 @@
    "filing_date": "2025-06-18",
    "parent_doc_id": null,
    "period_end": "2025-03-31",
-   "status": "wanted"
+   "rows": 811,
+   "sha256": "40abbec712a6eb9d702d96a3dbd84a9c80de5ba8eb6fb04d8ea5198006cce2aa",
+   "status": "held"
   },
   "S100VUV0": {
    "code": "3086",
@@ -5158,7 +6595,9 @@
    "filing_date": "2025-05-30",
    "parent_doc_id": null,
    "period_end": "2025-02-28",
-   "status": "wanted"
+   "rows": 761,
+   "sha256": "1a78b026ef555e68b466ea034d9e30665fca7aba050e347787b0d45d513c0534",
+   "status": "held"
   },
   "S100VWV1": {
    "code": "9436",
@@ -5170,7 +6609,9 @@
    "filing_date": "2025-06-10",
    "parent_doc_id": null,
    "period_end": "2025-03-31",
-   "status": "wanted"
+   "rows": 887,
+   "sha256": "230a5253ec3ecf064834a0375ffd877d7fe46bbaa371572cbdd15cf43af87e57",
+   "status": "held"
   },
   "S100VWVY": {
    "code": "7203",
@@ -5182,7 +6623,9 @@
    "filing_date": "2025-06-18",
    "parent_doc_id": null,
    "period_end": "2025-03-31",
-   "status": "wanted"
+   "rows": 696,
+   "sha256": "a2422c1207e9390565f0cc418ef2fadd534932dbe1deebd6f31bf86f50633942",
+   "status": "held"
   },
   "S100VX9R": {
    "code": "8035",
@@ -5194,7 +6637,9 @@
    "filing_date": "2025-06-16",
    "parent_doc_id": null,
    "period_end": "2025-03-31",
-   "status": "wanted"
+   "rows": 665,
+   "sha256": "ddf9b55d583563e6b593c9fd25d7536c98f2cb52df5c4455def6f092f367ad56",
+   "status": "held"
   },
   "S100VXGZ": {
    "code": "9433",
@@ -5206,7 +6651,9 @@
    "filing_date": "2025-06-13",
    "parent_doc_id": null,
    "period_end": "2025-03-31",
-   "status": "wanted"
+   "rows": 983,
+   "sha256": "6f0a53998228c41e0f037a80f0677035f54e5fac3787aee3a3b4f41e85d54da1",
+   "status": "held"
   },
   "S100VXIO": {
    "code": "4523",
@@ -5218,7 +6665,9 @@
    "filing_date": "2025-06-13",
    "parent_doc_id": null,
    "period_end": "2025-03-31",
-   "status": "wanted"
+   "rows": 750,
+   "sha256": "8c113deec432a336ce2258e8675066ea004e0a7ca46b9ee1b037b615b729a5c5",
+   "status": "held"
   },
   "S100VXO3": {
    "code": "9042",
@@ -5230,7 +6679,9 @@
    "filing_date": "2025-06-16",
    "parent_doc_id": null,
    "period_end": "2025-03-31",
-   "status": "wanted"
+   "rows": 702,
+   "sha256": "9f8c826027c472f9d1e3e31dd3cd91dcd92d8255492dfb0be78e20dc273fb10d",
+   "status": "held"
   },
   "S100VXR3": {
    "code": "4503",
@@ -5242,7 +6693,9 @@
    "filing_date": "2025-06-16",
    "parent_doc_id": null,
    "period_end": "2025-03-31",
-   "status": "wanted"
+   "rows": 692,
+   "sha256": "e62a0cd496678658e8214a7a85004e3a7fcbdec6659d7ad1d1db47bf442b4a56",
+   "status": "held"
   },
   "S100VY7S": {
    "code": "2768",
@@ -5254,7 +6707,9 @@
    "filing_date": "2025-06-16",
    "parent_doc_id": null,
    "period_end": "2025-03-31",
-   "status": "wanted"
+   "rows": 853,
+   "sha256": "eddbe1d341403bc00bf982747685c7a60e374ac50d4c13be834223a5c9b3659e",
+   "status": "held"
   },
   "S100VYFN": {
    "code": "9021",
@@ -5266,7 +6721,9 @@
    "filing_date": "2025-06-16",
    "parent_doc_id": null,
    "period_end": "2025-03-31",
-   "status": "wanted"
+   "rows": 861,
+   "sha256": "9c7a9a6912392236d48ed8734296aed7a55f381eb843ec22cba0eda35df8a4af",
+   "status": "held"
   },
   "S100VYGC": {
    "code": "8002",
@@ -5278,7 +6735,9 @@
    "filing_date": "2025-06-17",
    "parent_doc_id": null,
    "period_end": "2025-03-31",
-   "status": "wanted"
+   "rows": 775,
+   "sha256": "d2ccddf0b2bbbd40abc916f9704ceee11cf092985b8f128d8045ffdd31dc0467",
+   "status": "held"
   },
   "S100VYM1": {
    "code": "8058",
@@ -5290,7 +6749,9 @@
    "filing_date": "2025-06-18",
    "parent_doc_id": null,
    "period_end": "2025-03-31",
-   "status": "wanted"
+   "rows": 808,
+   "sha256": "8ca56acce5e37658b1f1f00ad90f559f790f5466f4910aa9ed60544aff60371e",
+   "status": "held"
   },
   "S100VYN4": {
    "code": "8001",
@@ -5302,7 +6763,9 @@
    "filing_date": "2025-06-18",
    "parent_doc_id": null,
    "period_end": "2025-03-31",
-   "status": "wanted"
+   "rows": 844,
+   "sha256": "991a3681bc755429d55bbcda33af99f2b66699574a676c60b1747b10b3d1e448",
+   "status": "held"
   },
   "S100VYNR": {
    "code": "8031",
@@ -5314,7 +6777,9 @@
    "filing_date": "2025-06-17",
    "parent_doc_id": null,
    "period_end": "2025-03-31",
-   "status": "wanted"
+   "rows": 800,
+   "sha256": "499fba4a0c7d54823179cb45c03d6a10008672cd759183a450fc605809831377",
+   "status": "held"
   },
   "S100VYOD": {
    "code": "7267",
@@ -5326,7 +6791,9 @@
    "filing_date": "2025-06-18",
    "parent_doc_id": null,
    "period_end": "2025-03-31",
-   "status": "wanted"
+   "rows": 763,
+   "sha256": "1dd436c9b3b71a95f8e13a63ccaff6c15598c459a9ee45c1b147fbdde5977365",
+   "status": "held"
   },
   "S100VYOS": {
    "code": "9020",
@@ -5338,7 +6805,9 @@
    "filing_date": "2025-06-18",
    "parent_doc_id": null,
    "period_end": "2025-03-31",
-   "status": "wanted"
+   "rows": 869,
+   "sha256": "e1a85ff8209712344e726faf54d92950cc587241fccfcda36c42fb977853473a",
+   "status": "held"
   },
   "S100VYV6": {
    "code": "8053",
@@ -5350,7 +6819,9 @@
    "filing_date": "2025-06-18",
    "parent_doc_id": null,
    "period_end": "2025-03-31",
-   "status": "wanted"
+   "rows": 825,
+   "sha256": "731d72837e5155eb8226c8b4ae98cd614d696b79135324ebb64dda621d36ab69",
+   "status": "held"
   },
   "S100VYYG": {
    "code": "8053",
@@ -5362,7 +6833,9 @@
    "filing_date": "2025-06-18",
    "parent_doc_id": "S100TOTW",
    "period_end": null,
-   "status": "wanted"
+   "rows": 825,
+   "sha256": "8cff45b620d24e67a753c726bef435863303ece6d8c25705952f10b820946c03",
+   "status": "held"
   },
   "S100VZ6C": {
    "code": "7261",
@@ -5374,7 +6847,9 @@
    "filing_date": "2025-06-24",
    "parent_doc_id": null,
    "period_end": "2025-03-31",
-   "status": "wanted"
+   "rows": 787,
+   "sha256": "1a10bc2750171ffb142fd6f417838217bdb065522d6f0ce9c0ef8a1cb2bcd485",
+   "status": "held"
   },
   "S100VZ85": {
    "code": "6701",
@@ -5386,7 +6861,9 @@
    "filing_date": "2025-06-19",
    "parent_doc_id": null,
    "period_end": "2025-03-31",
-   "status": "wanted"
+   "rows": 850,
+   "sha256": "2f3e3ff7bef1d0fc45c981ea8cd4f94b4c7cd6e36fd0691ec61c1c428928580a",
+   "status": "held"
   },
   "S100VZCM": {
    "code": "4507",
@@ -5398,7 +6875,9 @@
    "filing_date": "2025-06-19",
    "parent_doc_id": null,
    "period_end": "2025-03-31",
-   "status": "wanted"
+   "rows": 754,
+   "sha256": "0a1b6a4024d45322e2ccbfd24ee5541ef7511faf26a6ace1859adb5d69b076ed",
+   "status": "held"
   },
   "S100VZM0": {
    "code": "7211",
@@ -5410,7 +6889,9 @@
    "filing_date": "2025-06-18",
    "parent_doc_id": "S100TPY6",
    "period_end": null,
-   "status": "wanted"
+   "rows": 735,
+   "sha256": "9116267a82f9277d66a9c49ec53cfb765eb651fc46216ef9b1bba97ab51351da",
+   "status": "held"
   },
   "S100VZM9": {
    "code": "8015",
@@ -5422,7 +6903,9 @@
    "filing_date": "2025-06-19",
    "parent_doc_id": null,
    "period_end": "2025-03-31",
-   "status": "wanted"
+   "rows": 823,
+   "sha256": "1a592f4d6d7f47f57a7d52ac4f35f518a5f87c3ef667e25d7b067908371d7ffa",
+   "status": "held"
   },
   "S100VZMJ": {
    "code": "7211",
@@ -5434,7 +6917,9 @@
    "filing_date": "2025-06-18",
    "parent_doc_id": null,
    "period_end": "2025-03-31",
-   "status": "wanted"
+   "rows": 736,
+   "sha256": "3fbff926ea444a9e3a24044cc0871b8ce5124f063768a2657f018d26d4ae9b3d",
+   "status": "held"
   },
   "S100VZW3": {
    "code": "7735",
@@ -5446,7 +6931,9 @@
    "filing_date": "2025-06-19",
    "parent_doc_id": null,
    "period_end": "2025-03-31",
-   "status": "wanted"
+   "rows": 763,
+   "sha256": "276e18953290adc6de7ebfd9b7002eff1f5b243deb00f018711961530ca87665",
+   "status": "held"
   },
   "S100W07G": {
    "code": "4502",
@@ -5458,7 +6945,9 @@
    "filing_date": "2025-06-25",
    "parent_doc_id": null,
    "period_end": "2025-03-31",
-   "status": "wanted"
+   "rows": 813,
+   "sha256": "5dcfa4c87fe61467f94ddd08df867a91248e133cf17bc4dfb6d862ac4e23551f",
+   "status": "held"
   },
   "S100W0EM": {
    "code": "6503",
@@ -5470,7 +6959,9 @@
    "filing_date": "2025-06-20",
    "parent_doc_id": null,
    "period_end": "2025-03-31",
-   "status": "wanted"
+   "rows": 734,
+   "sha256": "5c8a4d0b5c3ecb8a199093350276c143200ef1b3f53264f05b62ad1686c77641",
+   "status": "held"
   },
   "S100W0F3": {
    "code": "6752",
@@ -5482,7 +6973,9 @@
    "filing_date": "2025-06-20",
    "parent_doc_id": null,
    "period_end": "2025-03-31",
-   "status": "wanted"
+   "rows": 769,
+   "sha256": "deec712e5e24a3d5d4715c5304c9e817ae58aaf471160b91ab135d51ffb2cd24",
+   "status": "held"
   },
   "S100W0JY": {
    "code": "6146",
@@ -5494,7 +6987,9 @@
    "filing_date": "2025-06-24",
    "parent_doc_id": null,
    "period_end": "2025-03-31",
-   "status": "wanted"
+   "rows": 685,
+   "sha256": "b6969701034157d53d0ecc1e7993e5a74b956630a6e63643684facc53405879c",
+   "status": "held"
   },
   "S100W0K6": {
    "code": "7729",
@@ -5506,7 +7001,9 @@
    "filing_date": "2025-06-20",
    "parent_doc_id": null,
    "period_end": "2025-03-31",
-   "status": "wanted"
+   "rows": 777,
+   "sha256": "445c3ad3968f6f4b268b9a2ba232b0da6001cd4b56f94d33d70d82143a4664de",
+   "status": "held"
   },
   "S100W16O": {
    "code": "3099",
@@ -5518,7 +7015,9 @@
    "filing_date": "2025-06-20",
    "parent_doc_id": null,
    "period_end": "2025-03-31",
-   "status": "wanted"
+   "rows": 715,
+   "sha256": "d4366e75cb7daa3f2d88374b05ca65cb09c4675e11888cc6ba7d9fc232dda1cd",
+   "status": "held"
   },
   "S100W178": {
    "code": "6504",
@@ -5530,7 +7029,9 @@
    "filing_date": "2025-06-23",
    "parent_doc_id": null,
    "period_end": "2025-03-31",
-   "status": "wanted"
+   "rows": 765,
+   "sha256": "88b7e9caba93fa6346903957b3af30d136c0eb4ebbbb28ef7c6eb1bc00641dee",
+   "status": "held"
   },
   "S100W17I": {
    "code": "4568",
@@ -5542,7 +7043,9 @@
    "filing_date": "2025-06-20",
    "parent_doc_id": null,
    "period_end": "2025-03-31",
-   "status": "wanted"
+   "rows": 825,
+   "sha256": "808cc718e1a204b13772f6291cd96b8f5d6ccf8217829776cc02dbf629ccc5dd",
+   "status": "held"
   },
   "S100W19Q": {
    "code": "6758",
@@ -5554,7 +7057,9 @@
    "filing_date": "2025-06-20",
    "parent_doc_id": null,
    "period_end": "2025-03-31",
-   "status": "wanted"
+   "rows": 866,
+   "sha256": "88e0ed661b7cfb82bb4420913aac3dd043531692b46f39ffbba7db7e3a0f70aa",
+   "status": "held"
   },
   "S100W1AE": {
    "code": "7270",
@@ -5566,7 +7071,9 @@
    "filing_date": "2025-06-23",
    "parent_doc_id": null,
    "period_end": "2025-03-31",
-   "status": "wanted"
+   "rows": 835,
+   "sha256": "f871970be2efaaea780bacb49560f38f2ee11f6f0fe11ef6ec042de86891e8b0",
+   "status": "held"
   },
   "S100W1DS": {
    "code": "6702",
@@ -5578,7 +7085,9 @@
    "filing_date": "2025-06-20",
    "parent_doc_id": null,
    "period_end": "2025-03-31",
-   "status": "wanted"
+   "rows": 778,
+   "sha256": "d9e5afbc4e4da835c7e1bd5fdb297214887c4aace1c7923b7918d9fd52b8be6b",
+   "status": "held"
   },
   "S100W1FL": {
    "code": "9432",
@@ -5590,7 +7099,9 @@
    "filing_date": "2025-06-20",
    "parent_doc_id": null,
    "period_end": "2025-03-31",
-   "status": "wanted"
+   "rows": 803,
+   "sha256": "7c33acacf82b1c0069b6257bf6103691b2402ea7770025cad962c56db1c1a2e9",
+   "status": "held"
   },
   "S100W24R": {
    "code": "9005",
@@ -5602,7 +7113,9 @@
    "filing_date": "2025-06-23",
    "parent_doc_id": "S100TS53",
    "period_end": null,
-   "status": "wanted"
+   "rows": 771,
+   "sha256": "a52cbe950ff35eb5ae7c26c251e0297de454e106415a459e186c43b2c7d5d761",
+   "status": "held"
   },
   "S100W254": {
    "code": "9005",
@@ -5614,7 +7127,9 @@
    "filing_date": "2025-06-23",
    "parent_doc_id": "S100R7UU",
    "period_end": null,
-   "status": "wanted"
+   "rows": 787,
+   "sha256": "ed2f1a81b9ff074f07e1f91794b0c860d2b1682d9130005214d4093c8eb26aa6",
+   "status": "held"
   },
   "S100W2UQ": {
    "code": "7201",
@@ -5626,7 +7141,9 @@
    "filing_date": "2025-06-23",
    "parent_doc_id": null,
    "period_end": "2025-03-31",
-   "status": "wanted"
+   "rows": 816,
+   "sha256": "3242f283838496270d1779adc845bec3afca5df99ab13438be8858add9cabd8c",
+   "status": "held"
   },
   "S100W2Z6": {
    "code": "9022",
@@ -5638,7 +7155,9 @@
    "filing_date": "2025-06-24",
    "parent_doc_id": null,
    "period_end": "2025-03-31",
-   "status": "wanted"
+   "rows": 787,
+   "sha256": "bbf7ee50dacbaeeb8cd5147df29eb5401ebcbdf671bd87d234898e0580326a55",
+   "status": "held"
   },
   "S100W3P2": {
    "code": "9434",
@@ -5650,7 +7169,9 @@
    "filing_date": "2025-06-25",
    "parent_doc_id": null,
    "period_end": "2025-03-31",
-   "status": "wanted"
+   "rows": 998,
+   "sha256": "a3ae43e484f54a19b2eee7ff85108c121b01f4f9759d38d6f8c927f10f8d2cbf",
+   "status": "held"
   },
   "S100W4E8": {
    "code": "6857",
@@ -5662,7 +7183,9 @@
    "filing_date": "2025-06-25",
    "parent_doc_id": null,
    "period_end": "2025-03-31",
-   "status": "wanted"
+   "rows": 669,
+   "sha256": "741c9a8a5aaf84a58d201901148951d4ff96ad74cb5a7b8b6231bc395222f828",
+   "status": "held"
   },
   "S100W4GF": {
    "code": "7202",
@@ -5674,7 +7197,9 @@
    "filing_date": "2025-06-25",
    "parent_doc_id": null,
    "period_end": "2025-03-31",
-   "status": "wanted"
+   "rows": 869,
+   "sha256": "9ed346640e6713def1df4eed0acc1e89c676a4187a0c94d0482d9bd81020358e",
+   "status": "held"
   },
   "S100W4MT": {
    "code": "7269",
@@ -5686,7 +7211,9 @@
    "filing_date": "2025-06-27",
    "parent_doc_id": null,
    "period_end": "2025-03-31",
-   "status": "wanted"
+   "rows": 837,
+   "sha256": "72ab68fa5aa67c1e0ed2b3665218ea386c323dcb56a3f423003d4663f7f5099c",
+   "status": "held"
   },
   "S100W56G": {
    "code": "6501",
@@ -5698,7 +7225,9 @@
    "filing_date": "2025-06-25",
    "parent_doc_id": null,
    "period_end": "2025-03-31",
-   "status": "wanted"
+   "rows": 774,
+   "sha256": "af3a704b1723a944e4f5fa592b7780795aa203ff777c25211fd3d4c77c51f96e",
+   "status": "held"
   },
   "S100W5DK": {
    "code": "9843",
@@ -5710,7 +7239,9 @@
    "filing_date": "2025-06-25",
    "parent_doc_id": null,
    "period_end": "2025-03-31",
-   "status": "wanted"
+   "rows": 834,
+   "sha256": "b8282ccd7a1e0d7ca8c5c958367a5bc01dc8c9cf0929d5e38d8f1d27051430c3",
+   "status": "held"
   },
   "S100W5F7": {
    "code": "6753",
@@ -5722,7 +7253,9 @@
    "filing_date": "2025-06-26",
    "parent_doc_id": null,
    "period_end": "2025-03-31",
-   "status": "wanted"
+   "rows": 812,
+   "sha256": "a2a269adfcf970df2ddb51e29e0b4ffe26133215c45419450546f210bb645a64",
+   "status": "held"
   },
   "S100W60T": {
    "code": "6525",
@@ -5734,7 +7267,9 @@
    "filing_date": "2025-06-26",
    "parent_doc_id": null,
    "period_end": "2025-03-31",
-   "status": "wanted"
+   "rows": 726,
+   "sha256": "084d309e412a2cf468e275485f6b11805d62611761fd7db7ab72c21e1948932d",
+   "status": "held"
   },
   "S100W6EI": {
    "code": "9005",
@@ -5746,7 +7281,9 @@
    "filing_date": "2025-06-27",
    "parent_doc_id": null,
    "period_end": "2025-03-31",
-   "status": "wanted"
+   "rows": 774,
+   "sha256": "0389ae3630b76643699035765b36272de99b7fdad64f2855088b28983e5ff5e4",
+   "status": "held"
   },
   "S100W7DL": {
    "code": "3774",
@@ -5758,7 +7295,37 @@
    "filing_date": "2025-06-30",
    "parent_doc_id": null,
    "period_end": "2025-03-31",
-   "status": "wanted"
+   "rows": 883,
+   "sha256": "2ed2344a74c136f68be252d78913a520a868ad5c5254ce54d85b3d0a62e5f58a",
+   "status": "held"
+  },
+  "S100XZ2X": {
+   "code": "4751",
+   "description": "訂正有価証券報告書－第28期(2024/10/01－2025/09/30)",
+   "doc_id": "S100XZ2X",
+   "doc_type": "130",
+   "edinet_code": "E05072",
+   "filer_name": "株式会社サイバーエージェント",
+   "filing_date": "2026-04-15",
+   "parent_doc_id": "S100XCU9",
+   "period_end": null,
+   "rows": 673,
+   "sha256": "f8dc186bdff05ec3b66f634dd2624c20a0cf14b3be3d66d73b2efa62b9c525fb",
+   "status": "held"
+  },
+  "S100Y2PP": {
+   "code": "8227",
+   "description": "有価証券報告書－第73期(2025/02/21－2026/02/20)",
+   "doc_id": "S100Y2PP",
+   "doc_type": "120",
+   "edinet_code": "E03137",
+   "filer_name": "株式会社しまむら",
+   "filing_date": "2026-05-12",
+   "parent_doc_id": null,
+   "period_end": "2026-02-20",
+   "rows": 751,
+   "sha256": "f10b9bc6bff8e1c3d049281f50e5f89de492613043369ffe606d5782de419ecb",
+   "status": "held"
   },
   "S100Y4VB": {
    "code": "3382",
@@ -5770,7 +7337,9 @@
    "filing_date": "2026-05-20",
    "parent_doc_id": null,
    "period_end": "2026-02-28",
-   "status": "wanted"
+   "rows": 864,
+   "sha256": "ca4a0bc30259f3bfba38b7418891adc41d0365463223e9c9b49ea35e148eb62a",
+   "status": "held"
   },
   "S100Y4X5": {
    "code": "8233",
@@ -5782,7 +7351,9 @@
    "filing_date": "2026-05-20",
    "parent_doc_id": null,
    "period_end": "2026-02-28",
-   "status": "wanted"
+   "rows": 848,
+   "sha256": "478a9c9d0e28f6b04bcb33b9edd16f06b51d00fc6799baf1f2ef3d4dbadcecb1",
+   "status": "held"
   },
   "S100Y5VH": {
    "code": "8267",
@@ -5794,7 +7365,9 @@
    "filing_date": "2026-05-25",
    "parent_doc_id": null,
    "period_end": "2026-02-28",
-   "status": "wanted"
+   "rows": 836,
+   "sha256": "099cc1dab1b4ca8dcb9f0e1146934b146ceaa3a6373a2b9686661e78cf4b97b6",
+   "status": "held"
   },
   "S100Y6HR": {
    "code": "9142",
@@ -5806,7 +7379,9 @@
    "filing_date": "2026-06-19",
    "parent_doc_id": null,
    "period_end": "2026-03-31",
-   "status": "wanted"
+   "rows": 800,
+   "sha256": "095a8af7ffa577c8f4541243e3f079e4560fde861c54a19e07ba7ad7291b2a34",
+   "status": "held"
   },
   "S100Y6K0": {
    "code": "3086",
@@ -5818,7 +7393,9 @@
    "filing_date": "2026-05-26",
    "parent_doc_id": null,
    "period_end": "2026-02-28",
-   "status": "wanted"
+   "rows": 752,
+   "sha256": "3d72115ceb64e747d2cb753008fd1922c68f342d53cb4f3f1cba1cfe1a2af46b",
+   "status": "held"
   },
   "S100Y8NY": {
    "code": "7203",
@@ -5830,7 +7407,9 @@
    "filing_date": "2026-06-10",
    "parent_doc_id": null,
    "period_end": "2026-03-31",
-   "status": "wanted"
+   "rows": 699,
+   "sha256": "e32f8e1322bfd07555be9912c53e47c322c0784559ef39f9ad9b0a34ab133441",
+   "status": "held"
   },
   "S100Y9EI": {
    "code": "2768",
@@ -5842,7 +7421,9 @@
    "filing_date": "2026-06-09",
    "parent_doc_id": null,
    "period_end": "2026-03-31",
-   "status": "wanted"
+   "rows": 831,
+   "sha256": "3f81ead6507379477d0ab75c345bda9876060b06c351cd38c02ed8a476c4db22",
+   "status": "held"
   },
   "S100Y9T5": {
    "code": "9436",
@@ -5854,7 +7435,9 @@
    "filing_date": "2026-06-09",
    "parent_doc_id": null,
    "period_end": "2026-03-31",
-   "status": "wanted"
+   "rows": 865,
+   "sha256": "ff1efeaa90199fea90d2d5fea514768e0612fc5e4c3532a722ce240f195460bb",
+   "status": "held"
   },
   "S100YA6H": {
    "code": "8001",
@@ -5866,7 +7449,9 @@
    "filing_date": "2026-06-12",
    "parent_doc_id": null,
    "period_end": "2026-03-31",
-   "status": "wanted"
+   "rows": 838,
+   "sha256": "6c88ba23fd24ca9cec47d2f67f096b87e5ed84714fc2be9124c81a41284b2cd8",
+   "status": "held"
   },
   "S100YARD": {
    "code": "8053",
@@ -5878,7 +7463,9 @@
    "filing_date": "2026-06-12",
    "parent_doc_id": null,
    "period_end": "2026-03-31",
-   "status": "wanted"
+   "rows": 816,
+   "sha256": "5a8f597ea8d000a6db5030228d043b2f071f5a1fb76ee4e6a18e07309188df61",
+   "status": "held"
   },
   "S100YAVT": {
    "code": "8031",
@@ -5890,7 +7477,9 @@
    "filing_date": "2026-06-12",
    "parent_doc_id": null,
    "period_end": "2026-03-31",
-   "status": "wanted"
+   "rows": 786,
+   "sha256": "c7d5c4c8d0b26fbe3f8f5a73ae7701e24d8faeca826fe4b9565e96808a174539",
+   "status": "held"
   },
   "S100YAY4": {
    "code": "8002",
@@ -5902,7 +7491,9 @@
    "filing_date": "2026-06-12",
    "parent_doc_id": null,
    "period_end": "2026-03-31",
-   "status": "wanted"
+   "rows": 763,
+   "sha256": "277489bad573d625ae929459d46af7cf638913b6b20dbd2a685ab2f7fb31fbc6",
+   "status": "held"
   },
   "S100YB05": {
    "code": "4523",
@@ -5914,7 +7505,9 @@
    "filing_date": "2026-06-12",
    "parent_doc_id": null,
    "period_end": "2026-03-31",
-   "status": "wanted"
+   "rows": 759,
+   "sha256": "471f99f616942224ec79beb5c8736717e2973711d26166b2f5dbf5bf8a3f2c4e",
+   "status": "held"
   },
   "S100YB25": {
    "code": "8058",
@@ -5926,7 +7519,9 @@
    "filing_date": "2026-06-12",
    "parent_doc_id": null,
    "period_end": "2026-03-31",
-   "status": "wanted"
+   "rows": 815,
+   "sha256": "05a94da076ea9f173e94f7909ca34c870c247ad3fed3f347ae169d1124678d4e",
+   "status": "held"
   },
   "S100YB5L": {
    "code": "4502",
@@ -5938,7 +7533,9 @@
    "filing_date": "2026-06-17",
    "parent_doc_id": null,
    "period_end": "2026-03-31",
-   "status": "wanted"
+   "rows": 805,
+   "sha256": "383bc5e5cb57fc5b39c3e05c90667a404eebd6fe2c602de7574bdfdba6f0c306",
+   "status": "held"
   },
   "S100YBFV": {
    "code": "6701",
@@ -5950,7 +7547,9 @@
    "filing_date": "2026-06-18",
    "parent_doc_id": null,
    "period_end": "2026-03-31",
-   "status": "wanted"
+   "rows": 861,
+   "sha256": "a7b24d4f1fc976172cd10c17d987895aee549a8482b5c73e323441fa36a05b9c",
+   "status": "held"
   },
   "S100YBPK": {
    "code": "4503",
@@ -5962,7 +7561,9 @@
    "filing_date": "2026-06-16",
    "parent_doc_id": null,
    "period_end": "2026-03-31",
-   "status": "wanted"
+   "rows": 689,
+   "sha256": "fe2121b9e8c635709050de18c0f2925fcfe193a8f4d788d1a1bd15e302f555a1",
+   "status": "held"
   },
   "S100YC6I": {
    "code": "6146",
@@ -5974,7 +7575,9 @@
    "filing_date": "2026-06-16",
    "parent_doc_id": null,
    "period_end": "2026-03-31",
-   "status": "wanted"
+   "rows": 678,
+   "sha256": "71e7a75a843c640bf953a7b98e5fd270b566da78c71429ac9b049b53b7fd7fde",
+   "status": "held"
   },
   "S100YC7N": {
    "code": "9020",
@@ -5986,7 +7589,9 @@
    "filing_date": "2026-06-17",
    "parent_doc_id": null,
    "period_end": "2026-03-31",
-   "status": "wanted"
+   "rows": 860,
+   "sha256": "c6b01a87b357dcacd381ba230021d2401b26270fa9c1f6a5110e426a9e96c7c8",
+   "status": "held"
   },
   "S100YCBL": {
    "code": "9042",
@@ -5998,7 +7603,9 @@
    "filing_date": "2026-06-17",
    "parent_doc_id": null,
    "period_end": "2026-03-31",
-   "status": "wanted"
+   "rows": 703,
+   "sha256": "189c84d4d74ba2c1d655f85640aef5b06872aba49db645169f6cd8dd1dfdfb0b",
+   "status": "held"
   },
   "S100YCFK": {
    "code": "9021",
@@ -6010,7 +7617,9 @@
    "filing_date": "2026-06-16",
    "parent_doc_id": null,
    "period_end": "2026-03-31",
-   "status": "wanted"
+   "rows": 858,
+   "sha256": "85671d9f9bad4f42746607ee07cf55e713dcb603bbfbfeb51b77c18854ac56a2",
+   "status": "held"
   },
   "S100YCMC": {
    "code": "7211",
@@ -6022,7 +7631,9 @@
    "filing_date": "2026-06-16",
    "parent_doc_id": null,
    "period_end": "2026-03-31",
-   "status": "wanted"
+   "rows": 730,
+   "sha256": "7df33816db4cea778c80187a161539185a44b50ad1396d11e8636c08710aae18",
+   "status": "held"
   },
   "S100YCP3": {
    "code": "9432",
@@ -6034,7 +7645,9 @@
    "filing_date": "2026-06-16",
    "parent_doc_id": null,
    "period_end": "2026-03-31",
-   "status": "wanted"
+   "rows": 814,
+   "sha256": "a2deed3c8d3bc5ffc2032aa676c9c886dcc85577d9767702cf121d6239f473bf",
+   "status": "held"
   },
   "S100YD3V": {
    "code": "6503",
@@ -6046,7 +7659,9 @@
    "filing_date": "2026-06-19",
    "parent_doc_id": null,
    "period_end": "2026-03-31",
-   "status": "wanted"
+   "rows": 747,
+   "sha256": "bd99fd799f8da8d58f23d438851efefcb6b173be374912d95a8b3a828879b369",
+   "status": "held"
   },
   "S100YD7C": {
    "code": "3099",
@@ -6058,7 +7673,9 @@
    "filing_date": "2026-06-17",
    "parent_doc_id": null,
    "period_end": "2026-03-31",
-   "status": "wanted"
+   "rows": 706,
+   "sha256": "07bf8ca57c4545a8af6aea63ef12c54bfc764a27b50d5166eea141e511283f88",
+   "status": "held"
   },
   "S100YD7H": {
    "code": "9022",
@@ -6070,7 +7687,9 @@
    "filing_date": "2026-06-22",
    "parent_doc_id": null,
    "period_end": "2026-03-31",
-   "status": "wanted"
+   "rows": 783,
+   "sha256": "231dd17965de6eb8be68e8a65e76af8375940969d09aa1306f37aef38b0203de",
+   "status": "held"
   },
   "S100YD8J": {
    "code": "8015",
@@ -6082,7 +7701,9 @@
    "filing_date": "2026-06-18",
    "parent_doc_id": null,
    "period_end": "2026-03-31",
-   "status": "wanted"
+   "rows": 820,
+   "sha256": "2e7507c3619d894386d9e6d0a83e0585d6f70a3de4266791978997c7979557dc",
+   "status": "held"
   },
   "S100YDD9": {
    "code": "7267",
@@ -6094,7 +7715,9 @@
    "filing_date": "2026-06-18",
    "parent_doc_id": null,
    "period_end": "2026-03-31",
-   "status": "wanted"
+   "rows": 774,
+   "sha256": "ba9925152f9a3c1f7c53e99e7aab6ee92c3935b3bf140b031c5915cb8451e8fa",
+   "status": "held"
   },
   "S100YDK3": {
    "code": "8058",
@@ -6106,7 +7729,9 @@
    "filing_date": "2026-06-18",
    "parent_doc_id": "S100YB25",
    "period_end": null,
-   "status": "wanted"
+   "rows": 815,
+   "sha256": "26c22247af2bb539aabb97e77a5f31c55283959cd2fdb6275e25cfa5cb03b0ed",
+   "status": "held"
   },
   "S100YDZ1": {
    "code": "7261",
@@ -6118,7 +7743,9 @@
    "filing_date": "2026-06-23",
    "parent_doc_id": null,
    "period_end": "2026-03-31",
-   "status": "wanted"
+   "rows": 816,
+   "sha256": "7badbbdd35778e7de223e9605eff4d5ef123796f28db60b564e96636c0f1ff04",
+   "status": "held"
   },
   "S100YE2C": {
    "code": "6758",
@@ -6130,7 +7757,9 @@
    "filing_date": "2026-06-18",
    "parent_doc_id": null,
    "period_end": "2026-03-31",
-   "status": "wanted"
+   "rows": 874,
+   "sha256": "8aaada1dff0dc83b341aac209d67599703d47b05d20be18db36fd577f5cbee76",
+   "status": "held"
   },
   "S100YE63": {
    "code": "9005",
@@ -6142,7 +7771,9 @@
    "filing_date": "2026-06-23",
    "parent_doc_id": null,
    "period_end": "2026-03-31",
-   "status": "wanted"
+   "rows": 789,
+   "sha256": "6e9ffee6b0a9679f66dd3d010caa5600bbc1fd7cc971c7046d0256b50b2606ed",
+   "status": "held"
   },
   "S100YE76": {
    "code": "9434",
@@ -6154,7 +7785,9 @@
    "filing_date": "2026-06-19",
    "parent_doc_id": null,
    "period_end": "2026-03-31",
-   "status": "wanted"
+   "rows": 986,
+   "sha256": "213088b20d3a833fb40b0fbe12314590f1dce3493684ff6bb806684812182816",
+   "status": "held"
   },
   "S100YEEB": {
    "code": "6504",
@@ -6166,7 +7799,9 @@
    "filing_date": "2026-06-19",
    "parent_doc_id": null,
    "period_end": "2026-03-31",
-   "status": "wanted"
+   "rows": 768,
+   "sha256": "99d111b1e96e4a7b11c79f7794f526c02513e7cf6b29674a5d17792606397638",
+   "status": "held"
   },
   "S100YEOO": {
    "code": "8035",
@@ -6178,7 +7813,9 @@
    "filing_date": "2026-06-22",
    "parent_doc_id": null,
    "period_end": "2026-03-31",
-   "status": "wanted"
+   "rows": 678,
+   "sha256": "be19b2ca5dd4acb1b82860819bc03457ed2eb952ae6efc1351b91385728e3be8",
+   "status": "held"
   },
   "S100YEOP": {
    "code": "7729",
@@ -6190,7 +7827,9 @@
    "filing_date": "2026-06-19",
    "parent_doc_id": null,
    "period_end": "2026-03-31",
-   "status": "wanted"
+   "rows": 784,
+   "sha256": "6c44b5790f7649ed1988454d9e39f1b6b49f73284c64da28f62303cc6882079a",
+   "status": "held"
   },
   "S100YETA": {
    "code": "6752",
@@ -6202,7 +7841,9 @@
    "filing_date": "2026-06-19",
    "parent_doc_id": null,
    "period_end": "2026-03-31",
-   "status": "wanted"
+   "rows": 782,
+   "sha256": "40d1e5f734133e4a71ef9e4d0ae14b5f5612ece57c6ae4b2e49aec2c08d2ac45",
+   "status": "held"
   },
   "S100YEY0": {
    "code": "4568",
@@ -6214,7 +7855,9 @@
    "filing_date": "2026-06-19",
    "parent_doc_id": null,
    "period_end": "2026-03-31",
-   "status": "wanted"
+   "rows": 840,
+   "sha256": "742d7fbc82aa6af9e6adcbce1ba40738e3d8d15c531609f99e96f386f9ee687a",
+   "status": "held"
   },
   "S100YF57": {
    "code": "4507",
@@ -6226,7 +7869,9 @@
    "filing_date": "2026-06-19",
    "parent_doc_id": null,
    "period_end": "2026-03-31",
-   "status": "wanted"
+   "rows": 775,
+   "sha256": "460f163dd87fae5d277fa47b52e74f5bed267303091cda6bdd9d4239565cea07",
+   "status": "held"
   },
   "S100YF9D": {
    "code": "7270",
@@ -6238,7 +7883,9 @@
    "filing_date": "2026-06-22",
    "parent_doc_id": "S100W1AE",
    "period_end": null,
-   "status": "wanted"
+   "rows": 835,
+   "sha256": "61fd4e6f9895b8453eaecdaad57d796822afcf138cc1880abf63e7115f25538a",
+   "status": "held"
   },
   "S100YFBQ": {
    "code": "7202",
@@ -6250,7 +7897,9 @@
    "filing_date": "2026-06-23",
    "parent_doc_id": null,
    "period_end": "2026-03-31",
-   "status": "wanted"
+   "rows": 883,
+   "sha256": "695a98eb5d77448c178097ef4197bbc611d7e389379722a9adb09026bf2fd4e7",
+   "status": "held"
   },
   "S100YFG2": {
    "code": "7269",
@@ -6262,7 +7911,9 @@
    "filing_date": "2026-06-23",
    "parent_doc_id": null,
    "period_end": "2026-03-31",
-   "status": "wanted"
+   "rows": 826,
+   "sha256": "ccad95c4a81aad12c2b5b15f7c039b421442b6a4e397f0ddbd4380bef8505612",
+   "status": "held"
   },
   "S100YFKZ": {
    "code": "7270",
@@ -6274,7 +7925,9 @@
    "filing_date": "2026-06-22",
    "parent_doc_id": null,
    "period_end": "2026-03-31",
-   "status": "wanted"
+   "rows": 843,
+   "sha256": "3b378895972126eca4f76ef032ad0207dddaed7a26689346be3785b4e3949118",
+   "status": "held"
   },
   "S100YGBO": {
    "code": "6501",
@@ -6286,7 +7939,9 @@
    "filing_date": "2026-06-22",
    "parent_doc_id": null,
    "period_end": "2026-03-31",
-   "status": "wanted"
+   "rows": 785,
+   "sha256": "979e409966c350dec8fd29451cace8ed7ce0e826dedb8574d3d177e668ac5ad2",
+   "status": "held"
   },
   "S100YH2B": {
    "code": "7201",
@@ -6298,7 +7953,9 @@
    "filing_date": "2026-06-22",
    "parent_doc_id": null,
    "period_end": "2026-03-31",
-   "status": "wanted"
+   "rows": 813,
+   "sha256": "a0139eb88a76aa5c49775d4b0f53fee449b6ec1a41c72f65a43fbb6a58a3049d",
+   "status": "held"
   },
   "S100YH51": {
    "code": "6753",
@@ -6310,7 +7967,9 @@
    "filing_date": "2026-06-23",
    "parent_doc_id": "S100R5CO",
    "period_end": null,
-   "status": "wanted"
+   "rows": 837,
+   "sha256": "e0fa25c6b3280fc28963fa5b0ae81788a4e93fb01cf4e1b94757f4f5ee8bc2e7",
+   "status": "held"
   },
   "S100YH52": {
    "code": "6753",
@@ -6322,7 +7981,9 @@
    "filing_date": "2026-06-23",
    "parent_doc_id": "S100TXZ3",
    "period_end": null,
-   "status": "wanted"
+   "rows": 821,
+   "sha256": "8c4dc95b1975df2ad1b408d8d72046239c7ce41a58dd67f8dcf3d3e2730ad4a5",
+   "status": "held"
   },
   "S100YH53": {
    "code": "6753",
@@ -6334,7 +7995,9 @@
    "filing_date": "2026-06-23",
    "parent_doc_id": "S100W5F7",
    "period_end": null,
-   "status": "wanted"
+   "rows": 812,
+   "sha256": "5813adfd77f4f9bc697e122363060134979a941831b3a2b936c78ccdbaf130e9",
+   "status": "held"
   },
   "S100YHYH": {
    "code": "3774",
@@ -6346,7 +8009,9 @@
    "filing_date": "2026-06-25",
    "parent_doc_id": null,
    "period_end": "2026-03-31",
-   "status": "wanted"
+   "rows": 886,
+   "sha256": "c2762aa95f55045eaa10930a20e814e549b5eab4851d24b611d6fdb92e920d6e",
+   "status": "held"
   },
   "S100YHZV": {
    "code": "6753",
@@ -6358,7 +8023,9 @@
    "filing_date": "2026-06-23",
    "parent_doc_id": null,
    "period_end": "2026-03-31",
-   "status": "wanted"
+   "rows": 802,
+   "sha256": "b57c39cb17578819441562769a94ab4260a177eedd13fe0365f65bbbc5a9b3d7",
+   "status": "held"
   },
   "S100YIMF": {
    "code": "9843",
@@ -6370,7 +8037,9 @@
    "filing_date": "2026-06-24",
    "parent_doc_id": null,
    "period_end": "2026-03-31",
-   "status": "wanted"
+   "rows": 846,
+   "sha256": "5d86022ea77ef7857395bc55256c2f2f53e6078bcc8f9e581aafedae0685045d",
+   "status": "held"
   },
   "S100YJUA": {
    "code": "6525",
@@ -6382,7 +8051,9 @@
    "filing_date": "2026-06-25",
    "parent_doc_id": null,
    "period_end": "2026-03-31",
-   "status": "wanted"
+   "rows": 709,
+   "sha256": "fef1756dc9aba0f5060930f5dcb755994dd72ff83eb79a0567c71f1c9c7013ad",
+   "status": "held"
   },
   "S100YK9N": {
    "code": "7735",
@@ -6394,7 +8065,9 @@
    "filing_date": "2026-06-25",
    "parent_doc_id": null,
    "period_end": "2026-03-31",
-   "status": "wanted"
+   "rows": 762,
+   "sha256": "cb2914b7eb9693b7d842254c45b48cb2d5c22924128407f759d856dd51770f24",
+   "status": "held"
   },
   "S100YKG2": {
    "code": "9433",
@@ -6406,7 +8079,9 @@
    "filing_date": "2026-06-25",
    "parent_doc_id": null,
    "period_end": "2026-03-31",
-   "status": "wanted"
+   "rows": 994,
+   "sha256": "7526c2a1374cbed91170e26b2a105ba7feefc19ded993539188b67d89aa71d7a",
+   "status": "held"
   },
   "S100YKTA": {
    "code": "6857",
@@ -6418,7 +8093,9 @@
    "filing_date": "2026-06-26",
    "parent_doc_id": null,
    "period_end": "2026-03-31",
-   "status": "wanted"
+   "rows": 681,
+   "sha256": "c743ad42dc6f36ec20669b685bc842f93c9279d6059df705b61c8fe0911eb6ce",
+   "status": "held"
   },
   "S100YM3K": {
    "code": "6702",
@@ -6430,7 +8107,9 @@
    "filing_date": "2026-06-26",
    "parent_doc_id": null,
    "period_end": "2026-03-31",
-   "status": "wanted"
+   "rows": 790,
+   "sha256": "d5974df6a89d162a59a0739b85faee790340caae0caefc054862abaea6941d33",
+   "status": "held"
   },
   "S100YOFN": {
    "code": "4568",
@@ -6442,7 +8121,9 @@
    "filing_date": "2026-07-03",
    "parent_doc_id": "S100YEY0",
    "period_end": null,
-   "status": "wanted"
+   "rows": 840,
+   "sha256": "e9ee41c3edec501e4e67dad2560c4b4313f9e22b87bca3811c5b879a21f741df",
+   "status": "held"
   },
   "S100YOTC": {
    "code": "8015",
@@ -6454,7 +8135,9 @@
    "filing_date": "2026-07-06",
    "parent_doc_id": "S100R1J4",
    "period_end": null,
-   "status": "wanted"
+   "rows": 817,
+   "sha256": "9e6e9d01c865a85cabccaded4c646438a5d1116f0591eebb149b3511109f765d",
+   "status": "held"
   },
   "S100YOTI": {
    "code": "8015",
@@ -6466,7 +8149,9 @@
    "filing_date": "2026-07-06",
    "parent_doc_id": "S100TO14",
    "period_end": null,
-   "status": "wanted"
+   "rows": 817,
+   "sha256": "7f3141f50c7479a204c95c8d6287d3af7625c5db3a5a072fa2ef12b08a8123a4",
+   "status": "held"
   },
   "S100YOTN": {
    "code": "8015",
@@ -6478,7 +8163,9 @@
    "filing_date": "2026-07-06",
    "parent_doc_id": "S100VZM9",
    "period_end": null,
-   "status": "wanted"
+   "rows": 823,
+   "sha256": "1a45a6260ca7ffa0548649b9ffdc6b2a5dac85ded279213eac17d7309d6b553a",
+   "status": "held"
   },
   "S100YOTT": {
    "code": "8015",
@@ -6490,54 +8177,190 @@
    "filing_date": "2026-07-06",
    "parent_doc_id": "S100YD8J",
    "period_end": null,
-   "status": "wanted"
+   "rows": 820,
+   "sha256": "9a8ee2d18df8b6231f0efd85927a02e3f0f1be9e0de9ac8bfc169e0840a39cbf",
+   "status": "held"
   }
  },
  "scanned": [
   [
-   "2017-05-15",
-   "2017-07-02"
+   "2017-05-09",
+   "2017-07-09"
   ],
   [
-   "2018-05-15",
-   "2018-07-02"
+   "2018-05-09",
+   "2018-07-09"
   ],
   [
-   "2019-05-15",
-   "2019-07-02"
+   "2019-05-09",
+   "2019-07-09"
   ],
   [
-   "2020-05-15",
-   "2020-07-02"
+   "2020-05-09",
+   "2020-07-09"
   ],
   [
-   "2021-05-15",
-   "2021-07-02"
+   "2021-05-09",
+   "2021-07-09"
   ],
   [
-   "2022-05-15",
-   "2022-07-02"
+   "2022-05-09",
+   "2022-07-09"
   ],
   [
-   "2023-05-15",
-   "2023-07-02"
+   "2023-05-09",
+   "2023-07-09"
   ],
   [
-   "2024-05-15",
-   "2024-07-02"
+   "2024-05-09",
+   "2024-07-09"
   ],
   [
-   "2025-05-15",
-   "2025-07-02"
-  ],
-  [
-   "2025-07-07",
+   "2025-05-04",
    "2025-07-09"
   ],
   [
-   "2026-05-15",
+   "2026-04-14",
    "2026-07-09"
   ]
  ],
- "schema": 1
+ "schema": 1,
+ "searched": [
+  "2212",
+  "2229",
+  "2267",
+  "2269",
+  "2371",
+  "2432",
+  "2502",
+  "2503",
+  "2587",
+  "2593",
+  "2651",
+  "2670",
+  "2695",
+  "2702",
+  "2768",
+  "2782",
+  "2801",
+  "2802",
+  "2897",
+  "2914",
+  "3038",
+  "3048",
+  "3064",
+  "3086",
+  "3087",
+  "3088",
+  "3092",
+  "3099",
+  "3141",
+  "3197",
+  "3349",
+  "3382",
+  "3391",
+  "3397",
+  "3543",
+  "3563",
+  "3774",
+  "4385",
+  "4452",
+  "4502",
+  "4503",
+  "4507",
+  "4519",
+  "4523",
+  "4568",
+  "4578",
+  "4661",
+  "4680",
+  "4689",
+  "4751",
+  "4755",
+  "4911",
+  "4912",
+  "6146",
+  "6501",
+  "6503",
+  "6504",
+  "6525",
+  "6701",
+  "6702",
+  "6752",
+  "6753",
+  "6758",
+  "6857",
+  "6920",
+  "7201",
+  "7202",
+  "7203",
+  "7211",
+  "7261",
+  "7267",
+  "7269",
+  "7270",
+  "7272",
+  "7453",
+  "7532",
+  "7550",
+  "7564",
+  "7581",
+  "7611",
+  "7649",
+  "7729",
+  "7735",
+  "7956",
+  "7974",
+  "8001",
+  "8002",
+  "8015",
+  "8028",
+  "8031",
+  "8035",
+  "8053",
+  "8058",
+  "8113",
+  "8153",
+  "8194",
+  "8227",
+  "8233",
+  "8267",
+  "8282",
+  "9001",
+  "9005",
+  "9007",
+  "9008",
+  "9009",
+  "9020",
+  "9021",
+  "9022",
+  "9023",
+  "9041",
+  "9042",
+  "9048",
+  "9064",
+  "9142",
+  "9143",
+  "9201",
+  "9202",
+  "9432",
+  "9433",
+  "9434",
+  "9436",
+  "9501",
+  "9502",
+  "9503",
+  "9506",
+  "9508",
+  "9531",
+  "9532",
+  "9602",
+  "9603",
+  "9831",
+  "9843",
+  "9861",
+  "9936",
+  "9983",
+  "9989"
+ ]
 }
