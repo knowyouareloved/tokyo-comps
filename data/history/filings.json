@@ -2895,6 +2895,34 @@
    "sha256": "e7ec0185454d02ee4a3f77be1eb185ff5e6395a8f5965fd68085efae632025a2",
    "status": "held"
   },
+  "S100AVGA": {
+   "code": "2914",
+   "description": "訂正有価証券報告書－第32期(2016/01/01－2016/12/31)",
+   "doc_id": "S100AVGA",
+   "doc_type": "130",
+   "edinet_code": "E00492",
+   "filer_name": "日本たばこ産業株式会社",
+   "filing_date": "2017-07-12",
+   "parent_doc_id": "S1009Y5J",
+   "period_end": null,
+   "rows": 505,
+   "sha256": "cc1dd1fa0b9e03100219e6b24b347946e14c5d14eb2fe289cb5368b9cca359e3",
+   "status": "held"
+  },
+  "S100AXFW": {
+   "code": "2593",
+   "description": "有価証券報告書－第52期(2016/05/01－2017/04/30)",
+   "doc_id": "S100AXFW",
+   "doc_type": "120",
+   "edinet_code": "E00414",
+   "filer_name": "株式会社伊藤園",
+   "filing_date": "2017-07-26",
+   "parent_doc_id": null,
+   "period_end": "2017-04-30",
+   "rows": 850,
+   "sha256": "fb54453412667f5c83ef6857d0a8ef436cc71ef828ae8cb260302ec67aae278a",
+   "status": "held"
+  },
   "S100B2RM": {
    "code": "4911",
    "description": "訂正有価証券報告書－第117期(2016/01/01－2016/12/31)",
@@ -4925,6 +4953,34 @@
    "sha256": "f75ee9ff034efba8475e357499c966f50a4b8b88ee406895c426d13d079229fa",
    "status": "held"
   },
+  "S100DP2Y": {
+   "code": "4519",
+   "description": "訂正有価証券報告書－第107期(平成29年1月1日－平成29年12月31日)",
+   "doc_id": "S100DP2Y",
+   "doc_type": "130",
+   "edinet_code": "E00932",
+   "filer_name": "中外製薬株式会社",
+   "filing_date": "2018-07-27",
+   "parent_doc_id": "S100CL2M",
+   "period_end": null,
+   "rows": 450,
+   "sha256": "1b76b9814f7c883e120a973dafb7dad2f2d09140de0cf6d4232892b8f01c348d",
+   "status": "held"
+  },
+  "S100DPAC": {
+   "code": "2593",
+   "description": "有価証券報告書－第53期(平成29年5月1日－平成30年4月30日)",
+   "doc_id": "S100DPAC",
+   "doc_type": "120",
+   "edinet_code": "E00414",
+   "filer_name": "株式会社伊藤園",
+   "filing_date": "2018-07-27",
+   "parent_doc_id": null,
+   "period_end": "2018-04-30",
+   "rows": 839,
+   "sha256": "6c5a6be9b85b89d06a33491c9fb2df73fe8721dfbdd61c3158667d06b5ee0923",
+   "status": "held"
+  },
   "S100DUTQ": {
    "code": "3391",
    "description": "有価証券報告書－第56期(平成29年5月16日－平成30年5月15日)",
@@ -5105,6 +5161,20 @@
    "period_end": null,
    "rows": 807,
    "sha256": "ea8c4086083e81d7f606ed3ce22c419530d6f9fc639474fdd17ef7e0f0ce0c83",
+   "status": "held"
+  },
+  "S100EXBX": {
+   "code": "8153",
+   "description": "訂正有価証券報告書－第46期(平成29年4月1日－平成30年3月31日)",
+   "doc_id": "S100EXBX",
+   "doc_type": "130",
+   "edinet_code": "E02675",
+   "filer_name": "株式会社モスフードサービス",
+   "filing_date": "2019-02-08",
+   "parent_doc_id": "S100DDO0",
+   "period_end": null,
+   "rows": 836,
+   "sha256": "b4dde2e4f509b16a55b6960fec68403c593963ac241ad81ef26dd1d8baf29991",
    "status": "held"
   },
   "S100EZON": {
@@ -7107,6 +7177,104 @@
    "period_end": null,
    "rows": 837,
    "sha256": "e3499c2fe186ed4797f8cddd8f79a678ceebaf138abb44a531949d6825fe760a",
+   "status": "held"
+  },
+  "S100GG29": {
+   "code": "9602",
+   "description": "訂正有価証券報告書－第130期(平成30年3月1日－平成31年2月28日)",
+   "doc_id": "S100GG29",
+   "doc_type": "130",
+   "edinet_code": "E04583",
+   "filer_name": "東宝株式会社",
+   "filing_date": "2019-07-12",
+   "parent_doc_id": "S100FSUL",
+   "period_end": null,
+   "rows": 793,
+   "sha256": "5843e85a1432f76e90b94932f0503293f814dd430df96c775c91a7e492fbe734",
+   "status": "held"
+  },
+  "S100GIR4": {
+   "code": "9048",
+   "description": "訂正有価証券報告書－第155期(平成30年4月1日－平成31年3月31日)",
+   "doc_id": "S100GIR4",
+   "doc_type": "130",
+   "edinet_code": "E04101",
+   "filer_name": "名古屋鉄道株式会社",
+   "filing_date": "2019-07-26",
+   "parent_doc_id": "S100GBRG",
+   "period_end": null,
+   "rows": 876,
+   "sha256": "932cf35a80ffd06f93fd361cc63688e94c068060334d78866fb5d954b87886fe",
+   "status": "held"
+  },
+  "S100GJJE": {
+   "code": "2593",
+   "description": "有価証券報告書－第54期(平成30年5月1日－平成31年4月30日)",
+   "doc_id": "S100GJJE",
+   "doc_type": "120",
+   "edinet_code": "E00414",
+   "filer_name": "株式会社伊藤園",
+   "filing_date": "2019-07-25",
+   "parent_doc_id": null,
+   "period_end": "2019-04-30",
+   "rows": 853,
+   "sha256": "90dbce2d8d6666c690209f854950806bbf8fe556b8241c83e5327ef5fbaeaddd",
+   "status": "held"
+  },
+  "S100GKYA": {
+   "code": "6758",
+   "description": "訂正有価証券報告書－第102期(平成30年4月1日－平成31年3月31日)",
+   "doc_id": "S100GKYA",
+   "doc_type": "130",
+   "edinet_code": "E01777",
+   "filer_name": "ソニー株式会社",
+   "filing_date": "2019-08-01",
+   "parent_doc_id": "S100G0MG",
+   "period_end": null,
+   "rows": 477,
+   "sha256": "4cb7bb353f68a1b2ab4c41be9851095d54055931a6e0a444ea1bc69e1cac5b79",
+   "status": "held"
+  },
+  "S100GMV1": {
+   "code": "6501",
+   "description": "訂正有価証券報告書－第150期(平成30年4月1日－平成31年3月31日)",
+   "doc_id": "S100GMV1",
+   "doc_type": "130",
+   "edinet_code": "E01737",
+   "filer_name": "株式会社日立製作所",
+   "filing_date": "2019-08-07",
+   "parent_doc_id": "S100G21U",
+   "period_end": null,
+   "rows": 794,
+   "sha256": "c49f6b22fd2455479e576941e43389e3e8092dd8889524fcee0976ee121d1459",
+   "status": "held"
+  },
+  "S100GN7E": {
+   "code": "2269",
+   "description": "訂正有価証券報告書－第9期(平成29年4月1日－平成30年3月31日)",
+   "doc_id": "S100GN7E",
+   "doc_type": "130",
+   "edinet_code": "E21902",
+   "filer_name": "明治ホールディングス株式会社",
+   "filing_date": "2019-08-07",
+   "parent_doc_id": "S100DGCD",
+   "period_end": null,
+   "rows": 696,
+   "sha256": "fcf980f39930b2a635d79018d5ac9bbd669b393ea74e7489c0079a7ee19c7cf5",
+   "status": "held"
+  },
+  "S100GNAA": {
+   "code": "2269",
+   "description": "訂正有価証券報告書－第10期(平成30年4月1日－平成31年3月31日)",
+   "doc_id": "S100GNAA",
+   "doc_type": "130",
+   "edinet_code": "E21902",
+   "filer_name": "明治ホールディングス株式会社",
+   "filing_date": "2019-08-07",
+   "parent_doc_id": "S100G7UL",
+   "period_end": null,
+   "rows": 705,
+   "sha256": "76278683c444d49ec570bdfe5ea2c19ff253b4179b1123dd39e9923bb9e8c2c3",
    "status": "held"
   },
   "S100GOS6": {
@@ -9153,6 +9321,90 @@
    "sha256": "6e29286ae06b3e04ef2fca8d8c61fae70efc1b0038b44b5c429b3782e4c77948",
    "status": "held"
   },
+  "S100J7ZK": {
+   "code": "3382",
+   "description": "訂正有価証券報告書－第15期(平成31年3月1日－令和2年2月29日)",
+   "doc_id": "S100J7ZK",
+   "doc_type": "130",
+   "edinet_code": "E03462",
+   "filer_name": "株式会社セブン＆アイ・ホールディングス",
+   "filing_date": "2020-07-13",
+   "parent_doc_id": "S100IOC8",
+   "period_end": null,
+   "rows": 878,
+   "sha256": "04a3932209357229514e00680bc4076153c21aec38e95c951c0aeb7ee5bb217a",
+   "status": "held"
+  },
+  "S100J9CP": {
+   "code": "9202",
+   "description": "有価証券報告書－第70期(平成31年4月1日－令和2年3月31日)",
+   "doc_id": "S100J9CP",
+   "doc_type": "120",
+   "edinet_code": "E04273",
+   "filer_name": "ＡＮＡホールディングス株式会社",
+   "filing_date": "2020-07-17",
+   "parent_doc_id": null,
+   "period_end": "2020-03-31",
+   "rows": 752,
+   "sha256": "981d0e5f6f1709a638ad1901e83ee352326fbae7f19ec5c6b8057cdba3bcdd5e",
+   "status": "held"
+  },
+  "S100J9FZ": {
+   "code": "4661",
+   "description": "訂正有価証券報告書－第60期(平成31年4月1日－令和2年3月31日)",
+   "doc_id": "S100J9FZ",
+   "doc_type": "130",
+   "edinet_code": "E04707",
+   "filer_name": "株式会社オリエンタルランド",
+   "filing_date": "2020-07-17",
+   "parent_doc_id": "S100J03Z",
+   "period_end": null,
+   "rows": 653,
+   "sha256": "d2b3728133bd30e6068c955cb8409c45625425b6d93c8568a101dc7a91b60964",
+   "status": "held"
+  },
+  "S100JAAR": {
+   "code": "9041",
+   "description": "有価証券報告書－第109期(平成31年4月1日－令和2年3月31日)",
+   "doc_id": "S100JAAR",
+   "doc_type": "120",
+   "edinet_code": "E04102",
+   "filer_name": "近鉄グループホールディングス株式会社",
+   "filing_date": "2020-07-27",
+   "parent_doc_id": null,
+   "period_end": "2020-03-31",
+   "rows": 728,
+   "sha256": "0518658155302ea1fb80f92aecec4aee10eae864256fda6434d094ee0459360b",
+   "status": "held"
+  },
+  "S100JBFY": {
+   "code": "2593",
+   "description": "有価証券報告書－第55期(令和1年5月1日－令和2年4月30日)",
+   "doc_id": "S100JBFY",
+   "doc_type": "120",
+   "edinet_code": "E00414",
+   "filer_name": "株式会社伊藤園",
+   "filing_date": "2020-07-29",
+   "parent_doc_id": null,
+   "period_end": "2020-04-30",
+   "rows": 846,
+   "sha256": "77963d728195ce7dbe0e19959daa23e28957c172d9fa4c0cde702091b1ac4f72",
+   "status": "held"
+  },
+  "S100JD1K": {
+   "code": "6504",
+   "description": "有価証券報告書－第144期(平成31年4月1日－令和2年3月31日)",
+   "doc_id": "S100JD1K",
+   "doc_type": "120",
+   "edinet_code": "E01740",
+   "filer_name": "富士電機株式会社",
+   "filing_date": "2020-08-06",
+   "parent_doc_id": null,
+   "period_end": "2020-03-31",
+   "rows": 741,
+   "sha256": "e6c8ee97b63f267882137bc6fc5c47b211b6198fb7b5bdc10880c580d14629de",
+   "status": "held"
+  },
   "S100JGRP": {
    "code": "3391",
    "description": "有価証券報告書－第58期(令和1年5月16日－令和2年5月15日)",
@@ -9305,6 +9557,76 @@
    "period_end": "2020-06-30",
    "rows": 764,
    "sha256": "15d93d98ca4b8d9fcb2b1bbdb0253a754fc44ccc97d4bf8677ffee3950dec1cd",
+   "status": "held"
+  },
+  "S100JVZJ": {
+   "code": "3048",
+   "description": "訂正有価証券報告書－第37期(2016/09/01－2017/08/31)",
+   "doc_id": "S100JVZJ",
+   "doc_type": "130",
+   "edinet_code": "E03481",
+   "filer_name": "株式会社ビックカメラ",
+   "filing_date": "2020-10-09",
+   "parent_doc_id": "S100BT7H",
+   "period_end": null,
+   "rows": 785,
+   "sha256": "8ee03fb0828b8476358dcaef2bdeb640b3dc57d45729993082fe8fd23d5f506a",
+   "status": "held"
+  },
+  "S100JVZM": {
+   "code": "3048",
+   "description": "訂正有価証券報告書－第38期(平成29年9月1日－平成30年8月31日)",
+   "doc_id": "S100JVZM",
+   "doc_type": "130",
+   "edinet_code": "E03481",
+   "filer_name": "株式会社ビックカメラ",
+   "filing_date": "2020-10-09",
+   "parent_doc_id": "S100ELDC",
+   "period_end": null,
+   "rows": 815,
+   "sha256": "476c21df3d22c6025fb6d304e7c9a57f13e360233e05e7796c5116db677a41c2",
+   "status": "held"
+  },
+  "S100JVZN": {
+   "code": "3048",
+   "description": "訂正有価証券報告書－第39期(平成30年9月1日－令和1年8月31日)",
+   "doc_id": "S100JVZN",
+   "doc_type": "130",
+   "edinet_code": "E03481",
+   "filer_name": "株式会社ビックカメラ",
+   "filing_date": "2020-10-09",
+   "parent_doc_id": "S100HFB3",
+   "period_end": null,
+   "rows": 810,
+   "sha256": "308edf3845be70aa94f6b53535bb7fcaa22d60684d82e21530f05babbc2490ac",
+   "status": "held"
+  },
+  "S100JW5U": {
+   "code": "3391",
+   "description": "訂正有価証券報告書－第58期(令和1年5月16日－令和2年5月15日)",
+   "doc_id": "S100JW5U",
+   "doc_type": "130",
+   "edinet_code": "E03464",
+   "filer_name": "株式会社ツルハホールディングス",
+   "filing_date": "2020-10-12",
+   "parent_doc_id": "S100JGRP",
+   "period_end": null,
+   "rows": 718,
+   "sha256": "b9286fcc710ba0d8c73d6ff3b3f8c38402255da42baaac5f9d6a45a6df6647cf",
+   "status": "held"
+  },
+  "S100JWF0": {
+   "code": "9936",
+   "description": "訂正有価証券報告書－第46期(平成31年4月1日－令和2年3月31日)",
+   "doc_id": "S100JWF0",
+   "doc_type": "130",
+   "edinet_code": "E03193",
+   "filer_name": "株式会社王将フードサービス",
+   "filing_date": "2020-10-13",
+   "parent_doc_id": "S100IU2G",
+   "period_end": null,
+   "rows": 794,
+   "sha256": "5c8da08f630f3c16a2946e62a9e99c37c8532347806bda5cde5a626d3e456180",
    "status": "held"
   },
   "S100K8EM": {
@@ -11375,7 +11697,9 @@
    "filing_date": "2021-07-15",
    "parent_doc_id": "S100LJN6",
    "period_end": null,
-   "status": "wanted"
+   "rows": 741,
+   "sha256": "e6552acb7c50eaf203cfcd2f1814295623afaddc3bacd9c5c47ea665918d9c0e",
+   "status": "held"
   },
   "S100M0CA": {
    "code": "3092",
@@ -11387,7 +11711,9 @@
    "filing_date": "2021-07-15",
    "parent_doc_id": "S100LII9",
    "period_end": null,
-   "status": "wanted"
+   "rows": 801,
+   "sha256": "f0b766c1c39eaaf3ed963fb54a5796bd9e3cb5b1a16b81c8b33d226c29ecc599",
+   "status": "held"
   },
   "S100M1Z8": {
    "code": "2593",
@@ -11399,7 +11725,9 @@
    "filing_date": "2021-07-28",
    "parent_doc_id": null,
    "period_end": "2021-04-30",
-   "status": "wanted"
+   "rows": 866,
+   "sha256": "f9c4b934faddebe9bdd843e352d7d6ceb7dc94885c3b2d5e3c62ac89bec5a44c",
+   "status": "held"
   },
   "S100M26Y": {
    "code": "7203",
@@ -11411,7 +11739,9 @@
    "filing_date": "2021-07-30",
    "parent_doc_id": "S100LO6W",
    "period_end": null,
-   "status": "wanted"
+   "rows": 729,
+   "sha256": "26f4f5cee8858d75b6c55830fdac937b2a2b517c22e4c0561a2482f6a45e00ac",
+   "status": "held"
   },
   "S100M270": {
    "code": "7203",
@@ -11423,7 +11753,9 @@
    "filing_date": "2021-07-30",
    "parent_doc_id": "S100IUNR",
    "period_end": null,
-   "status": "wanted"
+   "rows": 396,
+   "sha256": "a002311ee7d666400f466a1d532753b260201be52aaf812f0b0db37e580bab71",
+   "status": "held"
   },
   "S100M6MQ": {
    "code": "3391",
@@ -13535,7 +13867,9 @@
    "filing_date": "2022-07-19",
    "parent_doc_id": "S100O3VW",
    "period_end": null,
-   "status": "wanted"
+   "rows": 708,
+   "sha256": "5ec84843be9f34d3f625287ec1bb96c7246dc0358f88769d8169e7b419fcd612",
+   "status": "held"
   },
   "S100OSM2": {
    "code": "2593",
@@ -13547,7 +13881,9 @@
    "filing_date": "2022-07-29",
    "parent_doc_id": null,
    "period_end": "2022-04-30",
-   "status": "wanted"
+   "rows": 867,
+   "sha256": "f1eb7aa0e65eb0f11d22b92fc1ffc93dd096db2830954e0b4225e8399b78d0b7",
+   "status": "held"
   },
   "S100OZEY": {
    "code": "3391",
@@ -13895,7 +14231,9 @@
    "filing_date": "2023-02-06",
    "parent_doc_id": "S100OINV",
    "period_end": null,
-   "status": "wanted"
+   "rows": 800,
+   "sha256": "a9d5310eb9638e4b5a09ca61e5831c0e2eaa2814b88c1455aa829bca45fd82e1",
+   "status": "held"
   },
   "S100Q32P": {
    "code": "9008",
@@ -13907,7 +14245,9 @@
    "filing_date": "2023-02-06",
    "parent_doc_id": "S100LTMW",
    "period_end": null,
-   "status": "wanted"
+   "rows": 775,
+   "sha256": "1615b2021db942b6ed0abd3c44a3f7b104c1ae15ea3cc9789de9db9cb05448ac",
+   "status": "held"
   },
   "S100Q32T": {
    "code": "9008",
@@ -13919,7 +14259,9 @@
    "filing_date": "2023-02-06",
    "parent_doc_id": "S100IWRF",
    "period_end": null,
-   "status": "wanted"
+   "rows": 753,
+   "sha256": "bcb3537073831e457a990eccb4466209d4105553676b2864eb3baa6cdcb04d81",
+   "status": "held"
   },
   "S100Q32X": {
    "code": "9008",
@@ -13931,7 +14273,9 @@
    "filing_date": "2023-02-06",
    "parent_doc_id": "S100G4K8",
    "period_end": null,
-   "status": "wanted"
+   "rows": 777,
+   "sha256": "0935bdd02c864140b24926cc1cb3f8d13a12a5b86bd46d95c797dbe9b03f63c0",
+   "status": "held"
   },
   "S100Q32Y": {
    "code": "9008",
@@ -13943,7 +14287,9 @@
    "filing_date": "2023-02-06",
    "parent_doc_id": "S100DHEM",
    "period_end": null,
-   "status": "wanted"
+   "rows": 777,
+   "sha256": "4821bebfef08b2407c1639add860741ecfe8fdf91b1b0913b17d0543069b6ef3",
+   "status": "held"
   },
   "S100Q87L": {
    "code": "7956",
@@ -15831,7 +16177,9 @@
    "filing_date": "2023-07-27",
    "parent_doc_id": null,
    "period_end": "2023-04-30",
-   "status": "wanted"
+   "rows": 857,
+   "sha256": "51e6daa7ca02c6af8a8ddddf77151c171dd1c1ba73709e9fcae616bf0ddc548f",
+   "status": "held"
   },
   "S100RNGN": {
    "code": "3391",
@@ -17971,7 +18319,9 @@
    "filing_date": "2024-07-23",
    "parent_doc_id": "S100TGLZ",
    "period_end": null,
-   "status": "wanted"
+   "rows": 753,
+   "sha256": "b66c038bb14a470294ecd202502a94f1a11ebd18282c57ca003a8cfc243b570c",
+   "status": "held"
   },
   "S100U3VS": {
    "code": "4519",
@@ -17983,7 +18333,9 @@
    "filing_date": "2024-07-26",
    "parent_doc_id": "S100T5H8",
    "period_end": null,
-   "status": "wanted"
+   "rows": 678,
+   "sha256": "8c6544686d6f6e46a9bcbf22d802261a1e1620a4b9407bd4bdcc794f885e539c",
+   "status": "held"
   },
   "S100U40V": {
    "code": "9502",
@@ -17995,7 +18347,9 @@
    "filing_date": "2024-07-29",
    "parent_doc_id": "S100T3LA",
    "period_end": null,
-   "status": "wanted"
+   "rows": 805,
+   "sha256": "34fecb64fceb09289b72cb8edea04607f991b2ba0fba4bbb72836e0944545126",
+   "status": "held"
   },
   "S100U4C2": {
    "code": "2593",
@@ -18007,7 +18361,9 @@
    "filing_date": "2024-07-29",
    "parent_doc_id": null,
    "period_end": "2024-04-30",
-   "status": "wanted"
+   "rows": 851,
+   "sha256": "d95dcbdbc5cb869f0b48eebbe7fc0e5446d440cc3966abcb9037172914c721ee",
+   "status": "held"
   },
   "S100U4FH": {
    "code": "7211",
@@ -18019,7 +18375,9 @@
    "filing_date": "2024-07-29",
    "parent_doc_id": "S100TPY6",
    "period_end": null,
-   "status": "wanted"
+   "rows": 735,
+   "sha256": "470c4f2d80d01a1b812c7166c91c4b4f9c683ea84d0bd1fd54574ed55c532266",
+   "status": "held"
   },
   "S100U7K7": {
    "code": "3391",
@@ -18241,7 +18599,9 @@
    "filing_date": "2025-02-07",
    "parent_doc_id": "S100SBV6",
    "period_end": null,
-   "status": "wanted"
+   "rows": 834,
+   "sha256": "04a6869847bd77a3e2725d5f225554c1e82017b58dba3b537a9c6bb3905bcdbb",
+   "status": "held"
   },
   "S100V5VE": {
    "code": "7453",
@@ -18253,7 +18613,9 @@
    "filing_date": "2025-02-07",
    "parent_doc_id": "S100POA3",
    "period_end": null,
-   "status": "wanted"
+   "rows": 872,
+   "sha256": "6d2499717dac4bedcf3639b5e9d36e391a99df45ddd8a51d247d828b04adb267",
+   "status": "held"
   },
   "S100V5VF": {
    "code": "7453",
@@ -18265,7 +18627,9 @@
    "filing_date": "2025-02-07",
    "parent_doc_id": "S100MYFI",
    "period_end": null,
-   "status": "wanted"
+   "rows": 893,
+   "sha256": "31574168e636d63ef6df453d23a3c5b7b974018679f1af459b9be35f73eca774",
+   "status": "held"
   },
   "S100V5VG": {
    "code": "7453",
@@ -18277,7 +18641,9 @@
    "filing_date": "2025-02-07",
    "parent_doc_id": "S100KA0X",
    "period_end": null,
-   "status": "wanted"
+   "rows": 876,
+   "sha256": "a47c3efa48bcc68a92517828c05623df51396e6c54b42399e58d9895e7451915",
+   "status": "held"
   },
   "S100V5VK": {
    "code": "7453",
@@ -18289,7 +18655,9 @@
    "filing_date": "2025-02-07",
    "parent_doc_id": "S100INXY",
    "period_end": null,
-   "status": "wanted"
+   "rows": 853,
+   "sha256": "4f2e77d21ea3cff5902a840e70e75800ddf2e9e5935b69b00d34ab073a66b3ba",
+   "status": "held"
   },
   "S100V71P": {
    "code": "3563",
@@ -18301,7 +18669,9 @@
    "filing_date": "2025-02-07",
    "parent_doc_id": "S100V0U2",
    "period_end": null,
-   "status": "wanted"
+   "rows": 748,
+   "sha256": "65a3895f2dd1dc826d67847e28e42f6bdc3753d0e5213538286094c1d12929a3",
+   "status": "held"
   },
   "S100V72Y": {
    "code": "7453",
@@ -18313,7 +18683,9 @@
    "filing_date": "2025-02-07",
    "parent_doc_id": "S100FTRN",
    "period_end": null,
-   "status": "wanted"
+   "rows": 825,
+   "sha256": "9803eb43b1d1e2525817a8b68a92594a3fc6b2dc30e376261aaafba6f7902961",
+   "status": "held"
   },
   "S100VEGM": {
    "code": "2587",
@@ -20271,7 +20643,9 @@
    "filing_date": "2025-07-22",
    "parent_doc_id": "S100W4F4",
    "period_end": null,
-   "status": "wanted"
+   "rows": 867,
+   "sha256": "ae692119f290786c2fde59d7273b10743cb6d5e822f221c11a02199679166fa3",
+   "status": "held"
   },
   "S100WEAV": {
    "code": "2593",
@@ -20283,7 +20657,9 @@
    "filing_date": "2025-07-23",
    "parent_doc_id": null,
    "period_end": "2025-04-30",
-   "status": "wanted"
+   "rows": 860,
+   "sha256": "a7fdac191f1c78bca63007c0e1e83a4c8d58dfb0ff90ca512aeba552989fe6fa",
+   "status": "held"
   },
   "S100WFSJ": {
    "code": "6501",
@@ -22819,6 +23195,20 @@
    "sha256": "9a8ee2d18df8b6231f0efd85927a02e3f0f1be9e0de9ac8bfc169e0840a39cbf",
    "status": "held"
   },
+  "S100YQ0A": {
+   "code": "7611",
+   "description": "訂正有価証券報告書－第48期(2025/03/01－2026/02/28)",
+   "doc_id": "S100YQ0A",
+   "doc_type": "130",
+   "edinet_code": "E03318",
+   "filer_name": "株式会社ハイデイ日高",
+   "filing_date": "2026-07-13",
+   "parent_doc_id": "S100Y64B",
+   "period_end": null,
+   "rows": 441,
+   "sha256": "1d0f474ca09d5b6b405d11d11b5f5e0e0a2d033429e68cde3b3fe0d531cec1b4",
+   "status": "held"
+  },
   "S100YQ6Y": {
    "code": "8267",
    "description": "訂正有価証券報告書－第101期(2025/03/01－2026/02/28)",
@@ -23285,131 +23675,7 @@
  "scanned": [
   [
    "2016-12-23",
-   "2017-02-01"
-  ],
-  [
-   "2017-02-14",
-   "2017-07-09"
-  ],
-  [
-   "2017-08-09",
-   "2017-10-08"
-  ],
-  [
-   "2017-10-15",
-   "2018-02-01"
-  ],
-  [
-   "2018-02-14",
-   "2018-07-09"
-  ],
-  [
-   "2018-08-09",
-   "2018-10-08"
-  ],
-  [
-   "2018-10-15",
-   "2019-02-01"
-  ],
-  [
-   "2019-02-14",
-   "2019-07-09"
-  ],
-  [
-   "2019-08-09",
-   "2019-10-08"
-  ],
-  [
-   "2019-10-15",
-   "2020-02-01"
-  ],
-  [
-   "2020-02-14",
-   "2020-07-09"
-  ],
-  [
-   "2020-08-09",
-   "2020-10-08"
-  ],
-  [
-   "2020-10-15",
-   "2021-02-01"
-  ],
-  [
-   "2021-02-07",
-   "2021-02-08"
-  ],
-  [
-   "2021-02-14",
-   "2021-07-09"
-  ],
-  [
-   "2021-07-15",
-   "2021-10-08"
-  ],
-  [
-   "2021-10-15",
-   "2022-02-08"
-  ],
-  [
-   "2022-02-14",
-   "2022-07-09"
-  ],
-  [
-   "2022-07-15",
-   "2022-10-08"
-  ],
-  [
-   "2022-10-15",
-   "2023-02-08"
-  ],
-  [
-   "2023-02-14",
-   "2023-07-09"
-  ],
-  [
-   "2023-07-15",
-   "2023-10-08"
-  ],
-  [
-   "2023-10-15",
-   "2024-02-08"
-  ],
-  [
-   "2024-02-14",
-   "2024-07-09"
-  ],
-  [
-   "2024-07-15",
-   "2024-10-08"
-  ],
-  [
-   "2024-10-15",
-   "2025-02-08"
-  ],
-  [
-   "2025-02-14",
-   "2025-07-09"
-  ],
-  [
-   "2025-07-15",
-   "2025-10-08"
-  ],
-  [
-   "2025-10-15",
-   "2026-02-08"
-  ],
-  [
-   "2026-02-14",
-   "2026-07-09"
-  ],
-  [
-   "2026-07-15",
-   "2026-10-08"
-  ],
-  [
-   "2026-10-15",
-   "2026-12-20"
+   "2026-12-21"
   ]
  ],
  "schema": 1,

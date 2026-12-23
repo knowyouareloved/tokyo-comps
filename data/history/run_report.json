@@ -1,13 +1,13 @@
 {
  "window": {
-  "from": "2016-12-23",
-  "to": "2026-12-23",
+  "from": "2016-12-24",
+  "to": "2026-12-24",
   "days": 3650,
-  "days_not_scanned": 293
+  "days_not_scanned": 0
  },
  "reports": {
-  "held": 1561,
-  "wanted": 27,
+  "held": 1612,
+  "wanted": 0,
   "failed": 0,
   "no_csv": 0,
   "empty": 0
@@ -17,8 +17,7 @@
    "name_en": "Toyota Motor",
    "sector": "autos",
    "reports": {
-    "held": 11,
-    "wanted": 2
+    "held": 13
    },
    "years": {
     "revenue": 14,
@@ -108,8 +107,7 @@
    "name_en": "Mitsubishi Motors",
    "sector": "autos",
    "reports": {
-    "held": 13,
-    "wanted": 1
+    "held": 14
    },
    "years": {
     "revenue": 14,
@@ -259,7 +257,7 @@
    "name_en": "Sony Group",
    "sector": "electronics",
    "reports": {
-    "held": 10
+    "held": 11
    },
    "years": {
     "revenue": 14,
@@ -274,7 +272,7 @@
    "name_en": "Hitachi",
    "sector": "electronics",
    "reports": {
-    "held": 18
+    "held": 19
    },
    "years": {
     "revenue": 13,
@@ -349,7 +347,7 @@
    "name_en": "Fuji Electric",
    "sector": "electronics",
    "reports": {
-    "held": 9
+    "held": 10
    },
    "years": {
     "revenue": 14,
@@ -469,7 +467,7 @@
    "name_en": "Seven & i Holdings",
    "sector": "retail",
    "reports": {
-    "held": 10
+    "held": 11
    },
    "years": {
     "revenue": 14,
@@ -546,8 +544,7 @@
    "name_en": "Ryohin Keikaku",
    "sector": "retail",
    "reports": {
-    "held": 11,
-    "wanted": 6
+    "held": 17
    },
    "years": {
     "revenue": 16,
@@ -716,8 +713,7 @@
    "name_en": "Chugai Pharmaceutical",
    "sector": "pharma",
    "reports": {
-    "held": 17,
-    "wanted": 1
+    "held": 19
    },
    "years": {
     "revenue": 14,
@@ -927,8 +923,7 @@
    "name_en": "Keio Corporation",
    "sector": "railways",
    "reports": {
-    "held": 10,
-    "wanted": 5
+    "held": 15
    },
    "years": {
     "revenue": 14,
@@ -958,7 +953,7 @@
    "name_en": "Kintetsu Group Holdings",
    "sector": "railways",
    "reports": {
-    "held": 9
+    "held": 10
    },
    "years": {
     "revenue": 14,
@@ -973,8 +968,7 @@
    "name_en": "Nagoya Railroad",
    "sector": "railways",
    "reports": {
-    "held": 12,
-    "wanted": 1
+    "held": 14
    },
    "years": {
     "revenue": 14,
@@ -1081,8 +1075,7 @@
    "name_en": "Welcia Holdings",
    "sector": "daily_retail",
    "reports": {
-    "held": 16,
-    "wanted": 1
+    "held": 17
    },
    "years": {
     "revenue": 13,
@@ -1097,7 +1090,7 @@
    "name_en": "Tsuruha Holdings",
    "sector": "daily_retail",
    "reports": {
-    "held": 12
+    "held": 13
    },
    "years": {
     "revenue": 14,
@@ -1159,8 +1152,7 @@
    "name_en": "Shimamura",
    "sector": "specialty_retail",
    "reports": {
-    "held": 11,
-    "wanted": 1
+    "held": 12
    },
    "years": {
     "revenue": 14,
@@ -1220,7 +1212,7 @@
    "name_en": "Bic Camera",
    "sector": "specialty_retail",
    "reports": {
-    "held": 11
+    "held": 14
    },
    "years": {
     "revenue": 14,
@@ -1310,8 +1302,7 @@
    "name_en": "Food & Life Companies",
    "sector": "restaurants",
    "reports": {
-    "held": 10,
-    "wanted": 1
+    "held": 11
    },
    "years": {
     "revenue": 12,
@@ -1416,7 +1407,7 @@
    "name_en": "Ohsho Food Service",
    "sector": "restaurants",
    "reports": {
-    "held": 10
+    "held": 11
    },
    "years": {
     "revenue": 14,
@@ -1431,7 +1422,7 @@
    "name_en": "Mos Food Services",
    "sector": "restaurants",
    "reports": {
-    "held": 10
+    "held": 11
    },
    "years": {
     "revenue": 14,
@@ -1446,7 +1437,7 @@
    "name_en": "Hiday Hidaka",
    "sector": "restaurants",
    "reports": {
-    "held": 11
+    "held": 12
    },
    "years": {
     "revenue": 14,
@@ -1491,8 +1482,7 @@
    "name_en": "Chubu Electric Power",
    "sector": "utilities",
    "reports": {
-    "held": 12,
-    "wanted": 1
+    "held": 13
    },
    "years": {
     "revenue": 14,
@@ -1597,8 +1587,7 @@
    "name_en": "ZOZO",
    "sector": "internet",
    "reports": {
-    "held": 10,
-    "wanted": 1
+    "held": 11
    },
    "years": {
     "revenue": 14,
@@ -1613,8 +1602,7 @@
    "name_en": "LY Corporation",
    "sector": "internet",
    "reports": {
-    "held": 15,
-    "wanted": 1
+    "held": 16
    },
    "years": {
     "revenue": 14,
@@ -1689,7 +1677,7 @@
    "name_en": "ANA Holdings",
    "sector": "transport",
    "reports": {
-    "held": 9
+    "held": 10
    },
    "years": {
     "revenue": 14,
@@ -1824,7 +1812,7 @@
    "name_en": "Meiji Holdings",
    "sector": "food_drink",
    "reports": {
-    "held": 18
+    "held": 20
    },
    "years": {
     "revenue": 14,
@@ -1839,7 +1827,7 @@
    "name_en": "Japan Tobacco",
    "sector": "food_drink",
    "reports": {
-    "held": 12
+    "held": 13
    },
    "years": {
     "revenue": 15,
@@ -1914,15 +1902,14 @@
    "name_en": "Ito En",
    "sector": "food_drink",
    "reports": {
-    "wanted": 5,
-    "held": 1
+    "held": 10
    },
    "years": {
-    "revenue": 5,
-    "operating_income": 2,
-    "net_income": 5
+    "revenue": 14,
+    "operating_income": 11,
+    "net_income": 14
    },
-   "first_year": "2022-04-30",
+   "first_year": "2013-04-30",
    "last_year": "2026-04-30",
    "missing": []
   },
@@ -1930,7 +1917,7 @@
    "name_en": "Oriental Land",
    "sector": "leisure",
    "reports": {
-    "held": 10
+    "held": 11
    },
    "years": {
     "revenue": 14,
@@ -1960,7 +1947,7 @@
    "name_en": "Toho",
    "sector": "leisure",
    "reports": {
-    "held": 10
+    "held": 11
    },
    "years": {
     "revenue": 14,
