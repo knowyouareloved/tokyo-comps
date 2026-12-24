@@ -5140,7 +5140,139 @@
    "8028": 12,
    "9023": 25,
    "9508": 1
-  }
+  },
+  "annual": [
+   {
+    "doc_id": "S100ABLY",
+    "code": "8028",
+    "type": "120",
+    "day": "2017-05-29",
+    "period_end": "2017-02-28",
+    "description": "有価証券報告書-第36期(2016/03/01-2017/02/28)",
+    "withdrawn": false,
+    "csv": true
+   },
+   {
+    "doc_id": "S100CGQS",
+    "code": "8028",
+    "type": "130",
+    "day": "2018-02-27",
+    "period_end": null,
+    "description": "訂正有価証券報告書-第36期(2016/03/01-2017/02/28)",
+    "withdrawn": false,
+    "csv": true
+   },
+   {
+    "doc_id": "S100LEM7",
+    "code": "8028",
+    "type": "120",
+    "day": "2021-05-28",
+    "period_end": "2021-02-28",
+    "description": "有価証券報告書-第40期(令和2年3月1日-令和3年2月28日)",
+    "withdrawn": false,
+    "csv": true
+   },
+   {
+    "doc_id": "S100O4AF",
+    "code": "8028",
+    "type": "120",
+    "day": "2022-05-27",
+    "period_end": "2022-02-28",
+    "description": "有価証券報告書-第41期(令和3年3月1日-令和4年2月28日)",
+    "withdrawn": false,
+    "csv": true
+   },
+   {
+    "doc_id": "S100QTLH",
+    "code": "8028",
+    "type": "120",
+    "day": "2023-05-26",
+    "period_end": "2023-02-28",
+    "description": "有価証券報告書-第42期(2022/03/01-2023/02/28)",
+    "withdrawn": false,
+    "csv": true
+   },
+   {
+    "doc_id": "S100ASAJ",
+    "code": "9023",
+    "type": "120",
+    "day": "2017-06-30",
+    "period_end": "2017-03-31",
+    "description": "有価証券報告書-第13期(2016/04/01-2017/03/31)",
+    "withdrawn": false,
+    "csv": true
+   },
+   {
+    "doc_id": "S100DIXT",
+    "code": "9023",
+    "type": "120",
+    "day": "2018-06-29",
+    "period_end": "2018-03-31",
+    "description": "有価証券報告書-第14期(平成29年4月1日-平成30年3月31日)",
+    "withdrawn": false,
+    "csv": true
+   },
+   {
+    "doc_id": "S100GCY3",
+    "code": "9023",
+    "type": "120",
+    "day": "2019-06-28",
+    "period_end": "2019-03-31",
+    "description": "有価証券報告書-第15期(平成30年4月1日-平成31年3月31日)",
+    "withdrawn": false,
+    "csv": true
+   },
+   {
+    "doc_id": "S100IV51",
+    "code": "9023",
+    "type": "120",
+    "day": "2020-06-29",
+    "period_end": "2020-03-31",
+    "description": "有価証券報告書-第16期(平成31年4月1日-令和2年3月31日)",
+    "withdrawn": false,
+    "csv": true
+   },
+   {
+    "doc_id": "S100LVEX",
+    "code": "9023",
+    "type": "120",
+    "day": "2021-06-30",
+    "period_end": "2021-03-31",
+    "description": "有価証券報告書-第17期(令和2年4月1日-令和3年3月31日)",
+    "withdrawn": false,
+    "csv": true
+   },
+   {
+    "doc_id": "S100OM2B",
+    "code": "9023",
+    "type": "120",
+    "day": "2022-06-30",
+    "period_end": "2022-03-31",
+    "description": "有価証券報告書-第18期(令和3年4月1日-令和4年3月31日)",
+    "withdrawn": false,
+    "csv": true
+   },
+   {
+    "doc_id": "S100R82O",
+    "code": "9023",
+    "type": "120",
+    "day": "2023-06-29",
+    "period_end": "2023-03-31",
+    "description": "有価証券報告書-第19期(2022/04/01-2023/03/31)",
+    "withdrawn": false,
+    "csv": true
+   },
+   {
+    "doc_id": "S100TPK6",
+    "code": "9023",
+    "type": "120",
+    "day": "2024-06-21",
+    "period_end": "2024-03-31",
+    "description": "有価証券報告書-第20期(2023/04/01-2024/03/31)",
+    "withdrawn": false,
+    "csv": true
+   }
+  ]
  },
  "peeks": [
   {
