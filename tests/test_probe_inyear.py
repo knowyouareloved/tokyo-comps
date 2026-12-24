@@ -24,16 +24,25 @@ def test_period_comes_from_the_description_in_either_digit_width() -> None:
 
 def test_fiscal_year_end_under_both_readings_of_the_list_period() -> None:
     assert pi.fiscal_year_end({"periodStart": "2019-04-01", "periodEnd": "2020-03-31"}) == "2020-03-31"
-    assert pi.fiscal_year_end({"periodStart": "2019-04-01", "periodEnd": "2019-06-30"}) == "2020-03-31"
-    assert pi.fiscal_year_end({"periodStart": "2020-03-01", "periodEnd": "2020-08-31"}) == "2021-02-28"
+    q = "四半期報告書－第80期第%d四半期"
+    assert pi.fiscal_year_end({"docDescription": q % 1, "periodStart": "2019-04-01", "periodEnd": "2019-06-30"}) == "2020-03-31"
+    # the list gives a quarterly report its own three months: the year started earlier
+    assert pi.fiscal_year_end({"docDescription": q % 2, "periodStart": "2019-07-01", "periodEnd": "2019-09-30"}) == "2020-03-31"
+    assert pi.fiscal_year_end({"docDescription": q % 3, "periodStart": "2019-09-01", "periodEnd": "2019-11-30"}) == "2020-02-29"
+    assert pi.fiscal_year_end({"docDescription": q % 3, "periodStart": "2016-08-21", "periodEnd": "2016-11-20"}) == "2017-02-20"
+    # ... unless it gives the cumulative span, which already starts with the year
+    assert pi.fiscal_year_end({"docDescription": q % 2, "periodStart": "2019-04-01", "periodEnd": "2019-09-30"}) == "2020-03-31"
+    assert pi.fiscal_year_end({"docDescription": "四半期報告書", "periodStart": "2019-07-01", "periodEnd": "2019-09-30"}) == "unknown"
+    assert pi.fiscal_year_end({"docDescription": "半期報告書－第9期", "periodStart": "2020-03-01", "periodEnd": "2020-08-31"}) == "2021-02-28"
     assert pi.fiscal_year_end({"periodStart": None, "periodEnd": "2020-03-31"}) == "unknown"
 
 
 def test_tables_count_company_years_and_keep_amendments_and_withdrawn_apart() -> None:
     ours = [
         doc("7203", "140", "四半期報告書－第116期第1四半期", "2019-04-01", "2019-06-30", "2019-08-09"),
-        doc("7203", "140", "四半期報告書－第116期第2四半期", "2019-04-01", "2019-09-30", "2019-11-13"),
-        doc("7203", "140", "四半期報告書－第116期第3四半期", "2019-04-01", "2019-12-31", "2020-02-13"),
+        doc("7203", "140", "四半期報告書－第116期第2四半期", "2019-07-01", "2019-09-30", "2019-11-13"),
+        doc("7203", "140", "四半期報告書－第116期第3四半期", "2019-10-01", "2019-12-31", "2020-02-20"),
+        doc("7203", "120", "有価証券報告書－第115期", "2018-04-01", "2019-03-31", "2019-06-21"),
         doc("7203", "150", "訂正四半期報告書－第116期第3四半期", "2019-04-01", "2019-12-31", "2020-03-02"),
         doc("7203", "160", "半期報告書－第121期", "2024-04-01", "2025-03-31", "2024-11-13"),
         doc("8267", "140", "四半期報告書－第95期第1四半期", "2019-03-01", "2019-05-31", "2019-07-12", csvFlag="0"),
@@ -43,7 +52,7 @@ def test_tables_count_company_years_and_keep_amendments_and_withdrawn_apart() ->
     ]
     t = pi.tables(ours)
     assert t["document_types"]["140"]["n"] == 5 and t["document_types"]["140"]["withdrawn"] == 1
-    assert t["per_calendar_year_by_type"]["2019"] == {"120": 1, "140": 4}
+    assert t["per_calendar_year_by_type"]["2019"] == {"120": 2, "140": 4}
     iy = t["in_year"]
     assert iy["documents"] == 6  # the withdrawn one and the annual report are not in-year documents
     assert iy["amendments_per_year_and_type"] == {"2020:150": 1}
@@ -51,6 +60,10 @@ def test_tables_count_company_years_and_keep_amendments_and_withdrawn_apart() ->
     assert cohort["2020"]["company_years"] == 2 and cohort["2020"]["all_three"] == 1
     assert cohort["2020"]["Q1:quarterly(no csv)"] == 1
     assert cohort["2025"]["H1_only"] == 1 and cohort["2025"]["H1:half_year"] == 1
+    assert iy["quarterly_filing_lag_by_fiscal_year_end_year"]["2020"] == {"by day 45": 3, "day 46 to 60": 1}
+    order = iy["last_annual_report_against_first_in_year_report"]
+    assert order["2020"] == {"annual report first": 2}  # 8267 files its annual report in May, Q1 in July
+    assert order["2025"] == {"no annual report for the year before in the window": 1}
     assert iy["periods_held"]["7203|2020-03-31"] == "H1=quarterly,Q1=quarterly,Q3=quarterly"
 
 

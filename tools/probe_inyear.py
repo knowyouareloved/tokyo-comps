@@ -19,6 +19,7 @@ Writes data/inyear/probe.json and prints the same tables.
 from __future__ import annotations
 
 import argparse
+import calendar
 import datetime as dt
 import io
 import re
@@ -70,11 +71,20 @@ def period_of(doc: dict[str, Any]) -> str:
     return "?"
 
 
+def add_months(day: dt.date, n: int) -> dt.date:
+    """`n` months later (or earlier); a month end stays a month end."""
+    month_end = day.day == calendar.monthrange(day.year, day.month)[1]
+    year, month = divmod(day.year * 12 + day.month - 1 + n, 12)
+    last = calendar.monthrange(year, month + 1)[1]
+    return dt.date(year, month + 1, last if month_end else min(day.day, last))
+
+
 def fiscal_year_end(doc: dict[str, Any]) -> str:
     """The end of the fiscal year an in-year document belongs to, as far as the
-    list can say. If the list's period is about a year long it is the fiscal
-    year itself; otherwise the year is taken to run twelve months from the
-    period's start. Both readings are counted below so the choice can be checked."""
+    list can say. EDINET's list gives a quarterly report the three months of its
+    own quarter and a half-year report the whole fiscal year (both counted in the
+    output so this can be checked), so: a period of about a year is the fiscal
+    year; a shorter one starts 0, 3 or 6 months into it, by the quarter's number."""
     start, end = doc.get("periodStart"), doc.get("periodEnd")
     n = months_between(start, end)
     if n is None:
@@ -82,10 +92,13 @@ def fiscal_year_end(doc: dict[str, Any]) -> str:
     if n >= 11:
         return str(end)
     a = dt.date.fromisoformat(str(start))
-    try:
-        return (a.replace(year=a.year + 1) - dt.timedelta(days=1)).isoformat()
-    except ValueError:  # 29 February
-        return (a.replace(year=a.year + 1, day=28)).isoformat()
+    if kind(doc) == "quarterly":
+        per = period_of(doc)
+        if per not in ("Q1", "H1", "Q3"):
+            return "unknown"
+        if n <= 4:  # the quarter alone; a longer span already starts at the year's start
+            a = add_months(a, {"Q1": 0, "H1": -3, "Q3": -6}[per])
+    return (add_months(a, 12) - dt.timedelta(days=1)).isoformat()
 
 
 def kind(doc: dict[str, Any]) -> str:
@@ -177,6 +190,8 @@ def tables(ours: list[dict[str, Any]]) -> dict[str, Any]:
     samples: dict[str, list[dict[str, Any]]] = defaultdict(list)
     per_company: dict[str, Counter[str]] = defaultdict(Counter)
     held: dict[tuple[str, str], dict[str, str]] = defaultdict(dict)  # (code, fiscal year end) -> period -> kind
+    lag: dict[str, Counter[str]] = defaultdict(Counter)  # days from the quarter's end to the filing
+    first_filed: dict[tuple[str, str, str], str] = {}
     amendments: Counter[str] = Counter()
     submit_month: Counter[str] = Counter()
     for d in inyear:
@@ -196,6 +211,10 @@ def tables(ours: list[dict[str, Any]]) -> dict[str, Any]:
         fy = fiscal_year_end(d)
         csv = "" if str(d.get("csvFlag")) == "1" else "(no csv)"
         held[(code, fy)][per] = kind(d) + csv
+        first_filed[(code, fy, per)] = min(d["_day"], first_filed.get((code, fy, per), "9999"))
+        if kind(d) == "quarterly" and d.get("periodEnd"):
+            days = (dt.date.fromisoformat(d["_day"]) - dt.date.fromisoformat(d["periodEnd"])).days
+            lag[fy[:4]]["by day 45" if days <= 45 else "day 46 to 60" if days <= 60 else "later"] += 1
 
     # company-years by the year their fiscal year ends, and what they hold
     cohorts: dict[str, Counter[str]] = defaultdict(Counter)
@@ -208,6 +227,22 @@ def tables(ours: list[dict[str, Any]]) -> dict[str, Any]:
                 c[f"{per}:{periods[per]}"] += 1
         c["all_three"] += all(p in periods for p in ("Q1", "H1", "Q3"))
         c["H1_only"] += set(periods) == {"H1"}
+    # Is last year's annual report out before this year's first in-year report? (the order of the first two
+    # information points)
+    annual = {(d["_code"], str(d.get("periodEnd"))): d["_day"] for d in sorted(ours, key=lambda d: d["_day"], reverse=True)
+              if str(d.get("docTypeCode")) == ed.ANNUAL_REPORT and str(d.get("withdrawalStatus", "0")) == "0"}
+    order: dict[str, Counter[str]] = defaultdict(Counter)
+    for (code, fy), periods in held.items():
+        if fy == "unknown":
+            continue
+        first = min((first_filed[(code, fy, p)] for p in periods if p in ("Q1", "H1", "Q3")), default=None)
+        prior = (add_months(dt.date.fromisoformat(fy) + dt.timedelta(days=1), -12) - dt.timedelta(days=1)).isoformat()
+        if first is None:
+            continue
+        filed = annual.get((code, prior))
+        order[fy[:4]]["no annual report for the year before in the window" if filed is None else
+                      "annual report first" if filed < first else "same day" if filed == first else
+                      "in-year report first"] += 1
     year_ends = Counter(fy[5:7] for (_, fy) in held)
     oldest = min((d["_day"] for d in inyear), default=None)
     newest = max((d["_day"] for d in inyear), default=None)
@@ -224,6 +259,8 @@ def tables(ours: list[dict[str, Any]]) -> dict[str, Any]:
             "per_company_per_calendar_year": {c: dict(sorted(v.items())) for c, v in sorted(per_company.items())},
             "company_years_by_fiscal_year_end_year": {y: dict(sorted(c.items())) for y, c in sorted(cohorts.items())},
             "fiscal_year_end_months": dict(sorted(year_ends.items())),
+            "quarterly_filing_lag_by_fiscal_year_end_year": {y: dict(sorted(c.items())) for y, c in sorted(lag.items())},
+            "last_annual_report_against_first_in_year_report": {y: dict(sorted(c.items())) for y, c in sorted(order.items())},
             "periods_held": {f"{code}|{fy}": ",".join(f"{p}={k}" for p, k in sorted(v.items()))
                              for (code, fy), v in sorted(held.items())},
         },
