@@ -171,6 +171,28 @@ def peek(client: ed.Edinet, doc: dict[str, Any]) -> dict[str, Any]:
     return out
 
 
+def warm(client: ed.Edinet, ours: list[dict[str, Any]], deadline: float) -> dict[str, Any]:
+    """Download the CSV zip of every in-year document into the client's cache, newest first,
+    until `deadline`. Nothing is opened: the fetch that follows finds the files already there."""
+    docs = sorted((d for d in ours if kind(d) and str(d.get("csvFlag")) == "1"
+                   and str(d.get("withdrawalStatus", "0")) == "0"), key=lambda d: d["_day"], reverse=True)
+    held = asked = failed = size = 0
+    for d in docs:
+        path = client.cache / "docs" / f"{d['docID']}.zip"
+        if not path.exists():
+            if time.monotonic() >= deadline:
+                continue
+            asked += 1
+            try:
+                client.csv_zip(d["docID"])
+            except (ed.EdinetError, ValueError):
+                failed += 1
+                continue
+        held += 1
+        size += path.stat().st_size
+    return {"documents": len(docs), "held": held, "asked_now": asked, "failed_now": failed, "megabytes": round(size / 1e6, 1)}
+
+
 def tables(ours: list[dict[str, Any]]) -> dict[str, Any]:
     types: dict[str, dict[str, Any]] = {}
     by_year_type: dict[str, Counter[str]] = defaultdict(Counter)
@@ -313,6 +335,8 @@ def main(argv: list[str] | None = None) -> int:
     ap.add_argument("--budget-minutes", type=float, default=45)
     ap.add_argument("--years", type=float, default=10)
     ap.add_argument("--peek", type=int, default=2, help="documents opened per (year, type)")
+    ap.add_argument("--warm-minutes", type=float, default=0,
+                    help="then download in-year CSV zips into the cache for this long (nothing is opened)")
     args = ap.parse_args(argv)
     try:
         client = ed.Edinet(retries=3)
@@ -326,6 +350,9 @@ def main(argv: list[str] | None = None) -> int:
                               "note": "Counts and names only. No figure from any statement was read.",
                               "coverage": cover, **tables(ours)}
     result["peeks"] = [peek(client, d) for d in choose_peeks(ours, args.peek)] if args.peek else []
+    if args.warm_minutes:
+        result["cache"] = warm(client, ours, time.monotonic() + args.warm_minutes * 60)
+        print("in-year CSV downloads in the cache:", result["cache"])
     write_json(OUT, result)
     show(result)
     return 0

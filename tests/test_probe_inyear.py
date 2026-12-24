@@ -89,3 +89,33 @@ def test_scan_stops_asking_at_the_deadline_but_still_reads_the_cache(tmp_path: P
     (tmp_path / "lists" / "2020-01-02.json").write_text("[]")
     ours, cover = pi.scan(Lists(tmp_path), {"72030": "7203"}, 10 / 365.25, deadline=0.0)  # type: ignore[arg-type]
     assert cover["days_read"] == 1 and cover["days_from_cache"] == 1 and len(ours) == 1
+
+
+class Zips(Lists):
+    def __init__(self, tmp: Path) -> None:
+        super().__init__(tmp)
+        self.asked: list[str] = []
+
+    def csv_zip(self, doc_id: str) -> bytes:
+        self.asked.append(doc_id)
+        if doc_id.endswith("bad"):
+            raise pi.ed.EdinetError("no such document")
+        path = self.cache / "docs" / f"{doc_id}.zip"
+        path.parent.mkdir(exist_ok=True)
+        path.write_bytes(b"zip")
+        return b"zip"
+
+
+def test_warming_the_cache_asks_once_per_in_year_document_and_never_again(tmp_path: Path) -> None:
+    q = "四半期報告書－第1期第1四半期"
+    ours = [doc("7203", "140", q, "2019-04-01", "2019-06-30", "2019-08-09"),
+            doc("7203", "120", "有価証券報告書－第1期", "2018-04-01", "2019-03-31", "2019-06-21"),
+            doc("8267", "140", q, "2019-03-01", "2019-05-31", "2019-07-12", csvFlag="0"),
+            doc("8267", "140", q, "2019-03-01", "2019-05-31", "2019-07-13", docID="Sbad")]
+    client = Zips(tmp_path)
+    first = pi.warm(client, ours, deadline=float("inf"))  # type: ignore[arg-type]
+    assert first == {"documents": 2, "held": 1, "asked_now": 2, "failed_now": 1, "megabytes": 0.0}
+    assert client.asked == ["S72032019-08-09", "Sbad"]  # not the annual report, not the one without a CSV
+    client.asked.clear()
+    again = pi.warm(client, ours, deadline=0.0)  # type: ignore[arg-type]
+    assert again["held"] == 1 and again["asked_now"] == 0 and client.asked == []

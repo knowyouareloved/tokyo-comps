@@ -26,7 +26,7 @@ jobs:
   probe:
     if: github.ref == 'refs/heads/weave-data' && contains(github.event.head_commit.message, '[probe]')
     runs-on: ubuntu-latest
-    timeout-minutes: 90
+    timeout-minutes: 170
     steps:
       - uses: actions/checkout@v4
         with:
@@ -46,12 +46,30 @@ jobs:
         env:
           EDINET_API_KEY: ${{ secrets.EDINET_API_KEY }}
         run: python -m tools.probe_inyear --budget-minutes 50 --peek 2
+      # Then bring the in-year CSV downloads into the cache, unopened, so that the fetch which
+      # parses them asks EDINET for nothing twice. Two halves, each saved: a run that dies keeps the first.
+      - name: Download in-year reports into the cache (first half)
+        if: contains(github.event.head_commit.message, '[warm]')
+        env:
+          EDINET_API_KEY: ${{ secrets.EDINET_API_KEY }}
+        run: python -m tools.probe_inyear --budget-minutes 5 --peek 0 --warm-minutes 55
+      - name: Save EDINET cache (first half)
+        if: always() && contains(github.event.head_commit.message, '[warm]')
+        uses: actions/cache/save@v4
+        with:
+          path: cache
+          key: edinet-history-${{ github.run_id }}-${{ github.run_attempt }}-a
+      - name: Download in-year reports into the cache (second half)
+        if: contains(github.event.head_commit.message, '[warm]')
+        env:
+          EDINET_API_KEY: ${{ secrets.EDINET_API_KEY }}
+        run: python -m tools.probe_inyear --budget-minutes 5 --peek 2 --warm-minutes 55
       - name: Save EDINET cache
         if: always()
         uses: actions/cache/save@v4
         with:
           path: cache
-          key: edinet-history-${{ github.run_id }}-${{ github.run_attempt }}
+          key: edinet-history-${{ github.run_id }}-${{ github.run_attempt }}-z
       - name: Commit the counts
         if: always()
         run: |
