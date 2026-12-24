@@ -1,18 +1,18 @@
 {
- "asked_on": "2026-12-24",
+ "asked_on": "2026-12-25",
  "companies_asked": 136,
  "note": "Counts and names only. No figure from any statement was read.",
  "coverage": {
-  "first_day": "2016-12-24",
-  "last_day": "2026-12-24",
+  "first_day": "2016-12-25",
+  "last_day": "2026-12-25",
   "days": 3653,
   "days_read": 3653,
-  "days_from_cache": 3469,
+  "days_from_cache": 3468,
   "days_failed": [],
   "per_year": {
    "2016": {
-    "days": 8,
-    "read": 8
+    "days": 7,
+    "read": 7
    },
    "2017": {
     "days": 365,
@@ -51,8 +51,8 @@
     "read": 365
    },
    "2026": {
-    "days": 358,
-    "read": 358
+    "days": 359,
+    "read": 359
    }
   }
  },
@@ -8236,5 +8236,12 @@
     ]
    }
   }
- ]
+ ],
+ "cache": {
+  "documents": 3443,
+  "held": 3443,
+  "asked_now": 1126,
+  "failed_now": 0,
+  "megabytes": 94.3
+ }
 }
