@@ -208,8 +208,13 @@ def other_code(found: list[dict[str, Any]]) -> dict[str, Any]:
                 "form": d.get("formCode"), "ordinance": d.get("ordinanceCode"),
                 "withdrawn": str(d.get("withdrawalStatus", "0")) != "0", "csv": str(d.get("csvFlag")) == "1"}
                for d in found if str(d.get("docTypeCode")) in ed.IN_YEAR_REPORTS or kind(d)]
+    annual = [{"doc_id": d.get("docID"), "code": d["_code"], "type": str(d.get("docTypeCode")), "day": d["_day"],
+               "period_end": d.get("periodEnd"), "description": nfkc(d.get("docDescription"))[:60],
+               "withdrawn": str(d.get("withdrawalStatus", "0")) != "0", "csv": str(d.get("csvFlag")) == "1"}
+              for d in found if str(d.get("docTypeCode")) in (ed.ANNUAL_REPORT, ed.ANNUAL_REPORT_AMENDED)]
     return {"entries_by_type": dict(sorted(by_type.items())), "in_year": sorted(in_year, key=lambda r: (r["code"], r["day"])),
-            "in_year_per_company": dict(sorted(Counter(r["code"] for r in in_year).items()))}
+            "in_year_per_company": dict(sorted(Counter(r["code"] for r in in_year).items())),
+            "annual": sorted(annual, key=lambda r: (r["code"], r["day"]))}
 
 
 def tables(ours: list[dict[str, Any]]) -> dict[str, Any]:
