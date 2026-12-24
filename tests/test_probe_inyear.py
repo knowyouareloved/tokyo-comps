@@ -1,0 +1,78 @@
+"""The in-year probe counts list entries and never reads a figure."""
+from __future__ import annotations
+
+import datetime as dt
+from pathlib import Path
+from typing import Any
+
+from tools import probe_inyear as pi
+
+
+def doc(code: str, typ: str, text: str, start: str, end: str, day: str, **extra: Any) -> dict[str, Any]:
+    return {"docID": f"S{code}{day}", "secCode": code + "0", "docTypeCode": typ, "docDescription": text,
+            "periodStart": start, "periodEnd": end, "submitDateTime": day + " 15:00", "csvFlag": "1",
+            "xbrlFlag": "1", "withdrawalStatus": "0", "_code": code, "_day": day, **extra}
+
+
+def test_period_comes_from_the_description_in_either_digit_width() -> None:
+    assert pi.period_of({"docDescription": "四半期報告書－第80期第１四半期(2019/04/01－2019/06/30)"}) == "Q1"
+    assert pi.period_of({"docDescription": "四半期報告書－第80期第2四半期"}) == "H1"
+    assert pi.period_of({"docDescription": "訂正四半期報告書－第80期第3四半期"}) == "Q3"
+    assert pi.period_of({"docDescription": "半期報告書－第81期(2024/04/01－2025/03/31)"}) == "H1"
+    assert pi.period_of({"docDescription": "有価証券報告書－第80期"}) == "?"
+
+
+def test_fiscal_year_end_under_both_readings_of_the_list_period() -> None:
+    assert pi.fiscal_year_end({"periodStart": "2019-04-01", "periodEnd": "2020-03-31"}) == "2020-03-31"
+    assert pi.fiscal_year_end({"periodStart": "2019-04-01", "periodEnd": "2019-06-30"}) == "2020-03-31"
+    assert pi.fiscal_year_end({"periodStart": "2020-03-01", "periodEnd": "2020-08-31"}) == "2021-02-28"
+    assert pi.fiscal_year_end({"periodStart": None, "periodEnd": "2020-03-31"}) == "unknown"
+
+
+def test_tables_count_company_years_and_keep_amendments_and_withdrawn_apart() -> None:
+    ours = [
+        doc("7203", "140", "四半期報告書－第116期第1四半期", "2019-04-01", "2019-06-30", "2019-08-09"),
+        doc("7203", "140", "四半期報告書－第116期第2四半期", "2019-04-01", "2019-09-30", "2019-11-13"),
+        doc("7203", "140", "四半期報告書－第116期第3四半期", "2019-04-01", "2019-12-31", "2020-02-13"),
+        doc("7203", "150", "訂正四半期報告書－第116期第3四半期", "2019-04-01", "2019-12-31", "2020-03-02"),
+        doc("7203", "160", "半期報告書－第121期", "2024-04-01", "2025-03-31", "2024-11-13"),
+        doc("8267", "140", "四半期報告書－第95期第1四半期", "2019-03-01", "2019-05-31", "2019-07-12", csvFlag="0"),
+        doc("8267", "140", "四半期報告書－第95期第2四半期", "2019-03-01", "2019-08-31", "2019-10-11",
+            withdrawalStatus="1"),
+        doc("8267", "120", "有価証券報告書－第94期", "2018-03-01", "2019-02-28", "2019-05-30"),
+    ]
+    t = pi.tables(ours)
+    assert t["document_types"]["140"]["n"] == 5 and t["document_types"]["140"]["withdrawn"] == 1
+    assert t["per_calendar_year_by_type"]["2019"] == {"120": 1, "140": 4}
+    iy = t["in_year"]
+    assert iy["documents"] == 6  # the withdrawn one and the annual report are not in-year documents
+    assert iy["amendments_per_year_and_type"] == {"2020:150": 1}
+    cohort = iy["company_years_by_fiscal_year_end_year"]
+    assert cohort["2020"]["company_years"] == 2 and cohort["2020"]["all_three"] == 1
+    assert cohort["2020"]["Q1:quarterly(no csv)"] == 1
+    assert cohort["2025"]["H1_only"] == 1 and cohort["2025"]["H1:half_year"] == 1
+    assert iy["periods_held"]["7203|2020-03-31"] == "H1=quarterly,Q1=quarterly,Q3=quarterly"
+
+
+class Lists:
+    """A client whose lists are fixed: two days hold a document, one day fails."""
+    def __init__(self, tmp: Path) -> None:
+        self.cache, self.today = tmp, dt.date(2020, 1, 10)
+
+    def documents(self, day: dt.date) -> list[dict[str, Any]]:
+        if day == dt.date(2020, 1, 5):
+            raise pi.ed.EdinetError("busy")
+        return [{"secCode": "72030", "docID": "S1"}, {"secCode": "99990", "docID": "S2"}] if day.day in (2, 3) else []
+
+
+def test_scan_keeps_only_our_companies_and_says_what_it_could_not_read(tmp_path: Path) -> None:
+    ours, cover = pi.scan(Lists(tmp_path), {"72030": "7203"}, 10 / 365.25, deadline=float("inf"))  # type: ignore[arg-type]
+    assert [d["docID"] for d in ours] == ["S1", "S1"] and {d["_code"] for d in ours} == {"7203"}
+    assert cover["days"] == 11 and cover["days_read"] == 10 and len(cover["days_failed"]) == 1
+
+
+def test_scan_stops_asking_at_the_deadline_but_still_reads_the_cache(tmp_path: Path) -> None:
+    (tmp_path / "lists").mkdir()
+    (tmp_path / "lists" / "2020-01-02.json").write_text("[]")
+    ours, cover = pi.scan(Lists(tmp_path), {"72030": "7203"}, 10 / 365.25, deadline=0.0)  # type: ignore[arg-type]
+    assert cover["days_read"] == 1 and cover["days_from_cache"] == 1 and len(ours) == 1
