@@ -1,0 +1,47 @@
+{
+ "schema": "tokyo-comps/inyear@1",
+ "parser": 1,
+ "annual_parser": 3,
+ "synthetic": false,
+ "generated_at": "2026-12-24T16:23:41Z",
+ "as_of": "2026-12-25",
+ "source": "出典：EDINET（金融庁） / Source: EDINET, Financial Services Agency of Japan (PDL 1.0), quarterly, half-year and annual reports. Processed by pipeline/inyear.py.",
+ "annual_panel": {
+  "facts_sha256": "738af94a7c4934f4386f94fc65ee91378f55132bbe3c0a63e2100d4c8d261237"
+ },
+ "counts": {
+  "companies": 136,
+  "facts": 89269,
+  "documents": {
+   "quarterly": 3026,
+   "half_year": 395,
+   "annual": 1612
+  },
+  "company_years": 1459,
+  "periods": {
+   "Q1": 968,
+   "H1": 1328,
+   "Q3": 1039,
+   "FY": 1332
+  }
+ },
+ "files": {
+  "companies.csv": {
+   "sha256": "105f3903945cebe8260f7d07fc562eba1ab599476dbc411fdd642f47a50ef017",
+   "rows": 136
+  },
+  "facts.csv": {
+   "sha256": "ecbbbdda2d7e064d73f7dda5362a36ff385431b1f65a824eacc6cacf7c42b489",
+   "rows": 89269
+  },
+  "panel.csv": {
+   "sha256": "f520d6d8a588b034393cbf7d5130a0427163328ee51d7c4bfe04217e4398e4c8",
+   "rows": 26074
+  },
+  "run_report.json": {
+   "sha256": "123fe5d940478f8eeda4abf774c35b55f0be885a53b943dae1e728a7339ebd2b",
+   "rows": 9757
+  }
+ },
+ "unreadable": []
+}
