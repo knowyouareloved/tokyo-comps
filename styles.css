@@ -63,6 +63,9 @@ input[type="checkbox"] { width: 18px; height: 18px; margin: 0; flex: none; accen
 .nm { color: var(--muted); }
 
 /* top */
+.moved { padding: 9px 16px; text-align: center; font-size: 15px; background: var(--ink); color: var(--paper); }
+.moved a { color: inherit; overflow-wrap: anywhere; }
+@media print { .moved { display: none; } }
 .top { display: flex; align-items: center; gap: 8px 28px; padding-block: 14px; flex-wrap: wrap; font-size: 15px; }
 .brand { font-weight: 650; font-size: 18px; }
 .brand span { font-weight: 400; margin-left: 4px; font-size: 16px; }
