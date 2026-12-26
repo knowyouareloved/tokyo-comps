@@ -1,5 +1,7 @@
 # tokyo comps 東京コンプス
 
+> **Moved.** Tokyo Comps is now developed in [Scott-Summers](https://github.com/knowyouareloved/Scott-Summers/tree/main/tokyo-comps), together with Spendscape and the two forecasting studies built on its data. The page is at https://hiroyukisen.com/Scott-Summers/tokyo-comps/. This repository keeps the history and gets no new features.
+
 **Trading comparables and a football field for Japanese listed companies, built straight from EDINET filings.**
 
 Pick a Tokyo-listed company, choose its peers, and see where it trades against them on EV/Sales, EV/EBITDA, P/E and P/B, how much of that rests on who you compare it with, and which line of which annual report each number came from. In English and Japanese.
